@@ -1,0 +1,5 @@
+[
+  { "source": "a31290591", "id": "enf-ja-chute-arriere", "box": [25, 515, 680, 150] },
+  { "source": "a31290591", "id": "enf-ja-chute-avant", "box": [25, 663, 680, 150] },
+  { "source": "a31290591", "id": "enf-ja-chute-laterale", "box": [25, 813, 680, 150] }
+]

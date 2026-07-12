@@ -1,0 +1,17 @@
+=== Migration des données — 2026-07-07T13:36:25.193Z ===
+Source : C:\Documents FD\Jujitsu\En cours\App-Gestion\guides-jujitsu-donnees-illustrees.json
+Taille du JSON source : 4.07 Mo
+Nombre d'images dans imageLib : 210
+Images extraites avec succès : 210
+Références "lib:ID" réécrites : 236
+Identifiants d'images uniques référencés : 210
+data.json écrit : 79.5 Ko (C:\Documents FD\Jujitsu\En cours\App-Gestion\guides-jujitsu-app\public\data.json)
+Champ "password" de la source volontairement exclu de data.json (sera haché côté application).
+
+--- Contrôle d'intégrité ---
+Images de la bibliothèque jamais référencées (orphelines) : 0
+Références pointant vers une image inexistante : 0
+Références "lib:" restantes dans data.json : 0
+Fichiers image manquants sur le disque : 0
+
+RÉSULTAT : migration réussie, aucune référence cassée.

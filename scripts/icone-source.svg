@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1C2C5B"/>
+  <!-- Judogi (col en V) -->
+  <path d="M256 120 L176 200 L176 420 L336 420 L336 200 Z" fill="#F4F4EE"/>
+  <path d="M256 120 L216 170 L256 260 L296 170 Z" fill="#1C2C5B"/>
+  <!-- Ceinture nouée -->
+  <rect x="176" y="300" width="160" height="46" fill="#111111"/>
+  <path d="M226 323 L188 292 L188 356 Z" fill="#111111"/>
+  <path d="M286 323 L324 292 L324 356 Z" fill="#111111"/>
+  <rect x="234" y="308" width="44" height="30" rx="4" fill="#C1272D"/>
+</svg>
