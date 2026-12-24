@@ -23,7 +23,7 @@ function versReferencesLib(valeur) {
   if (Array.isArray(valeur)) return valeur.map(versReferencesLib);
   if (valeur && typeof valeur === "object") {
     const copie = {};
-    for (const [cle, val] of Object.entries(valeur)) copie[cle] = versReferencesLib(val);
+    for (const [cle, val] of Object.entries(valeur)) copie[versReferencesLib(cle)] = versReferencesLib(val);
     return copie;
   }
   return valeur;
@@ -42,7 +42,7 @@ function depuisReferencesLib(valeur, mappingIdVersClef) {
   if (Array.isArray(valeur)) return valeur.map((v) => depuisReferencesLib(v, mappingIdVersClef));
   if (valeur && typeof valeur === "object") {
     const copie = {};
-    for (const [cle, val] of Object.entries(valeur)) copie[cle] = depuisReferencesLib(val, mappingIdVersClef);
+    for (const [cle, val] of Object.entries(valeur)) copie[depuisReferencesLib(cle, mappingIdVersClef)] = depuisReferencesLib(val, mappingIdVersClef);
     return copie;
   }
   return valeur;

@@ -298,3 +298,12 @@ modifié par ce script — il reste une sauvegarde de référence.
 ---
 
 *Développé pour l'École de Jujitsu Self Défense Merville.*
+
+---
+
+## Vues et vidéos des techniques
+
+- Chaque fiche peut contenir plusieurs vues légendées. La légende est enregistrée dans `legendes`, et l'image affichée sur la carte dans `vignette` (sinon c'est la première image).
+- En admin, le bouton « ← » sous une photo la fait avancer d'un rang.
+- La vidéo YouTube se lit directement dans la fiche. Certaines chaînes interdisent cette lecture : le lien « Ouvrir sur YouTube » fonctionne alors.
+- Si un ancien brouillon est resté sur ton appareil, un bandeau jaune te propose d'afficher la nouvelle version en ligne.

@@ -38,7 +38,7 @@ function reecrireReferencesBrouillon(valeur) {
   if (Array.isArray(valeur)) return valeur.map(reecrireReferencesBrouillon);
   if (valeur && typeof valeur === "object") {
     const copie = {};
-    for (const [cle, val] of Object.entries(valeur)) copie[cle] = reecrireReferencesBrouillon(val);
+    for (const [cle, val] of Object.entries(valeur)) copie[reecrireReferencesBrouillon(cle)] = reecrireReferencesBrouillon(val);
     return copie;
   }
   return valeur;
