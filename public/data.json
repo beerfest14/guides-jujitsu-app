@@ -111,21 +111,21 @@
 "nom": "O-soto-gari",
 "fr": "Grand fauchage extérieur",
 "images": [
-"images/club-fd-165-0.webp",
-"images/club-fd-165-1.webp",
-"images/club-fd-165-2.webp",
-"images/club-fd-165-3.webp",
+"images/club-gm-165-0.webp",
+"images/club-gm-165-1.webp",
+"images/club-gm-165-2.webp",
+"images/club-gm-165-3.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
 "legendes": {
-"images/club-fd-165-0.webp": "Étape 1",
-"images/club-fd-165-1.webp": "Étape 2",
-"images/club-fd-165-2.webp": "Étape 3",
-"images/club-fd-165-3.webp": "Étape 4",
+"images/club-gm-165-0.webp": "Étape 1",
+"images/club-gm-165-1.webp": "Étape 2",
+"images/club-gm-165-2.webp": "Étape 3",
+"images/club-gm-165-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-165-2.webp"
+"vignette": "images/club-gm-165-2.webp"
 },
 {
 "id": "n7_rq1rj",
@@ -5763,21 +5763,21 @@
 "nom": "O-soto-gari",
 "fr": "Grand fauchage extérieur",
 "images": [
-"images/club-fd-165-0.webp",
-"images/club-fd-165-1.webp",
-"images/club-fd-165-2.webp",
-"images/club-fd-165-3.webp",
+"images/club-gm-165-0.webp",
+"images/club-gm-165-1.webp",
+"images/club-gm-165-2.webp",
+"images/club-gm-165-3.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
 "legendes": {
-"images/club-fd-165-0.webp": "Étape 1",
-"images/club-fd-165-1.webp": "Étape 2",
-"images/club-fd-165-2.webp": "Étape 3",
-"images/club-fd-165-3.webp": "Étape 4",
+"images/club-gm-165-0.webp": "Étape 1",
+"images/club-gm-165-1.webp": "Étape 2",
+"images/club-gm-165-2.webp": "Étape 3",
+"images/club-gm-165-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-165-2.webp"
+"vignette": "images/club-gm-165-2.webp"
 }
 ]
 },
