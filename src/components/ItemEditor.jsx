@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import Modal from "./Modal";
 import { useDonnees } from "../context/DataContext";
 import { compresserImage } from "../lib/imageUtils";
+import { THEMES } from "../lib/themes";
 import { NAVY } from "../lib/constants";
 
 // Édition (admin) d'une fiche technique : nom, traduction, vidéo, photos,
@@ -11,6 +12,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
   const [nom, setNom] = useState(initial?.nom || "");
   const [fr, setFr] = useState(initial?.fr || "");
   const [video, setVideo] = useState(initial?.video || "");
+  const [theme, setTheme] = useState(initial?.theme || "");
   const [images, setImages] = useState(initial?.images ? [...initial.images] : []);
   const [urlImg, setUrlImg] = useState("");
   const [tampon, setTampon] = useState(false);
@@ -45,6 +47,13 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
           <label className="text-xs font-bold text-gray-500 uppercase">Traduction / description</label>
           <input value={fr} onChange={(e) => setFr(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="Ex : Grande bascule de hanche" />
         </div>
+        <label className="block">
+          <span className="text-xs font-bold text-gray-500 uppercase">Thème dans la recherche</span>
+          <select value={theme} onChange={(e) => setTheme(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2">
+            <option value="">Automatique</option>
+            {THEMES.map((t) => <option key={t.id} value={t.id}>{`${t.nom} · ${t.jp}`}</option>)}
+          </select>
+        </label>
         <div>
           <label className="text-xs font-bold text-gray-500 uppercase">Lien vidéo (optionnel)</label>
           <input value={video} onChange={(e) => setVideo(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="https://youtube.com/…" />
@@ -94,7 +103,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
         </div>
         <div className="flex gap-2 pt-2">
           <button
-            onClick={() => nom.trim() && onSave({ nom: nom.trim(), fr: fr.trim(), video: video.trim(), images: images.filter((x) => x !== "PENDING") }, dest)}
+            onClick={() => nom.trim() && onSave({ nom: nom.trim(), fr: fr.trim(), video: video.trim(), theme: theme || undefined, images: images.filter((x) => x !== "PENDING") }, dest)}
             disabled={!nom.trim()}
             className="flex-1 py-2.5 rounded-xl text-white font-bold disabled:opacity-40"
             style={{ background: NAVY }}
