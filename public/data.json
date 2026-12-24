@@ -111,63 +111,63 @@
 "nom": "O-soto-gari",
 "fr": "Grand fauchage extérieur",
 "images": [
-"images/club-bb-165-0.webp",
-"images/club-bb-165-1.webp",
-"images/club-bb-165-2.webp",
-"images/club-bb-165-3.webp",
+"images/club-hd-165-0.webp",
+"images/club-hd-165-1.webp",
+"images/club-hd-165-2.webp",
+"images/club-hd-165-3.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
 "legendes": {
-"images/club-bb-165-0.webp": "Étape 1",
-"images/club-bb-165-1.webp": "Étape 2",
-"images/club-bb-165-2.webp": "Étape 3",
-"images/club-bb-165-3.webp": "Étape 4",
+"images/club-hd-165-0.webp": "Étape 1",
+"images/club-hd-165-1.webp": "Étape 2",
+"images/club-hd-165-2.webp": "Étape 3",
+"images/club-hd-165-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-165-2.webp"
+"vignette": "images/club-hd-165-2.webp"
 },
 {
 "id": "n7_rq1rj",
 "nom": "Ko-soto-gari",
 "fr": "Petit Fauchage extérieur",
 "images": [
-"images/club-bb-116-0.webp",
-"images/club-bb-116-1.webp",
-"images/club-bb-116-2.webp",
-"images/club-bb-116-3.webp",
+"images/club-hd-116-0.webp",
+"images/club-hd-116-1.webp",
+"images/club-hd-116-2.webp",
+"images/club-hd-116-3.webp",
 "images/ffjda-p-ph-ko-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=jeQ541ScLB4",
 "legendes": {
-"images/club-bb-116-0.webp": "Étape 1",
-"images/club-bb-116-1.webp": "Étape 2",
-"images/club-bb-116-2.webp": "Étape 3",
-"images/club-bb-116-3.webp": "Étape 4",
+"images/club-hd-116-0.webp": "Étape 1",
+"images/club-hd-116-1.webp": "Étape 2",
+"images/club-hd-116-2.webp": "Étape 3",
+"images/club-hd-116-3.webp": "Étape 4",
 "images/ffjda-p-ph-ko-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-116-2.webp"
+"vignette": "images/club-hd-116-2.webp"
 },
 {
 "id": "n8_inxyk",
 "nom": "Tai-otoshi",
 "fr": "Renversement du corps",
 "images": [
-"images/club-bb-211-0.webp",
-"images/club-bb-211-1.webp",
-"images/club-bb-211-2.webp",
-"images/club-bb-211-3.webp",
+"images/club-hd-211-0.webp",
+"images/club-hd-211-1.webp",
+"images/club-hd-211-2.webp",
+"images/club-hd-211-3.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
 "legendes": {
-"images/club-bb-211-0.webp": "Étape 1",
-"images/club-bb-211-1.webp": "Étape 2",
-"images/club-bb-211-2.webp": "Étape 3",
-"images/club-bb-211-3.webp": "Étape 4",
+"images/club-hd-211-0.webp": "Étape 1",
+"images/club-hd-211-1.webp": "Étape 2",
+"images/club-hd-211-2.webp": "Étape 3",
+"images/club-hd-211-3.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-211-2.webp"
+"vignette": "images/club-hd-211-2.webp"
 }
 ]
 },
@@ -182,18 +182,18 @@
 "nom": "Tate-shiho-gatame",
 "fr": "« Le cheval »",
 "images": [
-"images/club-bb-213-0.webp",
-"images/club-bb-213-1.webp",
-"images/club-bb-213-2.webp",
-"images/club-bb-213-3.webp",
+"images/club-hd-213-0.webp",
+"images/club-hd-213-1.webp",
+"images/club-hd-213-2.webp",
+"images/club-hd-213-3.webp",
 "images/ffjda-nat-128.webp"
 ],
 "video": "https://www.youtube.com/watch?v=55-rFmBx53g",
 "legendes": {
-"images/club-bb-213-0.webp": "Vue générale",
-"images/club-bb-213-1.webp": "Détail vu du bas",
-"images/club-bb-213-2.webp": "Vu de côté",
-"images/club-bb-213-3.webp": "Position des pieds",
+"images/club-hd-213-0.webp": "Vue générale",
+"images/club-hd-213-1.webp": "Détail vu du bas",
+"images/club-hd-213-2.webp": "Vu de côté",
+"images/club-hd-213-3.webp": "Position des pieds",
 "images/ffjda-nat-128.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-128.webp"
@@ -203,14 +203,14 @@
 "nom": "Yoko-shiho-gatame",
 "fr": "« La croix »",
 "images": [
-"images/club-bb-264-0.webp",
-"images/club-bb-264-1.webp",
+"images/club-hd-264-0.webp",
+"images/club-hd-264-1.webp",
 "images/ffjda-nat-99.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TT7XJVSEQxA",
 "legendes": {
-"images/club-bb-264-0.webp": "Vu de devant",
-"images/club-bb-264-1.webp": "Vu de derrière",
+"images/club-hd-264-0.webp": "Vu de devant",
+"images/club-hd-264-1.webp": "Vu de derrière",
 "images/ffjda-nat-99.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-99.webp"
@@ -259,22 +259,22 @@
 "images/ffjda-k-oi-tsuki-0.webp",
 "images/ffjda-k-oi-tsuki-1.webp",
 "images/ffjda-k-oi-tsuki-2.webp",
-"images/club-d-168-0.webp",
-"images/club-d-168-1.webp",
-"images/club-d-168-2.webp",
-"images/club-d-168-3.webp",
-"images/club-d-168-4.webp"
+"images/club-hd-168-0.webp",
+"images/club-hd-168-1.webp",
+"images/club-hd-168-2.webp",
+"images/club-hd-168-3.webp",
+"images/club-hd-168-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XNI14A6Z2EE",
 "legendes": {
 "images/ffjda-k-oi-tsuki-0.webp": "De profil",
 "images/ffjda-k-oi-tsuki-1.webp": "De face",
 "images/ffjda-k-oi-tsuki-2.webp": "En application",
-"images/club-d-168-0.webp": "Déplacement 1",
-"images/club-d-168-1.webp": "Déplacement 2",
-"images/club-d-168-2.webp": "Déplacement 3",
-"images/club-d-168-3.webp": "Déplacement 4",
-"images/club-d-168-4.webp": "Déplacement 5"
+"images/club-hd-168-0.webp": "Déplacement 1",
+"images/club-hd-168-1.webp": "Déplacement 2",
+"images/club-hd-168-2.webp": "Déplacement 3",
+"images/club-hd-168-3.webp": "Déplacement 4",
+"images/club-hd-168-4.webp": "Déplacement 5"
 }
 },
 {
@@ -285,18 +285,18 @@
 "images/ffjda-k-mae-geri-0.webp",
 "images/ffjda-k-mae-geri-1.webp",
 "images/ffjda-k-mae-geri-2.webp",
-"images/club-d-137-0.webp",
-"images/club-d-112-0.webp",
-"images/club-d-112-1.webp"
+"images/club-hd-137-0.webp",
+"images/club-hd-112-0.webp",
+"images/club-hd-112-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=KmT6x6Fh-8w",
 "legendes": {
 "images/ffjda-k-mae-geri-0.webp": "De profil",
 "images/ffjda-k-mae-geri-1.webp": "De face",
 "images/ffjda-k-mae-geri-2.webp": "En application",
-"images/club-d-137-0.webp": "Dessin",
-"images/club-d-112-0.webp": "Mae-geri-keage (fouetté)",
-"images/club-d-112-1.webp": "Mae-geri-kekomi (pénétrant)"
+"images/club-hd-137-0.webp": "Dessin",
+"images/club-hd-112-0.webp": "Mae-geri-keage (fouetté)",
+"images/club-hd-112-1.webp": "Mae-geri-kekomi (pénétrant)"
 }
 },
 {
@@ -306,15 +306,15 @@
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
-"images/club-d-43-0.webp",
-"images/club-d-43-1.webp"
+"images/club-hd-43-0.webp",
+"images/club-hd-43-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-gedan-barai-0.webp": "De profil",
 "images/ffjda-k-gedan-barai-1.webp": "De face",
-"images/club-d-43-0.webp": "Dessin : position finale",
-"images/club-d-43-1.webp": "Dessin : trajectoire"
+"images/club-hd-43-0.webp": "Dessin : position finale",
+"images/club-hd-43-1.webp": "Dessin : trajectoire"
 }
 }
 ]
@@ -421,52 +421,52 @@
 "nom": "Sasae-tsuri-komi-ashi",
 "fr": "Blocage du pied en péchant",
 "images": [
-"images/club-bb-185-0.webp",
-"images/club-bb-185-1.webp",
-"images/club-bb-185-2.webp",
-"images/club-bb-185-3.webp",
+"images/club-hd-185-0.webp",
+"images/club-hd-185-1.webp",
+"images/club-hd-185-2.webp",
+"images/club-hd-185-3.webp",
 "images/ffjda-p-ph-sasae.webp"
 ],
 "video": "https://www.youtube.com/watch?v=699i--pvYmE",
 "legendes": {
-"images/club-bb-185-0.webp": "Étape 1",
-"images/club-bb-185-1.webp": "Étape 2",
-"images/club-bb-185-2.webp": "Étape 3",
-"images/club-bb-185-3.webp": "Étape 4",
+"images/club-hd-185-0.webp": "Étape 1",
+"images/club-hd-185-1.webp": "Étape 2",
+"images/club-hd-185-2.webp": "Étape 3",
+"images/club-hd-185-3.webp": "Étape 4",
 "images/ffjda-p-ph-sasae.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-185-2.webp"
+"vignette": "images/club-hd-185-2.webp"
 },
 {
 "id": "n20_f4cfj",
 "nom": "Hiza-guruma",
 "fr": "Roue autour du genou",
 "images": [
-"images/club-bb-63-0.webp",
-"images/club-bb-63-1.webp",
-"images/club-bb-63-2.webp",
-"images/club-bb-63-3.webp",
+"images/club-hd-63-0.webp",
+"images/club-hd-63-1.webp",
+"images/club-hd-63-2.webp",
+"images/club-hd-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=JPJx9-oAVns",
 "legendes": {
-"images/club-bb-63-0.webp": "Étape 1",
-"images/club-bb-63-1.webp": "Étape 2",
-"images/club-bb-63-2.webp": "Étape 3",
-"images/club-bb-63-3.webp": "Étape 4",
+"images/club-hd-63-0.webp": "Étape 1",
+"images/club-hd-63-1.webp": "Étape 2",
+"images/club-hd-63-2.webp": "Étape 3",
+"images/club-hd-63-3.webp": "Étape 4",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-63-2.webp"
+"vignette": "images/club-hd-63-2.webp"
 },
 {
 "id": "n21_9tpdn",
 "nom": "Uki-goshi",
 "fr": "Hanche flottante",
 "images": [
-"images/club-bb-243-0.webp",
-"images/club-bb-243-1.webp",
-"images/club-bb-243-2.webp",
-"images/club-bb-243-3.webp",
+"images/club-hd-243-0.webp",
+"images/club-hd-243-1.webp",
+"images/club-hd-243-2.webp",
+"images/club-hd-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -474,37 +474,37 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-bb-243-0.webp": "Étape 1",
-"images/club-bb-243-1.webp": "Étape 2",
-"images/club-bb-243-2.webp": "Étape 3",
-"images/club-bb-243-3.webp": "Étape 4",
+"images/club-hd-243-0.webp": "Étape 1",
+"images/club-hd-243-1.webp": "Étape 2",
+"images/club-hd-243-2.webp": "Étape 3",
+"images/club-hd-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-243-2.webp"
+"vignette": "images/club-hd-243-2.webp"
 },
 {
 "id": "n22_r0y4d",
 "nom": "O-goshi",
 "fr": "Grande projection de hanche",
 "images": [
-"images/club-bb-164-0.webp",
-"images/club-bb-164-1.webp",
-"images/club-bb-164-2.webp",
-"images/club-bb-164-3.webp",
+"images/club-hd-164-0.webp",
+"images/club-hd-164-1.webp",
+"images/club-hd-164-2.webp",
+"images/club-hd-164-3.webp",
 "images/ffjda-p-ph-o-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yhu1mfy2vJ4",
 "legendes": {
-"images/club-bb-164-0.webp": "Étape 1",
-"images/club-bb-164-1.webp": "Étape 2",
-"images/club-bb-164-2.webp": "Étape 3",
-"images/club-bb-164-3.webp": "Étape 4",
+"images/club-hd-164-0.webp": "Étape 1",
+"images/club-hd-164-1.webp": "Étape 2",
+"images/club-hd-164-2.webp": "Étape 3",
+"images/club-hd-164-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-goshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-164-2.webp"
+"vignette": "images/club-hd-164-2.webp"
 }
 ]
 },
@@ -519,14 +519,14 @@
 "nom": "Kami-shiho-gatame",
 "fr": "« Le casque » contrôle des quatre coins par le dessus",
 "images": [
-"images/club-bb-98-0.webp",
-"images/club-bb-98-1.webp",
+"images/club-hd-98-0.webp",
+"images/club-hd-98-1.webp",
 "images/ffjda-nat-65.webp"
 ],
 "video": "https://www.youtube.com/watch?v=HFuMjOv0WN8",
 "legendes": {
-"images/club-bb-98-0.webp": "Vue générale",
-"images/club-bb-98-1.webp": "Détail",
+"images/club-hd-98-0.webp": "Vue générale",
+"images/club-hd-98-1.webp": "Détail",
 "images/ffjda-nat-65.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-65.webp"
@@ -575,22 +575,22 @@
 "images/ffjda-k-gyaku-tsuki-0.webp",
 "images/ffjda-k-gyaku-tsuki-1.webp",
 "images/ffjda-k-gyaku-tsuki-2.webp",
-"images/club-d-50-0.webp",
-"images/club-d-50-1.webp",
-"images/club-d-50-2.webp",
-"images/club-d-50-3.webp",
-"images/club-d-51-0.webp"
+"images/club-hd-50-0.webp",
+"images/club-hd-50-1.webp",
+"images/club-hd-50-2.webp",
+"images/club-hd-50-3.webp",
+"images/club-hd-51-0-b.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XNI14A6Z2EE",
 "legendes": {
 "images/ffjda-k-gyaku-tsuki-0.webp": "De profil",
 "images/ffjda-k-gyaku-tsuki-1.webp": "De face",
 "images/ffjda-k-gyaku-tsuki-2.webp": "En application",
-"images/club-d-50-0.webp": "Déplacement 1",
-"images/club-d-50-1.webp": "Déplacement 2",
-"images/club-d-50-2.webp": "Déplacement 3",
-"images/club-d-50-3.webp": "Déplacement 4",
-"images/club-d-51-0.webp": "Position finale"
+"images/club-hd-50-0.webp": "Déplacement 1",
+"images/club-hd-50-1.webp": "Déplacement 2",
+"images/club-hd-50-2.webp": "Déplacement 3",
+"images/club-hd-50-3.webp": "Déplacement 4",
+"images/club-hd-51-0-b.webp": "Position finale"
 }
 }
 ]
@@ -700,29 +700,29 @@
 "nom": "Morote-seoi-nage",
 "fr": "projection en chargeant sur le dos avec deux mains",
 "images": [
-"images/club-bb-153-0.webp",
-"images/club-bb-153-1.webp",
-"images/club-bb-153-2.webp",
+"images/club-hd-153-0.webp",
+"images/club-hd-153-1.webp",
+"images/club-hd-153-2.webp",
 "images/ffjda-p-ph-morote-seoi-nage.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zIq0xI0ogxk",
 "legendes": {
-"images/club-bb-153-0.webp": "Étape 1",
-"images/club-bb-153-1.webp": "Étape 2",
-"images/club-bb-153-2.webp": "Étape 3",
+"images/club-hd-153-0.webp": "Étape 1",
+"images/club-hd-153-1.webp": "Étape 2",
+"images/club-hd-153-2.webp": "Étape 3",
 "images/ffjda-p-ph-morote-seoi-nage.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-153-2.webp"
+"vignette": "images/club-hd-153-2.webp"
 },
 {
 "id": "n36_ljiku",
 "nom": "Ippon-seoi-nage",
 "fr": "projection par-dessus l'épaule à un bras",
 "images": [
-"images/club-bb-67-0.webp",
-"images/club-bb-67-1.webp",
-"images/club-bb-67-2.webp",
-"images/club-bb-67-3.webp",
+"images/club-hd-67-0.webp",
+"images/club-hd-67-1.webp",
+"images/club-hd-67-2.webp",
+"images/club-hd-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -730,54 +730,54 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-bb-67-0.webp": "Étape 1",
-"images/club-bb-67-1.webp": "Étape 2",
-"images/club-bb-67-2.webp": "Étape 3",
-"images/club-bb-67-3.webp": "Étape 4",
+"images/club-hd-67-0.webp": "Étape 1",
+"images/club-hd-67-1.webp": "Étape 2",
+"images/club-hd-67-2.webp": "Étape 3",
+"images/club-hd-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-67-2.webp"
+"vignette": "images/club-hd-67-2.webp"
 },
 {
 "id": "n38_u5tpw",
 "nom": "O-uchi-gari",
 "fr": "Grand fauchage intérieur",
 "images": [
-"images/club-bb-167-0.webp",
-"images/club-bb-167-1.webp",
-"images/club-bb-167-2.webp",
-"images/club-bb-167-3.webp",
+"images/club-hd-167-0.webp",
+"images/club-hd-167-1.webp",
+"images/club-hd-167-2.webp",
+"images/club-hd-167-3.webp",
 "images/ffjda-p-ph-o-uchi-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=0itJFhV9pDQ",
 "legendes": {
-"images/club-bb-167-0.webp": "Étape 1",
-"images/club-bb-167-1.webp": "Étape 2",
-"images/club-bb-167-2.webp": "Étape 3",
-"images/club-bb-167-3.webp": "Étape 4",
+"images/club-hd-167-0.webp": "Étape 1",
+"images/club-hd-167-1.webp": "Étape 2",
+"images/club-hd-167-2.webp": "Étape 3",
+"images/club-hd-167-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-uchi-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-167-2.webp"
+"vignette": "images/club-hd-167-2.webp"
 },
 {
 "id": "n23_xc2in",
 "nom": "Kubi-nage",
 "fr": "Projection par le cou",
 "images": [
-"images/club-d-125-0.webp",
-"images/club-d-125-1.webp",
-"images/club-d-125-2.webp"
+"images/club-hd-125-0.webp",
+"images/club-hd-125-1.webp",
+"images/club-hd-125-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=o1fZH9SZV34",
 "legendes": {
-"images/club-d-125-0.webp": "Étape 1",
-"images/club-d-125-1.webp": "Étape 2",
-"images/club-d-125-2.webp": "Étape 3"
+"images/club-hd-125-0.webp": "Étape 1",
+"images/club-hd-125-1.webp": "Étape 2",
+"images/club-hd-125-2.webp": "Étape 3"
 },
-"vignette": "images/club-d-125-2.webp"
+"vignette": "images/club-hd-125-2.webp"
 }
 ]
 },
@@ -844,14 +844,14 @@
 "nom": "Hon-gesa-gatame",
 "fr": "« Sauteur de haies » contrôle latéro costal",
 "images": [
-"images/club-bb-64-0.webp",
-"images/club-bb-64-1.webp",
+"images/club-hd-64-0.webp",
+"images/club-hd-64-1.webp",
 "images/ffjda-nat-265.webp"
 ],
 "video": "https://www.youtube.com/watch?v=NDaQuJOFBYk",
 "legendes": {
-"images/club-bb-64-0.webp": "Vu de devant",
-"images/club-bb-64-1.webp": "Vu de derrière",
+"images/club-hd-64-0.webp": "Vu de devant",
+"images/club-hd-64-1.webp": "Vu de derrière",
 "images/ffjda-nat-265.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-265.webp"
@@ -896,22 +896,22 @@
 "images/ffjda-k-yoko-geri-0.webp",
 "images/ffjda-k-yoko-geri-1.webp",
 "images/ffjda-k-yoko-geri-2.webp",
-"images/club-d-260-0.webp",
-"images/club-d-260-1.webp",
-"images/club-d-260-2.webp",
-"images/club-d-112-2.webp",
-"images/club-d-112-3.webp"
+"images/club-hd-260-0.webp",
+"images/club-hd-260-1.webp",
+"images/club-hd-260-2.webp",
+"images/club-hd-112-2.webp",
+"images/club-hd-112-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Pye797lkisI",
 "legendes": {
 "images/ffjda-k-yoko-geri-0.webp": "De profil",
 "images/ffjda-k-yoko-geri-1.webp": "De face",
 "images/ffjda-k-yoko-geri-2.webp": "En application",
-"images/club-d-260-0.webp": "Étape 1",
-"images/club-d-260-1.webp": "Étape 2",
-"images/club-d-260-2.webp": "Étape 3",
-"images/club-d-112-2.webp": "Yoko-geri-keage (fouetté)",
-"images/club-d-112-3.webp": "Yoko-geri-kekomi (pénétrant)"
+"images/club-hd-260-0.webp": "Étape 1",
+"images/club-hd-260-1.webp": "Étape 2",
+"images/club-hd-260-2.webp": "Étape 3",
+"images/club-hd-112-2.webp": "Yoko-geri-keage (fouetté)",
+"images/club-hd-112-3.webp": "Yoko-geri-kekomi (pénétrant)"
 }
 }
 ]
@@ -1049,61 +1049,61 @@
 "nom": "Ko-soto-gake",
 "fr": "Petit accrochage extérieur",
 "images": [
-"images/club-bb-115-0.webp",
-"images/club-bb-115-1.webp",
-"images/club-bb-115-2.webp",
-"images/club-bb-115-3.webp",
+"images/club-hd-115-0.webp",
+"images/club-hd-115-1.webp",
+"images/club-hd-115-2.webp",
+"images/club-hd-115-3.webp",
 "images/ffjda-k-ko-soto-gake-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8b6kY4s4zH4",
 "legendes": {
-"images/club-bb-115-0.webp": "Étape 1",
-"images/club-bb-115-1.webp": "Étape 2",
-"images/club-bb-115-2.webp": "Étape 3",
-"images/club-bb-115-3.webp": "Étape 4",
+"images/club-hd-115-0.webp": "Étape 1",
+"images/club-hd-115-1.webp": "Étape 2",
+"images/club-hd-115-2.webp": "Étape 3",
+"images/club-hd-115-3.webp": "Étape 4",
 "images/ffjda-k-ko-soto-gake-0.webp": "Photo"
 },
-"vignette": "images/club-bb-115-2.webp"
+"vignette": "images/club-hd-115-2.webp"
 },
 {
 "id": "n37_xhyg2",
 "nom": "Ko-uchi-gari",
 "fr": "Petit fauchage intérieur",
 "images": [
-"images/club-bb-117-0.webp",
-"images/club-bb-117-1.webp",
-"images/club-bb-117-2.webp",
-"images/club-bb-117-3.webp",
+"images/club-hd-117-0.webp",
+"images/club-hd-117-1.webp",
+"images/club-hd-117-2.webp",
+"images/club-hd-117-3.webp",
 "images/ffjda-p-ph-ko-uchi-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3Jb3tZvr9Ng",
 "legendes": {
-"images/club-bb-117-0.webp": "Étape 1",
-"images/club-bb-117-1.webp": "Étape 2",
-"images/club-bb-117-2.webp": "Étape 3",
-"images/club-bb-117-3.webp": "Étape 4",
+"images/club-hd-117-0.webp": "Étape 1",
+"images/club-hd-117-1.webp": "Étape 2",
+"images/club-hd-117-2.webp": "Étape 3",
+"images/club-hd-117-3.webp": "Étape 4",
 "images/ffjda-p-ph-ko-uchi-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-117-2.webp"
+"vignette": "images/club-hd-117-2.webp"
 },
 {
 "id": "n35_0f4eh",
 "nom": "Eri-seoi-nage",
 "fr": "projection en chargeant sur le dos avec deux mains revers croisé",
 "images": [
-"images/club-bb-40-0.webp",
-"images/club-bb-40-1.webp",
-"images/club-bb-40-2.webp",
-"images/club-bb-40-3.webp"
+"images/club-hd-40-0.webp",
+"images/club-hd-40-1.webp",
+"images/club-hd-40-2.webp",
+"images/club-hd-40-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vOpRNSg1O14",
 "legendes": {
-"images/club-bb-40-0.webp": "Étape 1",
-"images/club-bb-40-1.webp": "Étape 2",
-"images/club-bb-40-2.webp": "Étape 3",
-"images/club-bb-40-3.webp": "Étape 4"
+"images/club-hd-40-0.webp": "Étape 1",
+"images/club-hd-40-1.webp": "Étape 2",
+"images/club-hd-40-2.webp": "Étape 3",
+"images/club-hd-40-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-40-2.webp"
+"vignette": "images/club-hd-40-2.webp"
 }
 ]
 },
@@ -1118,16 +1118,16 @@
 "nom": "Kuzure-kami-shiho-gatame",
 "fr": "Varante de kami shiho gatame",
 "images": [
-"images/club-d-129-0.webp",
-"images/club-d-129-1.webp",
-"images/club-d-129-2.webp",
+"images/club-hd-129-0.webp",
+"images/club-hd-129-1.webp",
+"images/club-hd-129-2.webp",
 "images/ffjda-nat-130.webp"
 ],
 "video": "https://www.youtube.com/watch?v=YUrogQWdwiY",
 "legendes": {
-"images/club-d-129-0.webp": "Étape 1",
-"images/club-d-129-1.webp": "Étape 2",
-"images/club-d-129-2.webp": "Étape 3",
+"images/club-hd-129-0.webp": "Étape 1",
+"images/club-hd-129-1.webp": "Étape 2",
+"images/club-hd-129-2.webp": "Étape 3",
 "images/ffjda-nat-130.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-130.webp"
@@ -1137,14 +1137,14 @@
 "nom": "Kuzure-gesa-gatame",
 "fr": "Variante de gesa gatame",
 "images": [
-"images/club-bb-127-0.webp",
-"images/club-bb-127-1.webp",
+"images/club-hd-127-0.webp",
+"images/club-hd-127-1.webp",
 "images/ffjda-nat-214.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-127-0.webp": "Vu de devant",
-"images/club-bb-127-1.webp": "Vu de derrière",
+"images/club-hd-127-0.webp": "Vu de devant",
+"images/club-hd-127-1.webp": "Vu de derrière",
 "images/ffjda-nat-214.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-214.webp"
@@ -1303,14 +1303,14 @@
 "images/ffjda-k-teisho-tsuki-0.webp",
 "images/ffjda-k-teisho-tsuki-1.webp",
 "images/ffjda-k-teisho-tsuki-2.webp",
-"images/club-d-216-0.webp"
+"images/club-hd-216-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=dweVGdppnFE",
 "legendes": {
 "images/ffjda-k-teisho-tsuki-0.webp": "De profil",
 "images/ffjda-k-teisho-tsuki-1.webp": "De face",
 "images/ffjda-k-teisho-tsuki-2.webp": "En application",
-"images/club-d-216-0.webp": "Dessin"
+"images/club-hd-216-0.webp": "Dessin"
 }
 },
 {
@@ -1321,20 +1321,20 @@
 "images/ffjda-k-ushiro-geri-0.webp",
 "images/ffjda-k-ushiro-geri-1.webp",
 "images/ffjda-k-ushiro-geri-2.webp",
-"images/club-d-251-0.webp",
-"images/club-d-251-1.webp",
-"images/club-d-251-2.webp",
-"images/club-d-251-3.webp"
+"images/club-hd-251-0.webp",
+"images/club-hd-251-1.webp",
+"images/club-hd-251-2.webp",
+"images/club-hd-251-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=W7y_-_uIg6A",
 "legendes": {
 "images/ffjda-k-ushiro-geri-0.webp": "De profil",
 "images/ffjda-k-ushiro-geri-1.webp": "De face",
 "images/ffjda-k-ushiro-geri-2.webp": "En application",
-"images/club-d-251-0.webp": "Étape 1",
-"images/club-d-251-1.webp": "Étape 2",
-"images/club-d-251-2.webp": "Étape 3",
-"images/club-d-251-3.webp": "Étape 4"
+"images/club-hd-251-0.webp": "Étape 1",
+"images/club-hd-251-1.webp": "Étape 2",
+"images/club-hd-251-2.webp": "Étape 3",
+"images/club-hd-251-3.webp": "Étape 4"
 }
 }
 ]
@@ -1595,52 +1595,52 @@
 "nom": "Koshi-guruma",
 "fr": "En déplacement latéral et rotation",
 "images": [
-"images/club-bb-119-0.webp",
-"images/club-bb-119-1.webp",
-"images/club-bb-119-2.webp",
-"images/club-bb-119-3.webp",
+"images/club-hd-119-0.webp",
+"images/club-hd-119-1.webp",
+"images/club-hd-119-2.webp",
+"images/club-hd-119-3.webp",
 "images/ffjda-p-ph-koshi-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SU7Id6uVJ44",
 "legendes": {
-"images/club-bb-119-0.webp": "Étape 1",
-"images/club-bb-119-1.webp": "Étape 2",
-"images/club-bb-119-2.webp": "Étape 3",
-"images/club-bb-119-3.webp": "Étape 4",
+"images/club-hd-119-0.webp": "Étape 1",
+"images/club-hd-119-1.webp": "Étape 2",
+"images/club-hd-119-2.webp": "Étape 3",
+"images/club-hd-119-3.webp": "Étape 4",
 "images/ffjda-p-ph-koshi-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-119-2.webp"
+"vignette": "images/club-hd-119-2.webp"
 },
 {
 "id": "n90_kt8o0",
 "nom": "Ashi-guruma",
 "fr": "",
 "images": [
-"images/club-bb-6-0.webp",
-"images/club-bb-6-1.webp",
-"images/club-bb-6-2.webp",
-"images/club-bb-6-3.webp",
+"images/club-hd-6-0.webp",
+"images/club-hd-6-1.webp",
+"images/club-hd-6-2.webp",
+"images/club-hd-6-3.webp",
 "images/ffjda-p-ph-ashi-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ROeayhvom9U",
 "legendes": {
-"images/club-bb-6-0.webp": "Étape 1",
-"images/club-bb-6-1.webp": "Étape 2",
-"images/club-bb-6-2.webp": "Étape 3",
-"images/club-bb-6-3.webp": "Étape 4",
+"images/club-hd-6-0.webp": "Étape 1",
+"images/club-hd-6-1.webp": "Étape 2",
+"images/club-hd-6-2.webp": "Étape 3",
+"images/club-hd-6-3.webp": "Étape 4",
 "images/ffjda-p-ph-ashi-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-6-2.webp"
+"vignette": "images/club-hd-6-2.webp"
 },
 {
 "id": "n91_m6cbe",
 "nom": "Harai-goshi",
 "fr": "",
 "images": [
-"images/club-bb-57-0.webp",
-"images/club-bb-57-1.webp",
-"images/club-bb-57-2.webp",
-"images/club-bb-57-3.webp",
+"images/club-hd-57-0.webp",
+"images/club-hd-57-1.webp",
+"images/club-hd-57-2.webp",
+"images/club-hd-57-3.webp",
 "images/ffjda-p-ph-harai-goshi.webp",
 "images/ffjda-k-nk-harai-0.webp",
 "images/ffjda-k-nk-harai-1.webp",
@@ -1648,37 +1648,37 @@
 ],
 "video": "https://www.youtube.com/watch?v=qTo8HlAAkOo",
 "legendes": {
-"images/club-bb-57-0.webp": "Étape 1",
-"images/club-bb-57-1.webp": "Étape 2",
-"images/club-bb-57-2.webp": "Étape 3",
-"images/club-bb-57-3.webp": "Étape 4",
+"images/club-hd-57-0.webp": "Étape 1",
+"images/club-hd-57-1.webp": "Étape 2",
+"images/club-hd-57-2.webp": "Étape 3",
+"images/club-hd-57-3.webp": "Étape 4",
 "images/ffjda-p-ph-harai-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-harai-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-harai-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-harai-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-57-2.webp"
+"vignette": "images/club-hd-57-2.webp"
 },
 {
 "id": "n92_dzzcy",
 "nom": "Okuri-ashi-baraï",
 "fr": "",
 "images": [
-"images/club-bb-169-0.webp",
-"images/club-bb-169-1.webp",
-"images/club-bb-169-2.webp",
-"images/club-bb-169-3.webp",
+"images/club-hd-169-0.webp",
+"images/club-hd-169-1.webp",
+"images/club-hd-169-2.webp",
+"images/club-hd-169-3.webp",
 "images/ffjda-p-ph-okuri-ashi-barai.webp"
 ],
 "video": "https://www.youtube.com/watch?v=nw1ZdRjrdRI",
 "legendes": {
-"images/club-bb-169-0.webp": "Étape 1",
-"images/club-bb-169-1.webp": "Étape 2",
-"images/club-bb-169-2.webp": "Étape 3",
-"images/club-bb-169-3.webp": "Étape 4",
+"images/club-hd-169-0.webp": "Étape 1",
+"images/club-hd-169-1.webp": "Étape 2",
+"images/club-hd-169-2.webp": "Étape 3",
+"images/club-hd-169-3.webp": "Étape 4",
 "images/ffjda-p-ph-okuri-ashi-barai.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-169-2.webp"
+"vignette": "images/club-hd-169-2.webp"
 }
 ]
 },
@@ -1903,15 +1903,15 @@
 "nom": "Ushiro-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-256-0.webp",
-"images/club-bb-256-1.webp",
+"images/club-hd-256-0.webp",
+"images/club-hd-256-1.webp",
 "images/ffjda-nat-257.webp",
 "images/ffjda-k-ushiro-gesa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBapox2M2dE",
 "legendes": {
-"images/club-bb-256-0.webp": "Vu de devant",
-"images/club-bb-256-1.webp": "Vu de derrière",
+"images/club-hd-256-0.webp": "Vu de devant",
+"images/club-hd-256-1.webp": "Vu de derrière",
 "images/ffjda-nat-257.webp": "Photo",
 "images/ffjda-k-ushiro-gesa-0.webp": "Photo"
 },
@@ -2111,20 +2111,20 @@
 "images/ffjda-k-mawashi-geri-0.webp",
 "images/ffjda-k-mawashi-geri-1.webp",
 "images/ffjda-k-mawashi-geri-2.webp",
-"images/club-d-142-0.webp",
-"images/club-d-142-1.webp",
-"images/club-d-142-2.webp",
-"images/club-d-142-3.webp"
+"images/club-hd-142-0.webp",
+"images/club-hd-142-1.webp",
+"images/club-hd-142-2.webp",
+"images/club-hd-142-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4o80y_v2caY",
 "legendes": {
 "images/ffjda-k-mawashi-geri-0.webp": "De profil",
 "images/ffjda-k-mawashi-geri-1.webp": "De face",
 "images/ffjda-k-mawashi-geri-2.webp": "En application",
-"images/club-d-142-0.webp": "Étape 1",
-"images/club-d-142-1.webp": "Étape 2",
-"images/club-d-142-2.webp": "Étape 3",
-"images/club-d-142-3.webp": "Étape 4"
+"images/club-hd-142-0.webp": "Étape 1",
+"images/club-hd-142-1.webp": "Étape 2",
+"images/club-hd-142-2.webp": "Étape 3",
+"images/club-hd-142-3.webp": "Étape 4"
 }
 },
 {
@@ -2135,20 +2135,20 @@
 "images/ffjda-k-ura-mawashi-geri-0.webp",
 "images/ffjda-k-ura-mawashi-geri-1.webp",
 "images/ffjda-k-ura-mawashi-geri-2.webp",
-"images/club-d-246-0.webp",
-"images/club-d-246-1.webp",
-"images/club-d-246-2.webp",
-"images/club-d-246-3.webp"
+"images/club-hd-246-0.webp",
+"images/club-hd-246-1.webp",
+"images/club-hd-246-2.webp",
+"images/club-hd-246-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8BymXM_qpbk",
 "legendes": {
 "images/ffjda-k-ura-mawashi-geri-0.webp": "De profil",
 "images/ffjda-k-ura-mawashi-geri-1.webp": "De face",
 "images/ffjda-k-ura-mawashi-geri-2.webp": "En application",
-"images/club-d-246-0.webp": "Étape 1",
-"images/club-d-246-1.webp": "Étape 2",
-"images/club-d-246-2.webp": "Étape 3",
-"images/club-d-246-3.webp": "Étape 4"
+"images/club-hd-246-0.webp": "Étape 1",
+"images/club-hd-246-1.webp": "Étape 2",
+"images/club-hd-246-2.webp": "Étape 3",
+"images/club-hd-246-3.webp": "Étape 4"
 }
 },
 {
@@ -2159,14 +2159,14 @@
 "images/ffjda-k-mikazuki-geri-0.webp",
 "images/ffjda-k-mikazuki-geri-1.webp",
 "images/ffjda-k-mikazuki-geri-2.webp",
-"images/club-d-145-0.webp"
+"images/club-hd-145-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=x1bpSgEGroU",
 "legendes": {
 "images/ffjda-k-mikazuki-geri-0.webp": "De profil",
 "images/ffjda-k-mikazuki-geri-1.webp": "De face",
 "images/ffjda-k-mikazuki-geri-2.webp": "En application",
-"images/club-d-145-0.webp": "Dessin"
+"images/club-hd-145-0.webp": "Dessin"
 }
 }
 ]
@@ -2183,12 +2183,14 @@
 "fr": "",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
-"images/ffjda-k-soto-uke-1.webp"
+"images/ffjda-k-soto-uke-1.webp",
+"images/club-hd-soto-uke.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-soto-uke-0.webp": "De profil",
-"images/ffjda-k-soto-uke-1.webp": "De face"
+"images/ffjda-k-soto-uke-1.webp": "De face",
+"images/club-hd-soto-uke.webp": "Dessin"
 }
 }
 ]
@@ -2427,10 +2429,10 @@
 "nom": "Tsuri-komi-goshi",
 "fr": "En déplacement et en enchaînement",
 "images": [
-"images/club-bb-221-0.webp",
-"images/club-bb-221-1.webp",
-"images/club-bb-221-2.webp",
-"images/club-bb-221-3.webp",
+"images/club-hd-221-0.webp",
+"images/club-hd-221-1.webp",
+"images/club-hd-221-2.webp",
+"images/club-hd-221-3.webp",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp",
 "images/ffjda-k-nk-tsuri-0.webp",
 "images/ffjda-k-nk-tsuri-1.webp",
@@ -2438,79 +2440,79 @@
 ],
 "video": "https://www.youtube.com/watch?v=McfzA0yRVt4",
 "legendes": {
-"images/club-bb-221-0.webp": "Étape 1",
-"images/club-bb-221-1.webp": "Étape 2",
-"images/club-bb-221-2.webp": "Étape 3",
-"images/club-bb-221-3.webp": "Étape 4",
+"images/club-hd-221-0.webp": "Étape 1",
+"images/club-hd-221-1.webp": "Étape 2",
+"images/club-hd-221-2.webp": "Étape 3",
+"images/club-hd-221-3.webp": "Étape 4",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-tsuri-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-tsuri-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-tsuri-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-221-2.webp"
+"vignette": "images/club-hd-221-2.webp"
 },
 {
 "id": "n141_sn3cw",
 "nom": "Sode-tsuri-komi-goshi",
 "fr": "",
 "images": [
-"images/club-bb-194-0.webp",
-"images/club-bb-194-1.webp",
-"images/club-bb-194-2.webp",
-"images/club-bb-194-3.webp"
+"images/club-hd-194-0.webp",
+"images/club-hd-194-1.webp",
+"images/club-hd-194-2.webp",
+"images/club-hd-194-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=QsmAxpmYLOI",
 "legendes": {
-"images/club-bb-194-0.webp": "Étape 1",
-"images/club-bb-194-1.webp": "Étape 2",
-"images/club-bb-194-2.webp": "Étape 3",
-"images/club-bb-194-3.webp": "Étape 4"
+"images/club-hd-194-0.webp": "Étape 1",
+"images/club-hd-194-1.webp": "Étape 2",
+"images/club-hd-194-2.webp": "Étape 3",
+"images/club-hd-194-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-194-2.webp"
+"vignette": "images/club-hd-194-2.webp"
 },
 {
 "id": "n142_4584y",
 "nom": "Uchi-mata",
 "fr": "",
 "images": [
-"images/club-bb-222-0.webp",
-"images/club-bb-222-1.webp",
-"images/club-bb-222-2.webp",
-"images/club-bb-222-3.webp",
+"images/club-hd-222-0.webp",
+"images/club-hd-222-1.webp",
+"images/club-hd-222-2.webp",
+"images/club-hd-222-3.webp",
 "images/ffjda-p-ph-uchi-mata.webp",
 "images/ffjda-p-ph-uchi-mata2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=iUpSu5J-bgw",
 "legendes": {
-"images/club-bb-222-0.webp": "Étape 1",
-"images/club-bb-222-1.webp": "Étape 2",
-"images/club-bb-222-2.webp": "Étape 3",
-"images/club-bb-222-3.webp": "Étape 4",
+"images/club-hd-222-0.webp": "Étape 1",
+"images/club-hd-222-1.webp": "Étape 2",
+"images/club-hd-222-2.webp": "Étape 3",
+"images/club-hd-222-3.webp": "Étape 4",
 "images/ffjda-p-ph-uchi-mata.webp": "Photo : position clé",
 "images/ffjda-p-ph-uchi-mata2.webp": "Photo : vue de dos"
 },
-"vignette": "images/club-bb-222-2.webp"
+"vignette": "images/club-hd-222-2.webp"
 },
 {
 "id": "n143_u3hpy",
 "nom": "Tani-otoshi",
 "fr": "",
 "images": [
-"images/club-bb-212-0.webp",
-"images/club-bb-212-1.webp",
-"images/club-bb-212-2.webp",
-"images/club-bb-212-3.webp",
+"images/club-hd-212-0.webp",
+"images/club-hd-212-1.webp",
+"images/club-hd-212-2.webp",
+"images/club-hd-212-3.webp",
 "images/ffjda-p-ph-tani-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3b9Me3Fohpk",
 "legendes": {
-"images/club-bb-212-0.webp": "Étape 1",
-"images/club-bb-212-1.webp": "Étape 2",
-"images/club-bb-212-2.webp": "Étape 3",
-"images/club-bb-212-3.webp": "Étape 4",
+"images/club-hd-212-0.webp": "Étape 1",
+"images/club-hd-212-1.webp": "Étape 2",
+"images/club-hd-212-2.webp": "Étape 3",
+"images/club-hd-212-3.webp": "Étape 4",
 "images/ffjda-p-ph-tani-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-212-2.webp"
+"vignette": "images/club-hd-212-2.webp"
 }
 ]
 },
@@ -2553,15 +2555,15 @@
 "nom": "Ushiro-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-256-0.webp",
-"images/club-bb-256-1.webp",
+"images/club-hd-256-0.webp",
+"images/club-hd-256-1.webp",
 "images/ffjda-nat-257.webp",
 "images/ffjda-k-ushiro-gesa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBapox2M2dE",
 "legendes": {
-"images/club-bb-256-0.webp": "Vu de devant",
-"images/club-bb-256-1.webp": "Vu de derrière",
+"images/club-hd-256-0.webp": "Vu de devant",
+"images/club-hd-256-1.webp": "Vu de derrière",
 "images/ffjda-nat-257.webp": "Photo",
 "images/ffjda-k-ushiro-gesa-0.webp": "Photo"
 },
@@ -2739,67 +2741,67 @@
 "nom": "Te-guruma",
 "fr": "En déplacement et en enchaînement",
 "images": [
-"images/club-bb-215-0.webp",
-"images/club-bb-215-1.webp",
-"images/club-bb-215-2.webp",
-"images/club-bb-215-3.webp",
+"images/club-hd-215-0.webp",
+"images/club-hd-215-1.webp",
+"images/club-hd-215-2.webp",
+"images/club-hd-215-3.webp",
 "images/ffjda-p-ph-te-guruma.webp",
 "images/ffjda-k-te-guruma-k-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=P-4HUgB_rK4",
 "legendes": {
-"images/club-bb-215-0.webp": "Étape 1",
-"images/club-bb-215-1.webp": "Étape 2",
-"images/club-bb-215-2.webp": "Étape 3",
-"images/club-bb-215-3.webp": "Étape 4",
+"images/club-hd-215-0.webp": "Étape 1",
+"images/club-hd-215-1.webp": "Étape 2",
+"images/club-hd-215-2.webp": "Étape 3",
+"images/club-hd-215-3.webp": "Étape 4",
 "images/ffjda-p-ph-te-guruma.webp": "Photo : position clé",
 "images/ffjda-k-te-guruma-k-0.webp": "Photo"
 },
-"vignette": "images/club-bb-215-2.webp"
+"vignette": "images/club-hd-215-2.webp"
 },
 {
 "id": "n158_yl7vo",
 "nom": "Ushiro-goshi",
 "fr": "",
 "images": [
-"images/club-bb-254-0.webp",
-"images/club-bb-254-1.webp",
-"images/club-bb-254-2.webp",
-"images/club-bb-254-3.webp",
+"images/club-hd-254-0.webp",
+"images/club-hd-254-1.webp",
+"images/club-hd-254-2.webp",
+"images/club-hd-254-3.webp",
 "images/ffjda-p-ph-ushiro-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ORIYstuxYT8",
 "legendes": {
-"images/club-bb-254-0.webp": "Étape 1",
-"images/club-bb-254-1.webp": "Étape 2",
-"images/club-bb-254-2.webp": "Étape 3",
-"images/club-bb-254-3.webp": "Étape 4",
+"images/club-hd-254-0.webp": "Étape 1",
+"images/club-hd-254-1.webp": "Étape 2",
+"images/club-hd-254-2.webp": "Étape 3",
+"images/club-hd-254-3.webp": "Étape 4",
 "images/ffjda-p-ph-ushiro-goshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-254-2.webp"
+"vignette": "images/club-hd-254-2.webp"
 },
 {
 "id": "n159_svuvf",
 "nom": "Tomoe-nage",
 "fr": "",
 "images": [
-"images/club-bb-220-0.webp",
-"images/club-bb-220-1.webp",
-"images/club-bb-220-2.webp",
-"images/club-bb-220-3.webp",
+"images/club-hd-220-0.webp",
+"images/club-hd-220-1.webp",
+"images/club-hd-220-2.webp",
+"images/club-hd-220-3.webp",
 "images/ffjda-p-ph-tomoe-nage.webp",
 "images/ffjda-k-tomoe-k-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=880WbHvHv6A",
 "legendes": {
-"images/club-bb-220-0.webp": "Étape 1",
-"images/club-bb-220-1.webp": "Étape 2",
-"images/club-bb-220-2.webp": "Étape 3",
-"images/club-bb-220-3.webp": "Étape 4",
+"images/club-hd-220-0.webp": "Étape 1",
+"images/club-hd-220-1.webp": "Étape 2",
+"images/club-hd-220-2.webp": "Étape 3",
+"images/club-hd-220-3.webp": "Étape 4",
 "images/ffjda-p-ph-tomoe-nage.webp": "Photo : position clé",
 "images/ffjda-k-tomoe-k-0.webp": "Photo"
 },
-"vignette": "images/club-bb-220-2.webp"
+"vignette": "images/club-hd-220-2.webp"
 },
 {
 "id": "n160_rggw2",
@@ -3002,16 +3004,16 @@
 "images/ffjda-k-tettsui-oroshi-0.webp",
 "images/ffjda-k-tettsui-oroshi-1.webp",
 "images/ffjda-k-tettsui-oroshi-2.webp",
-"images/club-d-219-0.webp",
-"images/club-d-219-1.webp"
+"images/club-hd-219-0.webp",
+"images/club-hd-219-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=GI_eb4wScCM",
 "legendes": {
 "images/ffjda-k-tettsui-oroshi-0.webp": "De profil",
 "images/ffjda-k-tettsui-oroshi-1.webp": "De face",
 "images/ffjda-k-tettsui-oroshi-2.webp": "En application",
-"images/club-d-219-0.webp": "Dessin : armé",
-"images/club-d-219-1.webp": "Dessin : impact"
+"images/club-hd-219-0.webp": "Dessin : armé",
+"images/club-hd-219-1.webp": "Dessin : impact"
 }
 },
 {
@@ -3020,12 +3022,12 @@
 "fr": "",
 "images": [
 "images/ffjda-k-naname-tsuki-0.webp",
-"images/club-bb-162-0.webp"
+"images/club-hd-162-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vanAz5YlqUA",
 "legendes": {
 "images/ffjda-k-naname-tsuki-0.webp": "En application",
-"images/club-bb-162-0.webp": "Dessin"
+"images/club-hd-162-0.webp": "Dessin"
 }
 },
 {
@@ -3036,18 +3038,18 @@
 "images/ffjda-k-hiza-geri-0.webp",
 "images/ffjda-k-hiza-geri-1.webp",
 "images/ffjda-k-hiza-geri-2.webp",
-"images/club-d-62-0.webp",
-"images/club-d-62-1.webp",
-"images/club-d-62-2.webp"
+"images/club-hd-62-0.webp",
+"images/club-hd-62-1.webp",
+"images/club-hd-62-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=GzF5InXaeKc",
 "legendes": {
 "images/ffjda-k-hiza-geri-0.webp": "De profil",
 "images/ffjda-k-hiza-geri-1.webp": "De face",
 "images/ffjda-k-hiza-geri-2.webp": "En application",
-"images/club-d-62-0.webp": "Étape 1",
-"images/club-d-62-1.webp": "Étape 2",
-"images/club-d-62-2.webp": "Étape 3"
+"images/club-hd-62-0.webp": "Étape 1",
+"images/club-hd-62-1.webp": "Étape 2",
+"images/club-hd-62-2.webp": "Étape 3"
 }
 },
 {
@@ -3058,18 +3060,18 @@
 "images/ffjda-k-kakato-geri-0.webp",
 "images/ffjda-k-kakato-geri-1.webp",
 "images/ffjda-k-kakato-geri-2.webp",
-"images/club-d-97-0.webp",
-"images/club-d-97-1.webp",
-"images/club-d-97-2.webp"
+"images/club-hd-97-0.webp",
+"images/club-hd-97-1.webp",
+"images/club-hd-97-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=0-JlVlW7t6Y",
 "legendes": {
 "images/ffjda-k-kakato-geri-0.webp": "De profil",
 "images/ffjda-k-kakato-geri-1.webp": "De face",
 "images/ffjda-k-kakato-geri-2.webp": "En application",
-"images/club-d-97-0.webp": "Étape 1",
-"images/club-d-97-1.webp": "Étape 2",
-"images/club-d-97-2.webp": "Étape 3"
+"images/club-hd-97-0.webp": "Étape 1",
+"images/club-hd-97-1.webp": "Étape 2",
+"images/club-hd-97-2.webp": "Étape 3"
 }
 }
 ]
@@ -3087,13 +3089,13 @@
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
-"images/club-d-92-0.webp"
+"images/club-hd-92-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-jodan-age-uke-0.webp": "De profil",
 "images/ffjda-k-jodan-age-uke-1.webp": "De face",
-"images/club-d-92-0.webp": "Dessin"
+"images/club-hd-92-0.webp": "Dessin"
 }
 }
 ]
@@ -3329,76 +3331,76 @@
 "nom": "Soto-maki-komi",
 "fr": "En déplacement et en enchaînement",
 "images": [
-"images/club-bb-200-0.webp",
-"images/club-bb-200-1.webp",
-"images/club-bb-200-2.webp",
-"images/club-bb-200-3.webp"
+"images/club-hd-200-0.webp",
+"images/club-hd-200-1.webp",
+"images/club-hd-200-2.webp",
+"images/club-hd-200-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bWG9O1BVKtQ",
 "legendes": {
-"images/club-bb-200-0.webp": "Étape 1",
-"images/club-bb-200-1.webp": "Étape 2",
-"images/club-bb-200-2.webp": "Étape 3",
-"images/club-bb-200-3.webp": "Étape 4"
+"images/club-hd-200-0.webp": "Étape 1",
+"images/club-hd-200-1.webp": "Étape 2",
+"images/club-hd-200-2.webp": "Étape 3",
+"images/club-hd-200-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-200-2.webp"
+"vignette": "images/club-hd-200-2.webp"
 },
 {
 "id": "n196_6ozn7",
 "nom": "Hane-goshi",
 "fr": "",
 "images": [
-"images/club-bb-56-0.webp",
-"images/club-bb-56-1.webp",
-"images/club-bb-56-2.webp",
-"images/club-bb-56-3.webp"
+"images/club-hd-56-0.webp",
+"images/club-hd-56-1.webp",
+"images/club-hd-56-2.webp",
+"images/club-hd-56-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=M9_7De6A1kk",
 "legendes": {
-"images/club-bb-56-0.webp": "Étape 1",
-"images/club-bb-56-1.webp": "Étape 2",
-"images/club-bb-56-2.webp": "Étape 3",
-"images/club-bb-56-3.webp": "Étape 4"
+"images/club-hd-56-0.webp": "Étape 1",
+"images/club-hd-56-1.webp": "Étape 2",
+"images/club-hd-56-2.webp": "Étape 3",
+"images/club-hd-56-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-56-2.webp"
+"vignette": "images/club-hd-56-2.webp"
 },
 {
 "id": "n197_2tma7",
 "nom": "Haraï-tsuri-komi-ashi",
 "fr": "",
 "images": [
-"images/club-bb-58-0.webp",
-"images/club-bb-58-1.webp",
-"images/club-bb-58-2.webp",
-"images/club-bb-58-3.webp"
+"images/club-hd-58-0.webp",
+"images/club-hd-58-1.webp",
+"images/club-hd-58-2.webp",
+"images/club-hd-58-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=gGPXvWL8VbE",
 "legendes": {
-"images/club-bb-58-0.webp": "Étape 1",
-"images/club-bb-58-1.webp": "Étape 2",
-"images/club-bb-58-2.webp": "Étape 3",
-"images/club-bb-58-3.webp": "Étape 4"
+"images/club-hd-58-0.webp": "Étape 1",
+"images/club-hd-58-1.webp": "Étape 2",
+"images/club-hd-58-2.webp": "Étape 3",
+"images/club-hd-58-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-58-2.webp"
+"vignette": "images/club-hd-58-2.webp"
 },
 {
 "id": "n198_kylw6",
 "nom": "Morote-gari",
 "fr": "",
 "images": [
-"images/club-bb-152-0.webp",
-"images/club-bb-152-1.webp",
-"images/club-bb-152-2.webp",
-"images/club-bb-152-3.webp"
+"images/club-hd-152-0.webp",
+"images/club-hd-152-1.webp",
+"images/club-hd-152-2.webp",
+"images/club-hd-152-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=BHLQS4K85bs",
 "legendes": {
-"images/club-bb-152-0.webp": "Étape 1",
-"images/club-bb-152-1.webp": "Étape 2",
-"images/club-bb-152-2.webp": "Étape 3",
-"images/club-bb-152-3.webp": "Étape 4"
+"images/club-hd-152-0.webp": "Étape 1",
+"images/club-hd-152-1.webp": "Étape 2",
+"images/club-hd-152-2.webp": "Étape 3",
+"images/club-hd-152-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-152-2.webp"
+"vignette": "images/club-hd-152-2.webp"
 }
 ]
 },
@@ -3554,10 +3556,10 @@
 "nom": "Kata-guruma",
 "fr": "En déplacement et en enchaînement",
 "images": [
-"images/club-bb-103-0.webp",
-"images/club-bb-103-1.webp",
-"images/club-bb-103-2.webp",
-"images/club-bb-103-3.webp",
+"images/club-hd-103-0.webp",
+"images/club-hd-103-1.webp",
+"images/club-hd-103-2.webp",
+"images/club-hd-103-3.webp",
 "images/ffjda-p-ph-kata-guruma.webp",
 "images/ffjda-k-nk-kata-0.webp",
 "images/ffjda-k-nk-kata-1.webp",
@@ -3565,96 +3567,96 @@
 ],
 "video": "https://www.youtube.com/watch?v=cnHRhSy8yi4",
 "legendes": {
-"images/club-bb-103-0.webp": "Étape 1",
-"images/club-bb-103-1.webp": "Étape 2",
-"images/club-bb-103-2.webp": "Étape 3",
-"images/club-bb-103-3.webp": "Étape 4",
+"images/club-hd-103-0.webp": "Étape 1",
+"images/club-hd-103-1.webp": "Étape 2",
+"images/club-hd-103-2.webp": "Étape 3",
+"images/club-hd-103-3.webp": "Étape 4",
 "images/ffjda-p-ph-kata-guruma.webp": "Photo : position clé",
 "images/ffjda-k-nk-kata-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-kata-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-kata-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-103-2.webp"
+"vignette": "images/club-hd-103-2.webp"
 },
 {
 "id": "n209_jjjdw",
 "nom": "Kuchiki-taoshi",
 "fr": "",
 "images": [
-"images/club-bb-126-0.webp",
-"images/club-bb-126-1.webp",
-"images/club-bb-126-2.webp",
+"images/club-hd-126-0.webp",
+"images/club-hd-126-1.webp",
+"images/club-hd-126-2.webp",
 "images/ffjda-k-kuchiki-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZNL47q1aJNY",
 "legendes": {
-"images/club-bb-126-0.webp": "Étape 1",
-"images/club-bb-126-1.webp": "Étape 2",
-"images/club-bb-126-2.webp": "Étape 3",
+"images/club-hd-126-0.webp": "Étape 1",
+"images/club-hd-126-1.webp": "Étape 2",
+"images/club-hd-126-2.webp": "Étape 3",
 "images/ffjda-k-kuchiki-0.webp": "Photo"
 },
-"vignette": "images/club-bb-126-2.webp"
+"vignette": "images/club-hd-126-2.webp"
 },
 {
 "id": "n210_ufold",
 "nom": "Kibisu-gaeshi",
 "fr": "",
 "images": [
-"images/club-bb-114-0.webp",
-"images/club-bb-114-1.webp",
-"images/club-bb-114-2.webp",
+"images/club-hd-114-0.webp",
+"images/club-hd-114-1.webp",
+"images/club-hd-114-2.webp",
 "images/ffjda-k-kibisu-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=tJylJYfBliA",
 "legendes": {
-"images/club-bb-114-0.webp": "Étape 1",
-"images/club-bb-114-1.webp": "Étape 2",
-"images/club-bb-114-2.webp": "Étape 3",
+"images/club-hd-114-0.webp": "Étape 1",
+"images/club-hd-114-1.webp": "Étape 2",
+"images/club-hd-114-2.webp": "Étape 3",
 "images/ffjda-k-kibisu-0.webp": "Photo"
 },
-"vignette": "images/club-bb-114-2.webp"
+"vignette": "images/club-hd-114-2.webp"
 },
 {
 "id": "n211_8otsy",
 "nom": "Utsuri-goshi",
 "fr": "",
 "images": [
-"images/club-bb-259-0.webp",
-"images/club-bb-259-1.webp",
-"images/club-bb-259-2.webp",
-"images/club-bb-259-3.webp",
+"images/club-hd-259-0.webp",
+"images/club-hd-259-1.webp",
+"images/club-hd-259-2.webp",
+"images/club-hd-259-3.webp",
 "images/ffjda-k-utsuri-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4pQd_bEnlf0",
 "legendes": {
-"images/club-bb-259-0.webp": "Étape 1",
-"images/club-bb-259-1.webp": "Étape 2",
-"images/club-bb-259-2.webp": "Étape 3",
-"images/club-bb-259-3.webp": "Étape 4",
+"images/club-hd-259-0.webp": "Étape 1",
+"images/club-hd-259-1.webp": "Étape 2",
+"images/club-hd-259-2.webp": "Étape 3",
+"images/club-hd-259-3.webp": "Étape 4",
 "images/ffjda-k-utsuri-0.webp": "Photo"
 },
-"vignette": "images/club-bb-259-2.webp"
+"vignette": "images/club-hd-259-2.webp"
 },
 {
 "id": "n212_ifung",
 "nom": "Ura-nage",
 "fr": "",
 "images": [
-"images/club-bb-247-0.webp",
-"images/club-bb-247-1.webp",
-"images/club-bb-247-2.webp",
-"images/club-bb-247-3.webp",
+"images/club-hd-247-0.webp",
+"images/club-hd-247-1.webp",
+"images/club-hd-247-2.webp",
+"images/club-hd-247-3.webp",
 "images/ffjda-k-ura-nage-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Fgi9b8DJ5sQ",
 "legendes": {
-"images/club-bb-247-0.webp": "Étape 1",
-"images/club-bb-247-1.webp": "Étape 2",
-"images/club-bb-247-2.webp": "Étape 3",
-"images/club-bb-247-3.webp": "Étape 4",
+"images/club-hd-247-0.webp": "Étape 1",
+"images/club-hd-247-1.webp": "Étape 2",
+"images/club-hd-247-2.webp": "Étape 3",
+"images/club-hd-247-3.webp": "Étape 4",
 "images/ffjda-k-ura-nage-0.webp": "Photo"
 },
-"vignette": "images/club-bb-247-2.webp"
+"vignette": "images/club-hd-247-2.webp"
 }
 ]
 },
@@ -3669,16 +3671,16 @@
 "nom": "Sankaku-jime",
 "fr": "",
 "images": [
-"images/club-bb-182-0.webp",
-"images/club-bb-182-1.webp",
-"images/club-bb-182-2.webp",
+"images/club-hd-182-0.webp",
+"images/club-hd-182-1.webp",
+"images/club-hd-182-2.webp",
 "images/ffjda-nat-172.webp"
 ],
 "video": "https://www.youtube.com/watch?v=lq1CUBRAm7s",
 "legendes": {
-"images/club-bb-182-0.webp": "Étape 1",
-"images/club-bb-182-1.webp": "Étape 2",
-"images/club-bb-182-2.webp": "Étape 3",
+"images/club-hd-182-0.webp": "Étape 1",
+"images/club-hd-182-1.webp": "Étape 2",
+"images/club-hd-182-2.webp": "Étape 3",
 "images/ffjda-nat-172.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-172.webp"
@@ -3688,42 +3690,42 @@
 "nom": "Yoko-guruma",
 "fr": "",
 "images": [
-"images/club-bb-262-0.webp",
-"images/club-bb-262-1.webp",
-"images/club-bb-262-2.webp",
-"images/club-bb-262-3.webp",
+"images/club-hd-262-0.webp",
+"images/club-hd-262-1.webp",
+"images/club-hd-262-2.webp",
+"images/club-hd-262-3.webp",
 "images/ffjda-p-ph-yoko-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=MehP6I5cY2c",
 "legendes": {
-"images/club-bb-262-0.webp": "Étape 1",
-"images/club-bb-262-1.webp": "Étape 2",
-"images/club-bb-262-2.webp": "Étape 3",
-"images/club-bb-262-3.webp": "Étape 4",
+"images/club-hd-262-0.webp": "Étape 1",
+"images/club-hd-262-1.webp": "Étape 2",
+"images/club-hd-262-2.webp": "Étape 3",
+"images/club-hd-262-3.webp": "Étape 4",
 "images/ffjda-p-ph-yoko-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-262-2.webp"
+"vignette": "images/club-hd-262-2.webp"
 },
 {
 "id": "n216_mdwcv",
 "nom": "Sumi-gaeshi",
 "fr": "",
 "images": [
-"images/club-bb-203-0.webp",
-"images/club-bb-203-1.webp",
-"images/club-bb-203-2.webp",
-"images/club-bb-203-3.webp",
+"images/club-hd-203-0.webp",
+"images/club-hd-203-1.webp",
+"images/club-hd-203-2.webp",
+"images/club-hd-203-3.webp",
 "images/ffjda-p-ph-sumi-gaeshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5VhduA5xkbA",
 "legendes": {
-"images/club-bb-203-0.webp": "Étape 1",
-"images/club-bb-203-1.webp": "Étape 2",
-"images/club-bb-203-2.webp": "Étape 3",
-"images/club-bb-203-3.webp": "Étape 4",
+"images/club-hd-203-0.webp": "Étape 1",
+"images/club-hd-203-1.webp": "Étape 2",
+"images/club-hd-203-2.webp": "Étape 3",
+"images/club-hd-203-3.webp": "Étape 4",
 "images/ffjda-p-ph-sumi-gaeshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-203-2.webp"
+"vignette": "images/club-hd-203-2.webp"
 },
 {
 "id": "n217_ymcf0",
@@ -3904,16 +3906,16 @@
 "fr": "",
 "images": [
 "images/ffjda-k-shiho-nage-0.webp",
-"images/club-bb-190-0.webp",
-"images/club-bb-190-1.webp",
-"images/club-bb-190-2.webp"
+"images/club-hd-190-0.webp",
+"images/club-hd-190-1.webp",
+"images/club-hd-190-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yrxY8NJnUbw",
 "legendes": {
 "images/ffjda-k-shiho-nage-0.webp": "Photo : la saisie",
-"images/club-bb-190-0.webp": "Étape 1",
-"images/club-bb-190-1.webp": "Étape 2",
-"images/club-bb-190-2.webp": "Étape 3"
+"images/club-hd-190-0.webp": "Étape 1",
+"images/club-hd-190-1.webp": "Étape 2",
+"images/club-hd-190-2.webp": "Étape 3"
 }
 },
 {
@@ -3922,20 +3924,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
-"images/club-bb-122-0.webp",
-"images/club-bb-122-1.webp",
-"images/club-bb-122-2.webp",
-"images/club-bb-122-3.webp",
-"images/club-bb-123-0.webp"
+"images/club-hd-122-0.webp",
+"images/club-hd-122-1.webp",
+"images/club-hd-122-2.webp",
+"images/club-hd-123-0.webp",
+"images/club-hd-122-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bysK87iVM1k",
 "legendes": {
 "images/ffjda-k-kote-hineri-0.webp": "Photo : la clé",
-"images/club-bb-122-0.webp": "Étape 1",
-"images/club-bb-122-1.webp": "Étape 2",
-"images/club-bb-122-2.webp": "Détail de la saisie",
-"images/club-bb-122-3.webp": "Étape 3",
-"images/club-bb-123-0.webp": "Position de la main"
+"images/club-hd-122-0.webp": "Étape 1",
+"images/club-hd-122-1.webp": "Étape 2",
+"images/club-hd-122-2.webp": "Détail de la saisie",
+"images/club-hd-122-3.webp": "Étape 4",
+"images/club-hd-123-0.webp": "Étape 3 : position de la main"
 }
 },
 {
@@ -3944,14 +3946,14 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-mawashi-0.webp",
-"images/club-d-124-0.webp",
-"images/club-d-124-1.webp"
+"images/club-hd-124-0.webp",
+"images/club-hd-124-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5d1wtnabbq4",
 "legendes": {
 "images/ffjda-k-kote-mawashi-0.webp": "Photo : la clé",
-"images/club-d-124-0.webp": "Contrôle",
-"images/club-d-124-1.webp": "Détail de la saisie"
+"images/club-hd-124-0.webp": "Contrôle",
+"images/club-hd-124-1.webp": "Détail de la saisie"
 }
 },
 {
@@ -3960,20 +3962,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
-"images/club-bb-121-0.webp",
-"images/club-bb-121-1.webp",
-"images/club-bb-121-2.webp",
-"images/club-bb-121-3.webp",
-"images/club-bb-121-4.webp"
+"images/club-hd-121-0.webp",
+"images/club-hd-121-1.webp",
+"images/club-hd-121-2.webp",
+"images/club-hd-121-3.webp",
+"images/club-hd-121-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yWwsz-17tSU",
 "legendes": {
 "images/ffjda-k-kote-gaeshi-0.webp": "Photo : la saisie",
-"images/club-bb-121-0.webp": "Étape 1",
-"images/club-bb-121-1.webp": "Étape 2",
-"images/club-bb-121-2.webp": "Détail de la saisie",
-"images/club-bb-121-3.webp": "Étape 3",
-"images/club-bb-121-4.webp": "Détail du contrôle"
+"images/club-hd-121-0.webp": "Étape 1",
+"images/club-hd-121-1.webp": "Étape 2",
+"images/club-hd-121-2.webp": "Détail de la saisie",
+"images/club-hd-121-3.webp": "Étape 3",
+"images/club-hd-121-4.webp": "Détail du contrôle"
 }
 },
 {
@@ -4011,19 +4013,19 @@
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
-"images/club-d-224-0.webp",
-"images/club-d-224-1.webp",
-"images/club-d-224-2.webp",
-"images/club-d-224-3.webp"
+"images/club-hd-224-0.webp",
+"images/club-hd-224-1.webp",
+"images/club-hd-224-2.webp",
+"images/club-hd-224-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-uchi-uke-0.webp": "De profil",
 "images/ffjda-k-uchi-uke-1.webp": "De face",
-"images/club-d-224-0.webp": "Étape 1",
-"images/club-d-224-1.webp": "Étape 2",
-"images/club-d-224-2.webp": "Étape 3",
-"images/club-d-224-3.webp": "Étape 4"
+"images/club-hd-224-0.webp": "Étape 1",
+"images/club-hd-224-1.webp": "Étape 2",
+"images/club-hd-224-2.webp": "Étape 3",
+"images/club-hd-224-3.webp": "Étape 4"
 }
 }
 ]
@@ -4360,10 +4362,10 @@
 "nom": "Uki-otoshi",
 "fr": "",
 "images": [
-"images/club-bb-244-0.webp",
-"images/club-bb-244-1.webp",
-"images/club-bb-244-2.webp",
-"images/club-bb-244-3.webp",
+"images/club-hd-244-0.webp",
+"images/club-hd-244-1.webp",
+"images/club-hd-244-2.webp",
+"images/club-hd-244-3.webp",
 "images/ffjda-p-ph-uki-otoshi.webp",
 "images/ffjda-k-nk-uki-otoshi-0.webp",
 "images/ffjda-k-nk-uki-otoshi-1.webp",
@@ -4371,26 +4373,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=6H5tmncOY4Q",
 "legendes": {
-"images/club-bb-244-0.webp": "Étape 1",
-"images/club-bb-244-1.webp": "Étape 2",
-"images/club-bb-244-2.webp": "Étape 3",
-"images/club-bb-244-3.webp": "Étape 4",
+"images/club-hd-244-0.webp": "Étape 1",
+"images/club-hd-244-1.webp": "Étape 2",
+"images/club-hd-244-2.webp": "Étape 3",
+"images/club-hd-244-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-otoshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-otoshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-otoshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-otoshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-244-2.webp"
+"vignette": "images/club-hd-244-2.webp"
 },
 {
 "id": "n257_uabui",
 "nom": "Ippon-seoi-nage",
 "fr": "",
 "images": [
-"images/club-bb-67-0.webp",
-"images/club-bb-67-1.webp",
-"images/club-bb-67-2.webp",
-"images/club-bb-67-3.webp",
+"images/club-hd-67-0.webp",
+"images/club-hd-67-1.webp",
+"images/club-hd-67-2.webp",
+"images/club-hd-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -4398,26 +4400,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-bb-67-0.webp": "Étape 1",
-"images/club-bb-67-1.webp": "Étape 2",
-"images/club-bb-67-2.webp": "Étape 3",
-"images/club-bb-67-3.webp": "Étape 4",
+"images/club-hd-67-0.webp": "Étape 1",
+"images/club-hd-67-1.webp": "Étape 2",
+"images/club-hd-67-2.webp": "Étape 3",
+"images/club-hd-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-67-2.webp"
+"vignette": "images/club-hd-67-2.webp"
 },
 {
 "id": "n258_r4bd9",
 "nom": "Kata-guruma",
 "fr": "",
 "images": [
-"images/club-bb-103-0.webp",
-"images/club-bb-103-1.webp",
-"images/club-bb-103-2.webp",
-"images/club-bb-103-3.webp",
+"images/club-hd-103-0.webp",
+"images/club-hd-103-1.webp",
+"images/club-hd-103-2.webp",
+"images/club-hd-103-3.webp",
 "images/ffjda-p-ph-kata-guruma.webp",
 "images/ffjda-k-nk-kata-0.webp",
 "images/ffjda-k-nk-kata-1.webp",
@@ -4425,16 +4427,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=cnHRhSy8yi4",
 "legendes": {
-"images/club-bb-103-0.webp": "Étape 1",
-"images/club-bb-103-1.webp": "Étape 2",
-"images/club-bb-103-2.webp": "Étape 3",
-"images/club-bb-103-3.webp": "Étape 4",
+"images/club-hd-103-0.webp": "Étape 1",
+"images/club-hd-103-1.webp": "Étape 2",
+"images/club-hd-103-2.webp": "Étape 3",
+"images/club-hd-103-3.webp": "Étape 4",
 "images/ffjda-p-ph-kata-guruma.webp": "Photo : position clé",
 "images/ffjda-k-nk-kata-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-kata-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-kata-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-103-2.webp"
+"vignette": "images/club-hd-103-2.webp"
 }
 ]
 },
@@ -4449,18 +4451,18 @@
 "nom": "Kata-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-106-0.webp",
-"images/club-bb-106-1.webp",
-"images/club-bb-106-2.webp",
-"images/club-bb-106-3.webp",
+"images/club-hd-106-0.webp",
+"images/club-hd-106-1.webp",
+"images/club-hd-106-2.webp",
+"images/club-hd-106-3.webp",
 "images/ffjda-nat-53.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3VZVUAmiMD8",
 "legendes": {
-"images/club-bb-106-0.webp": "Détail des mains",
-"images/club-bb-106-1.webp": "Étape 1",
-"images/club-bb-106-2.webp": "Étape 2",
-"images/club-bb-106-3.webp": "Étape 3",
+"images/club-hd-106-0.webp": "Détail des mains",
+"images/club-hd-106-1.webp": "Étape 1",
+"images/club-hd-106-2.webp": "Étape 2",
+"images/club-hd-106-3.webp": "Étape 3",
 "images/ffjda-nat-53.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-53.webp"
@@ -4470,18 +4472,18 @@
 "nom": "Nami-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-160-0.webp",
-"images/club-bb-160-1.webp",
-"images/club-bb-160-2.webp",
-"images/club-bb-160-3.webp",
+"images/club-hd-160-0.webp",
+"images/club-hd-160-1.webp",
+"images/club-hd-160-2.webp",
+"images/club-hd-160-3.webp",
 "images/ffjda-nat-161.webp"
 ],
 "video": "https://www.youtube.com/watch?v=k2cHry9HByQ",
 "legendes": {
-"images/club-bb-160-0.webp": "Détail des mains",
-"images/club-bb-160-1.webp": "Étape 1",
-"images/club-bb-160-2.webp": "Étape 2",
-"images/club-bb-160-3.webp": "Étape 3",
+"images/club-hd-160-0.webp": "Détail des mains",
+"images/club-hd-160-1.webp": "Étape 1",
+"images/club-hd-160-2.webp": "Étape 2",
+"images/club-hd-160-3.webp": "Étape 3",
 "images/ffjda-nat-161.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-161.webp"
@@ -4491,18 +4493,18 @@
 "nom": "Gyaku-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-48-0.webp",
-"images/club-bb-48-1.webp",
-"images/club-bb-48-2.webp",
-"images/club-bb-48-3.webp",
+"images/club-hd-48-0.webp",
+"images/club-hd-48-1.webp",
+"images/club-hd-48-2.webp",
+"images/club-hd-48-3.webp",
 "images/ffjda-nat-49.webp"
 ],
 "video": "https://www.youtube.com/watch?v=t3tQriIPdlI",
 "legendes": {
-"images/club-bb-48-0.webp": "Détail des mains",
-"images/club-bb-48-1.webp": "Étape 1",
-"images/club-bb-48-2.webp": "Étape 2",
-"images/club-bb-48-3.webp": "Étape 3",
+"images/club-hd-48-0.webp": "Détail des mains",
+"images/club-hd-48-1.webp": "Étape 1",
+"images/club-hd-48-2.webp": "Étape 2",
+"images/club-hd-48-3.webp": "Étape 3",
 "images/ffjda-nat-49.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-49.webp"
@@ -4512,16 +4514,16 @@
 "nom": "Hadaka-jime",
 "fr": "",
 "images": [
-"images/club-bb-52-0.webp",
-"images/club-bb-52-1.webp",
-"images/club-bb-52-2.webp",
+"images/club-hd-52-0.webp",
+"images/club-hd-52-1.webp",
+"images/club-hd-52-2.webp",
 "images/ffjda-nat-107.webp"
 ],
 "video": "https://www.youtube.com/watch?v=9f0n8jez7iA",
 "legendes": {
-"images/club-bb-52-0.webp": "Étape 1",
-"images/club-bb-52-1.webp": "Étape 2",
-"images/club-bb-52-2.webp": "Étape 3",
+"images/club-hd-52-0.webp": "Étape 1",
+"images/club-hd-52-1.webp": "Étape 2",
+"images/club-hd-52-2.webp": "Étape 3",
 "images/ffjda-nat-107.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-107.webp"
@@ -4531,16 +4533,16 @@
 "nom": "Okuri-eri-jime",
 "fr": "",
 "images": [
-"images/club-bb-171-0.webp",
-"images/club-bb-171-1.webp",
-"images/club-bb-171-2.webp",
+"images/club-hd-171-0.webp",
+"images/club-hd-171-1.webp",
+"images/club-hd-171-2.webp",
 "images/ffjda-nat-183.webp"
 ],
 "video": "https://www.youtube.com/watch?v=EiqyoVcIAi8",
 "legendes": {
-"images/club-bb-171-0.webp": "Étape 1",
-"images/club-bb-171-1.webp": "Étape 2",
-"images/club-bb-171-2.webp": "Étape 3",
+"images/club-hd-171-0.webp": "Étape 1",
+"images/club-hd-171-1.webp": "Étape 2",
+"images/club-hd-171-2.webp": "Étape 3",
 "images/ffjda-nat-183.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-183.webp"
@@ -4550,16 +4552,16 @@
 "nom": "Sankaku-jime",
 "fr": "",
 "images": [
-"images/club-bb-182-0.webp",
-"images/club-bb-182-1.webp",
-"images/club-bb-182-2.webp",
+"images/club-hd-182-0.webp",
+"images/club-hd-182-1.webp",
+"images/club-hd-182-2.webp",
 "images/ffjda-nat-172.webp"
 ],
 "video": "https://www.youtube.com/watch?v=lq1CUBRAm7s",
 "legendes": {
-"images/club-bb-182-0.webp": "Étape 1",
-"images/club-bb-182-1.webp": "Étape 2",
-"images/club-bb-182-2.webp": "Étape 3",
+"images/club-hd-182-0.webp": "Étape 1",
+"images/club-hd-182-1.webp": "Étape 2",
+"images/club-hd-182-2.webp": "Étape 3",
 "images/ffjda-nat-172.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-172.webp"
@@ -4569,14 +4571,14 @@
 "nom": "Kata-ha-jime",
 "fr": "",
 "images": [
-"images/club-bb-104-0.webp",
-"images/club-bb-104-1.webp",
+"images/club-hd-104-0.webp",
+"images/club-hd-104-1.webp",
 "images/ffjda-nat-105.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yaTGgRjnwB8",
 "legendes": {
-"images/club-bb-104-0.webp": "Étape 1",
-"images/club-bb-104-1.webp": "Étape 2",
+"images/club-hd-104-0.webp": "Étape 1",
+"images/club-hd-104-1.webp": "Étape 2",
 "images/ffjda-nat-105.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-105.webp"
@@ -4586,16 +4588,16 @@
 "nom": "Kata-te-jime",
 "fr": "",
 "images": [
-"images/club-bb-108-0.webp",
-"images/club-bb-108-1.webp",
-"images/club-bb-108-2.webp",
+"images/club-hd-108-0.webp",
+"images/club-hd-108-1.webp",
+"images/club-hd-108-2.webp",
 "images/ffjda-nat-109.webp"
 ],
 "video": "https://www.youtube.com/watch?v=cHeIs-fSqwE",
 "legendes": {
-"images/club-bb-108-0.webp": "Étape 1",
-"images/club-bb-108-1.webp": "Étape 2",
-"images/club-bb-108-2.webp": "Étape 3",
+"images/club-hd-108-0.webp": "Étape 1",
+"images/club-hd-108-1.webp": "Étape 2",
+"images/club-hd-108-2.webp": "Étape 3",
 "images/ffjda-nat-109.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-109.webp"
@@ -4811,10 +4813,10 @@
 "nom": "Uki-otoshi",
 "fr": "",
 "images": [
-"images/club-bb-244-0.webp",
-"images/club-bb-244-1.webp",
-"images/club-bb-244-2.webp",
-"images/club-bb-244-3.webp",
+"images/club-hd-244-0.webp",
+"images/club-hd-244-1.webp",
+"images/club-hd-244-2.webp",
+"images/club-hd-244-3.webp",
 "images/ffjda-p-ph-uki-otoshi.webp",
 "images/ffjda-k-nk-uki-otoshi-0.webp",
 "images/ffjda-k-nk-uki-otoshi-1.webp",
@@ -4822,26 +4824,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=6H5tmncOY4Q",
 "legendes": {
-"images/club-bb-244-0.webp": "Étape 1",
-"images/club-bb-244-1.webp": "Étape 2",
-"images/club-bb-244-2.webp": "Étape 3",
-"images/club-bb-244-3.webp": "Étape 4",
+"images/club-hd-244-0.webp": "Étape 1",
+"images/club-hd-244-1.webp": "Étape 2",
+"images/club-hd-244-2.webp": "Étape 3",
+"images/club-hd-244-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-otoshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-otoshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-otoshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-otoshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-244-2.webp"
+"vignette": "images/club-hd-244-2.webp"
 },
 {
 "id": "n281_fq919",
 "nom": "Ippon-seoi-nage",
 "fr": "",
 "images": [
-"images/club-bb-67-0.webp",
-"images/club-bb-67-1.webp",
-"images/club-bb-67-2.webp",
-"images/club-bb-67-3.webp",
+"images/club-hd-67-0.webp",
+"images/club-hd-67-1.webp",
+"images/club-hd-67-2.webp",
+"images/club-hd-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -4849,26 +4851,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-bb-67-0.webp": "Étape 1",
-"images/club-bb-67-1.webp": "Étape 2",
-"images/club-bb-67-2.webp": "Étape 3",
-"images/club-bb-67-3.webp": "Étape 4",
+"images/club-hd-67-0.webp": "Étape 1",
+"images/club-hd-67-1.webp": "Étape 2",
+"images/club-hd-67-2.webp": "Étape 3",
+"images/club-hd-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-67-2.webp"
+"vignette": "images/club-hd-67-2.webp"
 },
 {
 "id": "n282_ah22w",
 "nom": "Kata-guruma",
 "fr": "",
 "images": [
-"images/club-bb-103-0.webp",
-"images/club-bb-103-1.webp",
-"images/club-bb-103-2.webp",
-"images/club-bb-103-3.webp",
+"images/club-hd-103-0.webp",
+"images/club-hd-103-1.webp",
+"images/club-hd-103-2.webp",
+"images/club-hd-103-3.webp",
 "images/ffjda-p-ph-kata-guruma.webp",
 "images/ffjda-k-nk-kata-0.webp",
 "images/ffjda-k-nk-kata-1.webp",
@@ -4876,16 +4878,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=cnHRhSy8yi4",
 "legendes": {
-"images/club-bb-103-0.webp": "Étape 1",
-"images/club-bb-103-1.webp": "Étape 2",
-"images/club-bb-103-2.webp": "Étape 3",
-"images/club-bb-103-3.webp": "Étape 4",
+"images/club-hd-103-0.webp": "Étape 1",
+"images/club-hd-103-1.webp": "Étape 2",
+"images/club-hd-103-2.webp": "Étape 3",
+"images/club-hd-103-3.webp": "Étape 4",
 "images/ffjda-p-ph-kata-guruma.webp": "Photo : position clé",
 "images/ffjda-k-nk-kata-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-kata-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-kata-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-103-2.webp"
+"vignette": "images/club-hd-103-2.webp"
 }
 ]
 },
@@ -4900,10 +4902,10 @@
 "nom": "Uki-goshi",
 "fr": "",
 "images": [
-"images/club-bb-243-0.webp",
-"images/club-bb-243-1.webp",
-"images/club-bb-243-2.webp",
-"images/club-bb-243-3.webp",
+"images/club-hd-243-0.webp",
+"images/club-hd-243-1.webp",
+"images/club-hd-243-2.webp",
+"images/club-hd-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -4911,26 +4913,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-bb-243-0.webp": "Étape 1",
-"images/club-bb-243-1.webp": "Étape 2",
-"images/club-bb-243-2.webp": "Étape 3",
-"images/club-bb-243-3.webp": "Étape 4",
+"images/club-hd-243-0.webp": "Étape 1",
+"images/club-hd-243-1.webp": "Étape 2",
+"images/club-hd-243-2.webp": "Étape 3",
+"images/club-hd-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-243-2.webp"
+"vignette": "images/club-hd-243-2.webp"
 },
 {
 "id": "n285_okvdf",
 "nom": "Haraï-goshi",
 "fr": "",
 "images": [
-"images/club-bb-57-0.webp",
-"images/club-bb-57-1.webp",
-"images/club-bb-57-2.webp",
-"images/club-bb-57-3.webp",
+"images/club-hd-57-0.webp",
+"images/club-hd-57-1.webp",
+"images/club-hd-57-2.webp",
+"images/club-hd-57-3.webp",
 "images/ffjda-p-ph-harai-goshi.webp",
 "images/ffjda-k-nk-harai-0.webp",
 "images/ffjda-k-nk-harai-1.webp",
@@ -4938,26 +4940,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=qTo8HlAAkOo",
 "legendes": {
-"images/club-bb-57-0.webp": "Étape 1",
-"images/club-bb-57-1.webp": "Étape 2",
-"images/club-bb-57-2.webp": "Étape 3",
-"images/club-bb-57-3.webp": "Étape 4",
+"images/club-hd-57-0.webp": "Étape 1",
+"images/club-hd-57-1.webp": "Étape 2",
+"images/club-hd-57-2.webp": "Étape 3",
+"images/club-hd-57-3.webp": "Étape 4",
 "images/ffjda-p-ph-harai-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-harai-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-harai-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-harai-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-57-2.webp"
+"vignette": "images/club-hd-57-2.webp"
 },
 {
 "id": "n286_rxxv0",
 "nom": "Tsuri-komi-goshi",
 "fr": "",
 "images": [
-"images/club-bb-221-0.webp",
-"images/club-bb-221-1.webp",
-"images/club-bb-221-2.webp",
-"images/club-bb-221-3.webp",
+"images/club-hd-221-0.webp",
+"images/club-hd-221-1.webp",
+"images/club-hd-221-2.webp",
+"images/club-hd-221-3.webp",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp",
 "images/ffjda-k-nk-tsuri-0.webp",
 "images/ffjda-k-nk-tsuri-1.webp",
@@ -4965,16 +4967,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=McfzA0yRVt4",
 "legendes": {
-"images/club-bb-221-0.webp": "Étape 1",
-"images/club-bb-221-1.webp": "Étape 2",
-"images/club-bb-221-2.webp": "Étape 3",
-"images/club-bb-221-3.webp": "Étape 4",
+"images/club-hd-221-0.webp": "Étape 1",
+"images/club-hd-221-1.webp": "Étape 2",
+"images/club-hd-221-2.webp": "Étape 3",
+"images/club-hd-221-3.webp": "Étape 4",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-tsuri-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-tsuri-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-tsuri-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-221-2.webp"
+"vignette": "images/club-hd-221-2.webp"
 }
 ]
 },
@@ -4989,22 +4991,22 @@
 "nom": "Kata-gatame",
 "fr": "",
 "images": [
-"images/club-bb-100-0.webp",
-"images/club-bb-100-1.webp",
-"images/club-bb-101-0.webp",
-"images/club-bb-101-1.webp",
-"images/club-bb-101-2.webp",
-"images/club-bb-101-3.webp",
+"images/club-hd-100-0.webp",
+"images/club-hd-100-1.webp",
+"images/club-hd-101-0.webp",
+"images/club-hd-101-1.webp",
+"images/club-hd-101-2.webp",
+"images/club-hd-101-3.webp",
 "images/ffjda-nat-102.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zQR3IOXxO_Q",
 "legendes": {
-"images/club-bb-100-0.webp": "Vue générale",
-"images/club-bb-100-1.webp": "Détail",
-"images/club-bb-101-0.webp": "Vue de côté",
-"images/club-bb-101-1.webp": "Vu du bas",
-"images/club-bb-101-2.webp": "Vue de face",
-"images/club-bb-101-3.webp": "Vu du bas (2)",
+"images/club-hd-100-0.webp": "Vue générale",
+"images/club-hd-100-1.webp": "Détail",
+"images/club-hd-101-0.webp": "Vue de côté",
+"images/club-hd-101-1.webp": "Vu du bas",
+"images/club-hd-101-2.webp": "Vue de face",
+"images/club-hd-101-3.webp": "Vu du bas (2)",
 "images/ffjda-nat-102.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-102.webp"
@@ -5014,14 +5016,14 @@
 "nom": "Makura-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-140-0.webp",
-"images/club-bb-140-1.webp",
+"images/club-hd-140-0.webp",
+"images/club-hd-140-1.webp",
 "images/ffjda-nat-141.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-140-0.webp": "Variation makura",
-"images/club-bb-140-1.webp": "Variation kashira",
+"images/club-hd-140-0.webp": "Variation makura",
+"images/club-hd-140-1.webp": "Variation kashira",
 "images/ffjda-nat-141.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-141.webp"
@@ -5039,14 +5041,14 @@
 "nom": "Ude-garami",
 "fr": "",
 "images": [
-"images/club-bb-225-0.webp",
-"images/club-bb-225-1.webp",
+"images/club-hd-225-0.webp",
+"images/club-hd-225-1.webp",
 "images/ffjda-nat-226.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AIlTvZb4RlE",
 "legendes": {
-"images/club-bb-225-0.webp": "Étape 1",
-"images/club-bb-225-1.webp": "Étape 2",
+"images/club-hd-225-0.webp": "Étape 1",
+"images/club-hd-225-1.webp": "Étape 2",
 "images/ffjda-nat-226.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-226.webp"
@@ -5056,15 +5058,15 @@
 "nom": "Ude-hishigi-ude-gatame",
 "fr": "",
 "images": [
-"images/club-bb-234-0.webp",
-"images/club-bb-234-1.webp",
+"images/club-hd-234-0.webp",
+"images/club-hd-234-1.webp",
 "images/ffjda-nat-235.webp",
 "images/ffjda-k-ude-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBf0aTma1VI",
 "legendes": {
-"images/club-bb-234-0.webp": "Étape 1",
-"images/club-bb-234-1.webp": "Étape 2",
+"images/club-hd-234-0.webp": "Étape 1",
+"images/club-hd-234-1.webp": "Étape 2",
 "images/ffjda-nat-235.webp": "Photo",
 "images/ffjda-k-ude-gatame-0.webp": "Photo : forme debout"
 },
@@ -5075,16 +5077,16 @@
 "nom": "Ude-hishigi-juji-gatame",
 "fr": "",
 "images": [
-"images/club-bb-232-0.webp",
-"images/club-bb-232-1.webp",
-"images/club-bb-232-2.webp",
+"images/club-hd-232-0.webp",
+"images/club-hd-232-1.webp",
+"images/club-hd-232-2.webp",
 "images/ffjda-nat-233.webp"
 ],
 "video": "https://www.youtube.com/watch?v=OWgSOlCuMXw",
 "legendes": {
-"images/club-bb-232-0.webp": "Étape 1",
-"images/club-bb-232-1.webp": "Étape 2",
-"images/club-bb-232-2.webp": "Étape 3",
+"images/club-hd-232-0.webp": "Étape 1",
+"images/club-hd-232-1.webp": "Étape 2",
+"images/club-hd-232-2.webp": "Étape 3",
 "images/ffjda-nat-233.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-233.webp"
@@ -5094,17 +5096,17 @@
 "nom": "Ude-hishigi-waki-gatame",
 "fr": "",
 "images": [
-"images/club-bb-236-0.webp",
-"images/club-bb-236-1.webp",
-"images/club-bb-236-2.webp",
+"images/club-hd-236-0.webp",
+"images/club-hd-236-1.webp",
+"images/club-hd-236-2.webp",
 "images/ffjda-nat-237.webp",
 "images/ffjda-k-waki-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8F5p1zuJRG0",
 "legendes": {
-"images/club-bb-236-0.webp": "Étape 1",
-"images/club-bb-236-1.webp": "Étape 2",
-"images/club-bb-236-2.webp": "Étape 3",
+"images/club-hd-236-0.webp": "Étape 1",
+"images/club-hd-236-1.webp": "Étape 2",
+"images/club-hd-236-2.webp": "Étape 3",
 "images/ffjda-nat-237.webp": "Photo",
 "images/ffjda-k-waki-gatame-0.webp": "Photo : forme debout"
 },
@@ -5115,15 +5117,15 @@
 "nom": "Ude-hishigi-hara-gatame",
 "fr": "",
 "images": [
-"images/club-bb-228-0.webp",
-"images/club-bb-228-1.webp",
+"images/club-hd-228-0.webp",
+"images/club-hd-228-1.webp",
 "images/ffjda-nat-229.webp",
 "images/ffjda-k-hara-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZzEycg8R_9M",
 "legendes": {
-"images/club-bb-228-0.webp": "Étape 1",
-"images/club-bb-228-1.webp": "Étape 2",
+"images/club-hd-228-0.webp": "Étape 1",
+"images/club-hd-228-1.webp": "Étape 2",
 "images/ffjda-nat-229.webp": "Photo",
 "images/ffjda-k-hara-gatame-0.webp": "Photo : forme debout"
 },
@@ -5134,16 +5136,16 @@
 "nom": "Ude-hishigi-hiza-gatame",
 "fr": "",
 "images": [
-"images/club-bb-230-0.webp",
-"images/club-bb-230-1.webp",
-"images/club-bb-230-2.webp",
+"images/club-hd-230-0.webp",
+"images/club-hd-230-1.webp",
+"images/club-hd-230-2.webp",
 "images/ffjda-nat-231.webp"
 ],
 "video": "https://www.youtube.com/watch?v=H2HtAJdiJcE",
 "legendes": {
-"images/club-bb-230-0.webp": "Étape 1",
-"images/club-bb-230-1.webp": "Étape 2",
-"images/club-bb-230-2.webp": "Étape 3",
+"images/club-hd-230-0.webp": "Étape 1",
+"images/club-hd-230-1.webp": "Étape 2",
+"images/club-hd-230-2.webp": "Étape 3",
 "images/ffjda-nat-231.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-231.webp"
@@ -5265,15 +5267,15 @@
 "nom": "Ude-hishigi-ude-gatame",
 "fr": "",
 "images": [
-"images/club-bb-234-0.webp",
-"images/club-bb-234-1.webp",
+"images/club-hd-234-0.webp",
+"images/club-hd-234-1.webp",
 "images/ffjda-nat-235.webp",
 "images/ffjda-k-ude-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBf0aTma1VI",
 "legendes": {
-"images/club-bb-234-0.webp": "Étape 1",
-"images/club-bb-234-1.webp": "Étape 2",
+"images/club-hd-234-0.webp": "Étape 1",
+"images/club-hd-234-1.webp": "Étape 2",
 "images/ffjda-nat-235.webp": "Photo",
 "images/ffjda-k-ude-gatame-0.webp": "Photo : forme debout"
 },
@@ -5284,17 +5286,17 @@
 "nom": "Ude-hishigi-waki-gatame",
 "fr": "",
 "images": [
-"images/club-bb-236-0.webp",
-"images/club-bb-236-1.webp",
-"images/club-bb-236-2.webp",
+"images/club-hd-236-0.webp",
+"images/club-hd-236-1.webp",
+"images/club-hd-236-2.webp",
 "images/ffjda-nat-237.webp",
 "images/ffjda-k-waki-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8F5p1zuJRG0",
 "legendes": {
-"images/club-bb-236-0.webp": "Étape 1",
-"images/club-bb-236-1.webp": "Étape 2",
-"images/club-bb-236-2.webp": "Étape 3",
+"images/club-hd-236-0.webp": "Étape 1",
+"images/club-hd-236-1.webp": "Étape 2",
+"images/club-hd-236-2.webp": "Étape 3",
 "images/ffjda-nat-237.webp": "Photo",
 "images/ffjda-k-waki-gatame-0.webp": "Photo : forme debout"
 },
@@ -5305,15 +5307,15 @@
 "nom": "Ude-hishigi-hara-gatame",
 "fr": "",
 "images": [
-"images/club-bb-228-0.webp",
-"images/club-bb-228-1.webp",
+"images/club-hd-228-0.webp",
+"images/club-hd-228-1.webp",
 "images/ffjda-nat-229.webp",
 "images/ffjda-k-hara-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZzEycg8R_9M",
 "legendes": {
-"images/club-bb-228-0.webp": "Étape 1",
-"images/club-bb-228-1.webp": "Étape 2",
+"images/club-hd-228-0.webp": "Étape 1",
+"images/club-hd-228-1.webp": "Étape 2",
 "images/ffjda-nat-229.webp": "Photo",
 "images/ffjda-k-hara-gatame-0.webp": "Photo : forme debout"
 },
@@ -5378,15 +5380,15 @@
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
-"images/club-d-43-0.webp",
-"images/club-d-43-1.webp"
+"images/club-hd-43-0.webp",
+"images/club-hd-43-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-gedan-barai-0.webp": "De profil",
 "images/ffjda-k-gedan-barai-1.webp": "De face",
-"images/club-d-43-0.webp": "Dessin : position finale",
-"images/club-d-43-1.webp": "Dessin : trajectoire"
+"images/club-hd-43-0.webp": "Dessin : position finale",
+"images/club-hd-43-1.webp": "Dessin : trajectoire"
 }
 },
 {
@@ -5395,12 +5397,14 @@
 "fr": "",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
-"images/ffjda-k-soto-uke-1.webp"
+"images/ffjda-k-soto-uke-1.webp",
+"images/club-hd-soto-uke.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-soto-uke-0.webp": "De profil",
-"images/ffjda-k-soto-uke-1.webp": "De face"
+"images/ffjda-k-soto-uke-1.webp": "De face",
+"images/club-hd-soto-uke.webp": "Dessin"
 }
 },
 {
@@ -5410,13 +5414,13 @@
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
-"images/club-d-92-0.webp"
+"images/club-hd-92-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-jodan-age-uke-0.webp": "De profil",
 "images/ffjda-k-jodan-age-uke-1.webp": "De face",
-"images/club-d-92-0.webp": "Dessin"
+"images/club-hd-92-0.webp": "Dessin"
 }
 },
 {
@@ -5426,19 +5430,19 @@
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
-"images/club-d-224-0.webp",
-"images/club-d-224-1.webp",
-"images/club-d-224-2.webp",
-"images/club-d-224-3.webp"
+"images/club-hd-224-0.webp",
+"images/club-hd-224-1.webp",
+"images/club-hd-224-2.webp",
+"images/club-hd-224-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-uchi-uke-0.webp": "De profil",
 "images/ffjda-k-uchi-uke-1.webp": "De face",
-"images/club-d-224-0.webp": "Étape 1",
-"images/club-d-224-1.webp": "Étape 2",
-"images/club-d-224-2.webp": "Étape 3",
-"images/club-d-224-3.webp": "Étape 4"
+"images/club-hd-224-0.webp": "Étape 1",
+"images/club-hd-224-1.webp": "Étape 2",
+"images/club-hd-224-2.webp": "Étape 3",
+"images/club-hd-224-3.webp": "Étape 4"
 }
 }
 ]
@@ -5626,31 +5630,31 @@
 "nom": "O-goshi",
 "fr": "Grande bascule de la hanche",
 "images": [
-"images/club-bb-164-0.webp",
-"images/club-bb-164-1.webp",
-"images/club-bb-164-2.webp",
-"images/club-bb-164-3.webp",
+"images/club-hd-164-0.webp",
+"images/club-hd-164-1.webp",
+"images/club-hd-164-2.webp",
+"images/club-hd-164-3.webp",
 "images/ffjda-p-ph-o-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yhu1mfy2vJ4",
 "legendes": {
-"images/club-bb-164-0.webp": "Étape 1",
-"images/club-bb-164-1.webp": "Étape 2",
-"images/club-bb-164-2.webp": "Étape 3",
-"images/club-bb-164-3.webp": "Étape 4",
+"images/club-hd-164-0.webp": "Étape 1",
+"images/club-hd-164-1.webp": "Étape 2",
+"images/club-hd-164-2.webp": "Étape 3",
+"images/club-hd-164-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-goshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-164-2.webp"
+"vignette": "images/club-hd-164-2.webp"
 },
 {
 "id": "n329_csdiz",
 "nom": "Uki-goshi",
 "fr": "Tour de hanche simple",
 "images": [
-"images/club-bb-243-0.webp",
-"images/club-bb-243-1.webp",
-"images/club-bb-243-2.webp",
-"images/club-bb-243-3.webp",
+"images/club-hd-243-0.webp",
+"images/club-hd-243-1.webp",
+"images/club-hd-243-2.webp",
+"images/club-hd-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -5658,16 +5662,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-bb-243-0.webp": "Étape 1",
-"images/club-bb-243-1.webp": "Étape 2",
-"images/club-bb-243-2.webp": "Étape 3",
-"images/club-bb-243-3.webp": "Étape 4",
+"images/club-hd-243-0.webp": "Étape 1",
+"images/club-hd-243-1.webp": "Étape 2",
+"images/club-hd-243-2.webp": "Étape 3",
+"images/club-hd-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-243-2.webp"
+"vignette": "images/club-hd-243-2.webp"
 }
 ]
 },
@@ -5682,10 +5686,10 @@
 "nom": "Ippon-seoi-nage",
 "fr": "Projection par une épaule",
 "images": [
-"images/club-bb-67-0.webp",
-"images/club-bb-67-1.webp",
-"images/club-bb-67-2.webp",
-"images/club-bb-67-3.webp",
+"images/club-hd-67-0.webp",
+"images/club-hd-67-1.webp",
+"images/club-hd-67-2.webp",
+"images/club-hd-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -5693,16 +5697,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-bb-67-0.webp": "Étape 1",
-"images/club-bb-67-1.webp": "Étape 2",
-"images/club-bb-67-2.webp": "Étape 3",
-"images/club-bb-67-3.webp": "Étape 4",
+"images/club-hd-67-0.webp": "Étape 1",
+"images/club-hd-67-1.webp": "Étape 2",
+"images/club-hd-67-2.webp": "Étape 3",
+"images/club-hd-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-67-2.webp"
+"vignette": "images/club-hd-67-2.webp"
 }
 ]
 },
@@ -5717,63 +5721,63 @@
 "nom": "De-ashi-barai",
 "fr": "Balayage du pied avancé",
 "images": [
-"images/club-bb-19-0.webp",
-"images/club-bb-19-1.webp",
-"images/club-bb-19-2.webp",
-"images/club-bb-19-3.webp",
+"images/club-hd-19-0.webp",
+"images/club-hd-19-1.webp",
+"images/club-hd-19-2.webp",
+"images/club-hd-19-3.webp",
 "images/ffjda-p-ph-de-ashi-barai.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4BUUvqxi_Kk",
 "legendes": {
-"images/club-bb-19-0.webp": "Étape 1",
-"images/club-bb-19-1.webp": "Étape 2",
-"images/club-bb-19-2.webp": "Étape 3",
-"images/club-bb-19-3.webp": "Étape 4",
+"images/club-hd-19-0.webp": "Étape 1",
+"images/club-hd-19-1.webp": "Étape 2",
+"images/club-hd-19-2.webp": "Étape 3",
+"images/club-hd-19-3.webp": "Étape 4",
 "images/ffjda-p-ph-de-ashi-barai.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-19-2.webp"
+"vignette": "images/club-hd-19-2.webp"
 },
 {
 "id": "n334_59ilu",
 "nom": "Hiza-guruma",
 "fr": "Roue autour du genou",
 "images": [
-"images/club-bb-63-0.webp",
-"images/club-bb-63-1.webp",
-"images/club-bb-63-2.webp",
-"images/club-bb-63-3.webp",
+"images/club-hd-63-0.webp",
+"images/club-hd-63-1.webp",
+"images/club-hd-63-2.webp",
+"images/club-hd-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=JPJx9-oAVns",
 "legendes": {
-"images/club-bb-63-0.webp": "Étape 1",
-"images/club-bb-63-1.webp": "Étape 2",
-"images/club-bb-63-2.webp": "Étape 3",
-"images/club-bb-63-3.webp": "Étape 4",
+"images/club-hd-63-0.webp": "Étape 1",
+"images/club-hd-63-1.webp": "Étape 2",
+"images/club-hd-63-2.webp": "Étape 3",
+"images/club-hd-63-3.webp": "Étape 4",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-63-2.webp"
+"vignette": "images/club-hd-63-2.webp"
 },
 {
 "id": "n335_y7jj3",
 "nom": "O-soto-gari",
 "fr": "Grand fauchage extérieur",
 "images": [
-"images/club-bb-165-0.webp",
-"images/club-bb-165-1.webp",
-"images/club-bb-165-2.webp",
-"images/club-bb-165-3.webp",
+"images/club-hd-165-0.webp",
+"images/club-hd-165-1.webp",
+"images/club-hd-165-2.webp",
+"images/club-hd-165-3.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
 "legendes": {
-"images/club-bb-165-0.webp": "Étape 1",
-"images/club-bb-165-1.webp": "Étape 2",
-"images/club-bb-165-2.webp": "Étape 3",
-"images/club-bb-165-3.webp": "Étape 4",
+"images/club-hd-165-0.webp": "Étape 1",
+"images/club-hd-165-1.webp": "Étape 2",
+"images/club-hd-165-2.webp": "Étape 3",
+"images/club-hd-165-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-165-2.webp"
+"vignette": "images/club-hd-165-2.webp"
 }
 ]
 },
@@ -5788,14 +5792,14 @@
 "nom": "Hon-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-64-0.webp",
-"images/club-bb-64-1.webp",
+"images/club-hd-64-0.webp",
+"images/club-hd-64-1.webp",
 "images/ffjda-nat-265.webp"
 ],
 "video": "https://www.youtube.com/watch?v=NDaQuJOFBYk",
 "legendes": {
-"images/club-bb-64-0.webp": "Vu de devant",
-"images/club-bb-64-1.webp": "Vu de derrière",
+"images/club-hd-64-0.webp": "Vu de devant",
+"images/club-hd-64-1.webp": "Vu de derrière",
 "images/ffjda-nat-265.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-265.webp"
@@ -5805,14 +5809,14 @@
 "nom": "Yoko-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-264-0.webp",
-"images/club-bb-264-1.webp",
+"images/club-hd-264-0.webp",
+"images/club-hd-264-1.webp",
 "images/ffjda-nat-99.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TT7XJVSEQxA",
 "legendes": {
-"images/club-bb-264-0.webp": "Vu de devant",
-"images/club-bb-264-1.webp": "Vu de derrière",
+"images/club-hd-264-0.webp": "Vu de devant",
+"images/club-hd-264-1.webp": "Vu de derrière",
 "images/ffjda-nat-99.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-99.webp"
@@ -5822,14 +5826,14 @@
 "nom": "Kami-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-98-0.webp",
-"images/club-bb-98-1.webp",
+"images/club-hd-98-0.webp",
+"images/club-hd-98-1.webp",
 "images/ffjda-nat-65.webp"
 ],
 "video": "https://www.youtube.com/watch?v=HFuMjOv0WN8",
 "legendes": {
-"images/club-bb-98-0.webp": "Vue générale",
-"images/club-bb-98-1.webp": "Détail",
+"images/club-hd-98-0.webp": "Vue générale",
+"images/club-hd-98-1.webp": "Détail",
 "images/ffjda-nat-65.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-65.webp"
@@ -5849,15 +5853,15 @@
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
-"images/club-d-43-0.webp",
-"images/club-d-43-1.webp"
+"images/club-hd-43-0.webp",
+"images/club-hd-43-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-gedan-barai-0.webp": "De profil",
 "images/ffjda-k-gedan-barai-1.webp": "De face",
-"images/club-d-43-0.webp": "Dessin : position finale",
-"images/club-d-43-1.webp": "Dessin : trajectoire"
+"images/club-hd-43-0.webp": "Dessin : position finale",
+"images/club-hd-43-1.webp": "Dessin : trajectoire"
 }
 },
 {
@@ -5867,13 +5871,13 @@
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
-"images/club-d-92-0.webp"
+"images/club-hd-92-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-jodan-age-uke-0.webp": "De profil",
 "images/ffjda-k-jodan-age-uke-1.webp": "De face",
-"images/club-d-92-0.webp": "Dessin"
+"images/club-hd-92-0.webp": "Dessin"
 }
 }
 ]
@@ -5892,22 +5896,22 @@
 "images/ffjda-k-oi-tsuki-0.webp",
 "images/ffjda-k-oi-tsuki-1.webp",
 "images/ffjda-k-oi-tsuki-2.webp",
-"images/club-d-168-0.webp",
-"images/club-d-168-1.webp",
-"images/club-d-168-2.webp",
-"images/club-d-168-3.webp",
-"images/club-d-168-4.webp"
+"images/club-hd-168-0.webp",
+"images/club-hd-168-1.webp",
+"images/club-hd-168-2.webp",
+"images/club-hd-168-3.webp",
+"images/club-hd-168-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XNI14A6Z2EE",
 "legendes": {
 "images/ffjda-k-oi-tsuki-0.webp": "De profil",
 "images/ffjda-k-oi-tsuki-1.webp": "De face",
 "images/ffjda-k-oi-tsuki-2.webp": "En application",
-"images/club-d-168-0.webp": "Déplacement 1",
-"images/club-d-168-1.webp": "Déplacement 2",
-"images/club-d-168-2.webp": "Déplacement 3",
-"images/club-d-168-3.webp": "Déplacement 4",
-"images/club-d-168-4.webp": "Déplacement 5"
+"images/club-hd-168-0.webp": "Déplacement 1",
+"images/club-hd-168-1.webp": "Déplacement 2",
+"images/club-hd-168-2.webp": "Déplacement 3",
+"images/club-hd-168-3.webp": "Déplacement 4",
+"images/club-hd-168-4.webp": "Déplacement 5"
 }
 },
 {
@@ -5925,14 +5929,14 @@
 "images/ffjda-k-teisho-tsuki-0.webp",
 "images/ffjda-k-teisho-tsuki-1.webp",
 "images/ffjda-k-teisho-tsuki-2.webp",
-"images/club-d-216-0.webp"
+"images/club-hd-216-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=dweVGdppnFE",
 "legendes": {
 "images/ffjda-k-teisho-tsuki-0.webp": "De profil",
 "images/ffjda-k-teisho-tsuki-1.webp": "De face",
 "images/ffjda-k-teisho-tsuki-2.webp": "En application",
-"images/club-d-216-0.webp": "Dessin"
+"images/club-hd-216-0.webp": "Dessin"
 }
 },
 {
@@ -5940,12 +5944,12 @@
 "nom": "Shuto",
 "fr": "",
 "images": [
-"images/club-bb-192-0.webp",
+"images/club-hd-192-0.webp",
 "images/ffjda-p-duoc-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Dll4zVvdiLg",
 "legendes": {
-"images/club-bb-192-0.webp": "En application",
+"images/club-hd-192-0.webp": "En application",
 "images/ffjda-p-duoc-2.webp": "Jodan-naname-shuto"
 }
 }
@@ -5965,18 +5969,18 @@
 "images/ffjda-k-hiza-geri-0.webp",
 "images/ffjda-k-hiza-geri-1.webp",
 "images/ffjda-k-hiza-geri-2.webp",
-"images/club-d-62-0.webp",
-"images/club-d-62-1.webp",
-"images/club-d-62-2.webp"
+"images/club-hd-62-0.webp",
+"images/club-hd-62-1.webp",
+"images/club-hd-62-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=GzF5InXaeKc",
 "legendes": {
 "images/ffjda-k-hiza-geri-0.webp": "De profil",
 "images/ffjda-k-hiza-geri-1.webp": "De face",
 "images/ffjda-k-hiza-geri-2.webp": "En application",
-"images/club-d-62-0.webp": "Étape 1",
-"images/club-d-62-1.webp": "Étape 2",
-"images/club-d-62-2.webp": "Étape 3"
+"images/club-hd-62-0.webp": "Étape 1",
+"images/club-hd-62-1.webp": "Étape 2",
+"images/club-hd-62-2.webp": "Étape 3"
 }
 },
 {
@@ -5987,18 +5991,18 @@
 "images/ffjda-k-mae-geri-0.webp",
 "images/ffjda-k-mae-geri-1.webp",
 "images/ffjda-k-mae-geri-2.webp",
-"images/club-d-137-0.webp",
-"images/club-d-112-0.webp",
-"images/club-d-112-1.webp"
+"images/club-hd-137-0.webp",
+"images/club-hd-112-0.webp",
+"images/club-hd-112-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=KmT6x6Fh-8w",
 "legendes": {
 "images/ffjda-k-mae-geri-0.webp": "De profil",
 "images/ffjda-k-mae-geri-1.webp": "De face",
 "images/ffjda-k-mae-geri-2.webp": "En application",
-"images/club-d-137-0.webp": "Dessin",
-"images/club-d-112-0.webp": "Mae-geri-keage (fouetté)",
-"images/club-d-112-1.webp": "Mae-geri-kekomi (pénétrant)"
+"images/club-hd-137-0.webp": "Dessin",
+"images/club-hd-112-0.webp": "Mae-geri-keage (fouetté)",
+"images/club-hd-112-1.webp": "Mae-geri-kekomi (pénétrant)"
 }
 }
 ]
@@ -6015,20 +6019,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
-"images/club-bb-121-0.webp",
-"images/club-bb-121-1.webp",
-"images/club-bb-121-2.webp",
-"images/club-bb-121-3.webp",
-"images/club-bb-121-4.webp"
+"images/club-hd-121-0.webp",
+"images/club-hd-121-1.webp",
+"images/club-hd-121-2.webp",
+"images/club-hd-121-3.webp",
+"images/club-hd-121-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yWwsz-17tSU",
 "legendes": {
 "images/ffjda-k-kote-gaeshi-0.webp": "Photo : la saisie",
-"images/club-bb-121-0.webp": "Étape 1",
-"images/club-bb-121-1.webp": "Étape 2",
-"images/club-bb-121-2.webp": "Détail de la saisie",
-"images/club-bb-121-3.webp": "Étape 3",
-"images/club-bb-121-4.webp": "Détail du contrôle"
+"images/club-hd-121-0.webp": "Étape 1",
+"images/club-hd-121-1.webp": "Étape 2",
+"images/club-hd-121-2.webp": "Détail de la saisie",
+"images/club-hd-121-3.webp": "Étape 3",
+"images/club-hd-121-4.webp": "Détail du contrôle"
 }
 },
 {
@@ -6037,14 +6041,14 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-mawashi-0.webp",
-"images/club-d-124-0.webp",
-"images/club-d-124-1.webp"
+"images/club-hd-124-0.webp",
+"images/club-hd-124-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5d1wtnabbq4",
 "legendes": {
 "images/ffjda-k-kote-mawashi-0.webp": "Photo : la clé",
-"images/club-d-124-0.webp": "Contrôle",
-"images/club-d-124-1.webp": "Détail de la saisie"
+"images/club-hd-124-0.webp": "Contrôle",
+"images/club-hd-124-1.webp": "Détail de la saisie"
 }
 }
 ]
@@ -6123,10 +6127,10 @@
 "nom": "Harai-goshi",
 "fr": "Fauchage de hanche",
 "images": [
-"images/club-bb-57-0.webp",
-"images/club-bb-57-1.webp",
-"images/club-bb-57-2.webp",
-"images/club-bb-57-3.webp",
+"images/club-hd-57-0.webp",
+"images/club-hd-57-1.webp",
+"images/club-hd-57-2.webp",
+"images/club-hd-57-3.webp",
 "images/ffjda-p-ph-harai-goshi.webp",
 "images/ffjda-k-nk-harai-0.webp",
 "images/ffjda-k-nk-harai-1.webp",
@@ -6134,26 +6138,26 @@
 ],
 "video": "https://www.youtube.com/watch?v=qTo8HlAAkOo",
 "legendes": {
-"images/club-bb-57-0.webp": "Étape 1",
-"images/club-bb-57-1.webp": "Étape 2",
-"images/club-bb-57-2.webp": "Étape 3",
-"images/club-bb-57-3.webp": "Étape 4",
+"images/club-hd-57-0.webp": "Étape 1",
+"images/club-hd-57-1.webp": "Étape 2",
+"images/club-hd-57-2.webp": "Étape 3",
+"images/club-hd-57-3.webp": "Étape 4",
 "images/ffjda-p-ph-harai-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-harai-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-harai-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-harai-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-57-2.webp"
+"vignette": "images/club-hd-57-2.webp"
 },
 {
 "id": "n362_4s7hp",
 "nom": "Tsuri-komi-goshi",
 "fr": "Hanche pêchée",
 "images": [
-"images/club-bb-221-0.webp",
-"images/club-bb-221-1.webp",
-"images/club-bb-221-2.webp",
-"images/club-bb-221-3.webp",
+"images/club-hd-221-0.webp",
+"images/club-hd-221-1.webp",
+"images/club-hd-221-2.webp",
+"images/club-hd-221-3.webp",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp",
 "images/ffjda-k-nk-tsuri-0.webp",
 "images/ffjda-k-nk-tsuri-1.webp",
@@ -6161,16 +6165,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=McfzA0yRVt4",
 "legendes": {
-"images/club-bb-221-0.webp": "Étape 1",
-"images/club-bb-221-1.webp": "Étape 2",
-"images/club-bb-221-2.webp": "Étape 3",
-"images/club-bb-221-3.webp": "Étape 4",
+"images/club-hd-221-0.webp": "Étape 1",
+"images/club-hd-221-1.webp": "Étape 2",
+"images/club-hd-221-2.webp": "Étape 3",
+"images/club-hd-221-3.webp": "Étape 4",
 "images/ffjda-p-ph-tsuri-komi-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-tsuri-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-tsuri-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-tsuri-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-221-2.webp"
+"vignette": "images/club-hd-221-2.webp"
 }
 ]
 },
@@ -6185,19 +6189,19 @@
 "nom": "Morote-seoi-nage",
 "fr": "Projection d'épaule par deux mains",
 "images": [
-"images/club-bb-153-0.webp",
-"images/club-bb-153-1.webp",
-"images/club-bb-153-2.webp",
+"images/club-hd-153-0.webp",
+"images/club-hd-153-1.webp",
+"images/club-hd-153-2.webp",
 "images/ffjda-p-ph-morote-seoi-nage.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zIq0xI0ogxk",
 "legendes": {
-"images/club-bb-153-0.webp": "Étape 1",
-"images/club-bb-153-1.webp": "Étape 2",
-"images/club-bb-153-2.webp": "Étape 3",
+"images/club-hd-153-0.webp": "Étape 1",
+"images/club-hd-153-1.webp": "Étape 2",
+"images/club-hd-153-2.webp": "Étape 3",
 "images/ffjda-p-ph-morote-seoi-nage.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-153-2.webp"
+"vignette": "images/club-hd-153-2.webp"
 }
 ]
 },
@@ -6212,63 +6216,63 @@
 "nom": "O-uchi-gari",
 "fr": "Grand fauchage intérieur",
 "images": [
-"images/club-bb-167-0.webp",
-"images/club-bb-167-1.webp",
-"images/club-bb-167-2.webp",
-"images/club-bb-167-3.webp",
+"images/club-hd-167-0.webp",
+"images/club-hd-167-1.webp",
+"images/club-hd-167-2.webp",
+"images/club-hd-167-3.webp",
 "images/ffjda-p-ph-o-uchi-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=0itJFhV9pDQ",
 "legendes": {
-"images/club-bb-167-0.webp": "Étape 1",
-"images/club-bb-167-1.webp": "Étape 2",
-"images/club-bb-167-2.webp": "Étape 3",
-"images/club-bb-167-3.webp": "Étape 4",
+"images/club-hd-167-0.webp": "Étape 1",
+"images/club-hd-167-1.webp": "Étape 2",
+"images/club-hd-167-2.webp": "Étape 3",
+"images/club-hd-167-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-uchi-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-167-2.webp"
+"vignette": "images/club-hd-167-2.webp"
 },
 {
 "id": "n367_v0igf",
 "nom": "Ko-soto-gari",
 "fr": "Petit fauchage extérieur",
 "images": [
-"images/club-bb-116-0.webp",
-"images/club-bb-116-1.webp",
-"images/club-bb-116-2.webp",
-"images/club-bb-116-3.webp",
+"images/club-hd-116-0.webp",
+"images/club-hd-116-1.webp",
+"images/club-hd-116-2.webp",
+"images/club-hd-116-3.webp",
 "images/ffjda-p-ph-ko-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=jeQ541ScLB4",
 "legendes": {
-"images/club-bb-116-0.webp": "Étape 1",
-"images/club-bb-116-1.webp": "Étape 2",
-"images/club-bb-116-2.webp": "Étape 3",
-"images/club-bb-116-3.webp": "Étape 4",
+"images/club-hd-116-0.webp": "Étape 1",
+"images/club-hd-116-1.webp": "Étape 2",
+"images/club-hd-116-2.webp": "Étape 3",
+"images/club-hd-116-3.webp": "Étape 4",
 "images/ffjda-p-ph-ko-soto-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-116-2.webp"
+"vignette": "images/club-hd-116-2.webp"
 },
 {
 "id": "n368_xe697",
 "nom": "Sasae-tsurikomi-ashi",
 "fr": "Blocage du pied en pêchant",
 "images": [
-"images/club-bb-185-0.webp",
-"images/club-bb-185-1.webp",
-"images/club-bb-185-2.webp",
-"images/club-bb-185-3.webp",
+"images/club-hd-185-0.webp",
+"images/club-hd-185-1.webp",
+"images/club-hd-185-2.webp",
+"images/club-hd-185-3.webp",
 "images/ffjda-p-ph-sasae.webp"
 ],
 "video": "https://www.youtube.com/watch?v=699i--pvYmE",
 "legendes": {
-"images/club-bb-185-0.webp": "Étape 1",
-"images/club-bb-185-1.webp": "Étape 2",
-"images/club-bb-185-2.webp": "Étape 3",
-"images/club-bb-185-3.webp": "Étape 4",
+"images/club-hd-185-0.webp": "Étape 1",
+"images/club-hd-185-1.webp": "Étape 2",
+"images/club-hd-185-2.webp": "Étape 3",
+"images/club-hd-185-3.webp": "Étape 4",
 "images/ffjda-p-ph-sasae.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-185-2.webp"
+"vignette": "images/club-hd-185-2.webp"
 }
 ]
 },
@@ -6283,14 +6287,14 @@
 "nom": "Kuzure-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-127-0.webp",
-"images/club-bb-127-1.webp",
+"images/club-hd-127-0.webp",
+"images/club-hd-127-1.webp",
 "images/ffjda-nat-214.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-127-0.webp": "Vu de devant",
-"images/club-bb-127-1.webp": "Vu de derrière",
+"images/club-hd-127-0.webp": "Vu de devant",
+"images/club-hd-127-1.webp": "Vu de derrière",
 "images/ffjda-nat-214.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-214.webp"
@@ -6300,14 +6304,14 @@
 "nom": "Kuzure-yoko-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-131-0.webp",
-"images/club-bb-131-1.webp",
+"images/club-hd-131-0.webp",
+"images/club-hd-131-1.webp",
 "images/ffjda-nat-99.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TT7XJVSEQxA",
 "legendes": {
-"images/club-bb-131-0.webp": "Vu de devant",
-"images/club-bb-131-1.webp": "Vu de derrière",
+"images/club-hd-131-0.webp": "Vu de devant",
+"images/club-hd-131-1.webp": "Vu de derrière",
 "images/ffjda-nat-99.webp": "Forme de base : yoko-shiho-gatame"
 }
 },
@@ -6316,16 +6320,16 @@
 "nom": "Kuzure-kami-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-d-129-0.webp",
-"images/club-d-129-1.webp",
-"images/club-d-129-2.webp",
+"images/club-hd-129-0.webp",
+"images/club-hd-129-1.webp",
+"images/club-hd-129-2.webp",
 "images/ffjda-nat-130.webp"
 ],
 "video": "https://www.youtube.com/watch?v=YUrogQWdwiY",
 "legendes": {
-"images/club-d-129-0.webp": "Étape 1",
-"images/club-d-129-1.webp": "Étape 2",
-"images/club-d-129-2.webp": "Étape 3",
+"images/club-hd-129-0.webp": "Étape 1",
+"images/club-hd-129-1.webp": "Étape 2",
+"images/club-hd-129-2.webp": "Étape 3",
 "images/ffjda-nat-130.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-130.webp"
@@ -6335,18 +6339,18 @@
 "nom": "Tate-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-213-0.webp",
-"images/club-bb-213-1.webp",
-"images/club-bb-213-2.webp",
-"images/club-bb-213-3.webp",
+"images/club-hd-213-0.webp",
+"images/club-hd-213-1.webp",
+"images/club-hd-213-2.webp",
+"images/club-hd-213-3.webp",
 "images/ffjda-nat-128.webp"
 ],
 "video": "https://www.youtube.com/watch?v=55-rFmBx53g",
 "legendes": {
-"images/club-bb-213-0.webp": "Vue générale",
-"images/club-bb-213-1.webp": "Détail vu du bas",
-"images/club-bb-213-2.webp": "Vu de côté",
-"images/club-bb-213-3.webp": "Position des pieds",
+"images/club-hd-213-0.webp": "Vue générale",
+"images/club-hd-213-1.webp": "Détail vu du bas",
+"images/club-hd-213-2.webp": "Vu de côté",
+"images/club-hd-213-3.webp": "Position des pieds",
 "images/ffjda-nat-128.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-128.webp"
@@ -6364,18 +6368,18 @@
 "nom": "Gyaku-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-48-0.webp",
-"images/club-bb-48-1.webp",
-"images/club-bb-48-2.webp",
-"images/club-bb-48-3.webp",
+"images/club-hd-48-0.webp",
+"images/club-hd-48-1.webp",
+"images/club-hd-48-2.webp",
+"images/club-hd-48-3.webp",
 "images/ffjda-nat-49.webp"
 ],
 "video": "https://www.youtube.com/watch?v=t3tQriIPdlI",
 "legendes": {
-"images/club-bb-48-0.webp": "Détail des mains",
-"images/club-bb-48-1.webp": "Étape 1",
-"images/club-bb-48-2.webp": "Étape 2",
-"images/club-bb-48-3.webp": "Étape 3",
+"images/club-hd-48-0.webp": "Détail des mains",
+"images/club-hd-48-1.webp": "Étape 1",
+"images/club-hd-48-2.webp": "Étape 2",
+"images/club-hd-48-3.webp": "Étape 3",
 "images/ffjda-nat-49.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-49.webp"
@@ -6395,19 +6399,19 @@
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
-"images/club-d-224-0.webp",
-"images/club-d-224-1.webp",
-"images/club-d-224-2.webp",
-"images/club-d-224-3.webp"
+"images/club-hd-224-0.webp",
+"images/club-hd-224-1.webp",
+"images/club-hd-224-2.webp",
+"images/club-hd-224-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-uchi-uke-0.webp": "De profil",
 "images/ffjda-k-uchi-uke-1.webp": "De face",
-"images/club-d-224-0.webp": "Étape 1",
-"images/club-d-224-1.webp": "Étape 2",
-"images/club-d-224-2.webp": "Étape 3",
-"images/club-d-224-3.webp": "Étape 4"
+"images/club-hd-224-0.webp": "Étape 1",
+"images/club-hd-224-1.webp": "Étape 2",
+"images/club-hd-224-2.webp": "Étape 3",
+"images/club-hd-224-3.webp": "Étape 4"
 }
 },
 {
@@ -6416,12 +6420,14 @@
 "fr": "",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
-"images/ffjda-k-soto-uke-1.webp"
+"images/ffjda-k-soto-uke-1.webp",
+"images/club-hd-soto-uke.webp"
 ],
 "video": "https://www.youtube.com/watch?v=FVJ5YbyWZ8M",
 "legendes": {
 "images/ffjda-k-soto-uke-0.webp": "De profil",
-"images/ffjda-k-soto-uke-1.webp": "De face"
+"images/ffjda-k-soto-uke-1.webp": "De face",
+"images/club-hd-soto-uke.webp": "Dessin"
 }
 }
 ]
@@ -6437,19 +6443,19 @@
 "nom": "Keage - Kekomi",
 "fr": "Mae-geri-keage, mae-geri-kekomi, yoko-geri-keage, kekomi",
 "images": [
-"images/club-d-112-0.webp",
-"images/club-d-112-1.webp",
-"images/club-d-112-2.webp",
-"images/club-d-112-3.webp",
-"images/club-d-113-0.webp"
+"images/club-hd-112-0.webp",
+"images/club-hd-112-1.webp",
+"images/club-hd-112-2.webp",
+"images/club-hd-112-3.webp",
+"images/club-hd-113-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TTMa7f1ql6k",
 "legendes": {
-"images/club-d-112-0.webp": "Mae-geri-keage",
-"images/club-d-112-1.webp": "Mae-geri-kekomi",
-"images/club-d-112-2.webp": "Yoko-geri-keage",
-"images/club-d-112-3.webp": "Yoko-geri-kekomi",
-"images/club-d-113-0.webp": "Niveaux : jodan, chudan, gedan"
+"images/club-hd-112-0.webp": "Mae-geri-keage",
+"images/club-hd-112-1.webp": "Mae-geri-kekomi",
+"images/club-hd-112-2.webp": "Yoko-geri-keage",
+"images/club-hd-112-3.webp": "Yoko-geri-kekomi",
+"images/club-hd-113-0.webp": "Niveaux : jodan, chudan, gedan"
 }
 },
 {
@@ -6460,22 +6466,22 @@
 "images/ffjda-k-gyaku-tsuki-0.webp",
 "images/ffjda-k-gyaku-tsuki-1.webp",
 "images/ffjda-k-gyaku-tsuki-2.webp",
-"images/club-d-50-0.webp",
-"images/club-d-50-1.webp",
-"images/club-d-50-2.webp",
-"images/club-d-50-3.webp",
-"images/club-d-51-0.webp"
+"images/club-hd-50-0.webp",
+"images/club-hd-50-1.webp",
+"images/club-hd-50-2.webp",
+"images/club-hd-50-3.webp",
+"images/club-hd-51-0-b.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XNI14A6Z2EE",
 "legendes": {
 "images/ffjda-k-gyaku-tsuki-0.webp": "De profil",
 "images/ffjda-k-gyaku-tsuki-1.webp": "De face",
 "images/ffjda-k-gyaku-tsuki-2.webp": "En application",
-"images/club-d-50-0.webp": "Déplacement 1",
-"images/club-d-50-1.webp": "Déplacement 2",
-"images/club-d-50-2.webp": "Déplacement 3",
-"images/club-d-50-3.webp": "Déplacement 4",
-"images/club-d-51-0.webp": "Position finale"
+"images/club-hd-50-0.webp": "Déplacement 1",
+"images/club-hd-50-1.webp": "Déplacement 2",
+"images/club-hd-50-2.webp": "Déplacement 3",
+"images/club-hd-50-3.webp": "Déplacement 4",
+"images/club-hd-51-0-b.webp": "Position finale"
 }
 },
 {
@@ -6483,11 +6489,11 @@
 "nom": "Mawashi-tsuki",
 "fr": "",
 "images": [
-"images/club-bb-143-0.webp"
+"images/club-hd-143-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=VFUuVppzXmo",
 "legendes": {
-"images/club-bb-143-0.webp": "En application"
+"images/club-hd-143-0.webp": "En application"
 }
 },
 {
@@ -6496,12 +6502,12 @@
 "fr": "",
 "images": [
 "images/ffjda-k-naname-tsuki-0.webp",
-"images/club-bb-162-0.webp"
+"images/club-hd-162-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vanAz5YlqUA",
 "legendes": {
 "images/ffjda-k-naname-tsuki-0.webp": "En application",
-"images/club-bb-162-0.webp": "Dessin"
+"images/club-hd-162-0.webp": "Dessin"
 }
 }
 ]
@@ -6520,20 +6526,20 @@
 "images/ffjda-k-mawashi-geri-0.webp",
 "images/ffjda-k-mawashi-geri-1.webp",
 "images/ffjda-k-mawashi-geri-2.webp",
-"images/club-d-142-0.webp",
-"images/club-d-142-1.webp",
-"images/club-d-142-2.webp",
-"images/club-d-142-3.webp"
+"images/club-hd-142-0.webp",
+"images/club-hd-142-1.webp",
+"images/club-hd-142-2.webp",
+"images/club-hd-142-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4o80y_v2caY",
 "legendes": {
 "images/ffjda-k-mawashi-geri-0.webp": "De profil",
 "images/ffjda-k-mawashi-geri-1.webp": "De face",
 "images/ffjda-k-mawashi-geri-2.webp": "En application",
-"images/club-d-142-0.webp": "Étape 1",
-"images/club-d-142-1.webp": "Étape 2",
-"images/club-d-142-2.webp": "Étape 3",
-"images/club-d-142-3.webp": "Étape 4"
+"images/club-hd-142-0.webp": "Étape 1",
+"images/club-hd-142-1.webp": "Étape 2",
+"images/club-hd-142-2.webp": "Étape 3",
+"images/club-hd-142-3.webp": "Étape 4"
 }
 },
 {
@@ -6544,22 +6550,22 @@
 "images/ffjda-k-yoko-geri-0.webp",
 "images/ffjda-k-yoko-geri-1.webp",
 "images/ffjda-k-yoko-geri-2.webp",
-"images/club-d-260-0.webp",
-"images/club-d-260-1.webp",
-"images/club-d-260-2.webp",
-"images/club-d-112-2.webp",
-"images/club-d-112-3.webp"
+"images/club-hd-260-0.webp",
+"images/club-hd-260-1.webp",
+"images/club-hd-260-2.webp",
+"images/club-hd-112-2.webp",
+"images/club-hd-112-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Pye797lkisI",
 "legendes": {
 "images/ffjda-k-yoko-geri-0.webp": "De profil",
 "images/ffjda-k-yoko-geri-1.webp": "De face",
 "images/ffjda-k-yoko-geri-2.webp": "En application",
-"images/club-d-260-0.webp": "Étape 1",
-"images/club-d-260-1.webp": "Étape 2",
-"images/club-d-260-2.webp": "Étape 3",
-"images/club-d-112-2.webp": "Yoko-geri-keage (fouetté)",
-"images/club-d-112-3.webp": "Yoko-geri-kekomi (pénétrant)"
+"images/club-hd-260-0.webp": "Étape 1",
+"images/club-hd-260-1.webp": "Étape 2",
+"images/club-hd-260-2.webp": "Étape 3",
+"images/club-hd-112-2.webp": "Yoko-geri-keage (fouetté)",
+"images/club-hd-112-3.webp": "Yoko-geri-kekomi (pénétrant)"
 }
 },
 {
@@ -6570,20 +6576,20 @@
 "images/ffjda-k-ushiro-geri-0.webp",
 "images/ffjda-k-ushiro-geri-1.webp",
 "images/ffjda-k-ushiro-geri-2.webp",
-"images/club-d-251-0.webp",
-"images/club-d-251-1.webp",
-"images/club-d-251-2.webp",
-"images/club-d-251-3.webp"
+"images/club-hd-251-0.webp",
+"images/club-hd-251-1.webp",
+"images/club-hd-251-2.webp",
+"images/club-hd-251-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=W7y_-_uIg6A",
 "legendes": {
 "images/ffjda-k-ushiro-geri-0.webp": "De profil",
 "images/ffjda-k-ushiro-geri-1.webp": "De face",
 "images/ffjda-k-ushiro-geri-2.webp": "En application",
-"images/club-d-251-0.webp": "Étape 1",
-"images/club-d-251-1.webp": "Étape 2",
-"images/club-d-251-2.webp": "Étape 3",
-"images/club-d-251-3.webp": "Étape 4"
+"images/club-hd-251-0.webp": "Étape 1",
+"images/club-hd-251-1.webp": "Étape 2",
+"images/club-hd-251-2.webp": "Étape 3",
+"images/club-hd-251-3.webp": "Étape 4"
 }
 },
 {
@@ -6594,18 +6600,18 @@
 "images/ffjda-k-kakato-geri-0.webp",
 "images/ffjda-k-kakato-geri-1.webp",
 "images/ffjda-k-kakato-geri-2.webp",
-"images/club-d-97-0.webp",
-"images/club-d-97-1.webp",
-"images/club-d-97-2.webp"
+"images/club-hd-97-0.webp",
+"images/club-hd-97-1.webp",
+"images/club-hd-97-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=0-JlVlW7t6Y",
 "legendes": {
 "images/ffjda-k-kakato-geri-0.webp": "De profil",
 "images/ffjda-k-kakato-geri-1.webp": "De face",
 "images/ffjda-k-kakato-geri-2.webp": "En application",
-"images/club-d-97-0.webp": "Étape 1",
-"images/club-d-97-1.webp": "Étape 2",
-"images/club-d-97-2.webp": "Étape 3"
+"images/club-hd-97-0.webp": "Étape 1",
+"images/club-hd-97-1.webp": "Étape 2",
+"images/club-hd-97-2.webp": "Étape 3"
 }
 }
 ]
@@ -6622,16 +6628,16 @@
 "fr": "",
 "images": [
 "images/ffjda-k-shiho-nage-0.webp",
-"images/club-bb-190-0.webp",
-"images/club-bb-190-1.webp",
-"images/club-bb-190-2.webp"
+"images/club-hd-190-0.webp",
+"images/club-hd-190-1.webp",
+"images/club-hd-190-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yrxY8NJnUbw",
 "legendes": {
 "images/ffjda-k-shiho-nage-0.webp": "Photo : la saisie",
-"images/club-bb-190-0.webp": "Étape 1",
-"images/club-bb-190-1.webp": "Étape 2",
-"images/club-bb-190-2.webp": "Étape 3"
+"images/club-hd-190-0.webp": "Étape 1",
+"images/club-hd-190-1.webp": "Étape 2",
+"images/club-hd-190-2.webp": "Étape 3"
 }
 }
 ]
@@ -6647,13 +6653,13 @@
 "nom": "Ude-osae",
 "fr": "Ikkyo",
 "images": [
-"images/club-v2-241-0.webp",
-"images/club-bb-240-0.webp"
+"images/club-hd-v2-241-0.webp",
+"images/club-hd-240-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5M5swP62c14",
 "legendes": {
-"images/club-v2-241-0.webp": "Contrôle debout",
-"images/club-bb-240-0.webp": "Détail de la saisie"
+"images/club-hd-v2-241-0.webp": "Contrôle debout",
+"images/club-hd-240-0.webp": "Détail de la saisie"
 }
 },
 {
@@ -6661,11 +6667,11 @@
 "nom": "Ude-nobashi",
 "fr": "",
 "images": [
-"images/club-bb-239-0.webp"
+"images/club-hd-239-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AgoHA75Dos8",
 "legendes": {
-"images/club-bb-239-0.webp": "Dessin"
+"images/club-hd-239-0.webp": "Dessin"
 }
 }
 ]
@@ -6823,36 +6829,36 @@
 "nom": "Hane-goshi",
 "fr": "",
 "images": [
-"images/club-bb-56-0.webp",
-"images/club-bb-56-1.webp",
-"images/club-bb-56-2.webp",
-"images/club-bb-56-3.webp"
+"images/club-hd-56-0.webp",
+"images/club-hd-56-1.webp",
+"images/club-hd-56-2.webp",
+"images/club-hd-56-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=M9_7De6A1kk",
 "legendes": {
-"images/club-bb-56-0.webp": "Étape 1",
-"images/club-bb-56-1.webp": "Étape 2",
-"images/club-bb-56-2.webp": "Étape 3",
-"images/club-bb-56-3.webp": "Étape 4"
+"images/club-hd-56-0.webp": "Étape 1",
+"images/club-hd-56-1.webp": "Étape 2",
+"images/club-hd-56-2.webp": "Étape 3",
+"images/club-hd-56-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-56-2.webp"
+"vignette": "images/club-hd-56-2.webp"
 },
 {
 "id": "n407_4sdsd",
 "nom": "Kubi-nage",
 "fr": "",
 "images": [
-"images/club-d-125-0.webp",
-"images/club-d-125-1.webp",
-"images/club-d-125-2.webp"
+"images/club-hd-125-0.webp",
+"images/club-hd-125-1.webp",
+"images/club-hd-125-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=o1fZH9SZV34",
 "legendes": {
-"images/club-d-125-0.webp": "Étape 1",
-"images/club-d-125-1.webp": "Étape 2",
-"images/club-d-125-2.webp": "Étape 3"
+"images/club-hd-125-0.webp": "Étape 1",
+"images/club-hd-125-1.webp": "Étape 2",
+"images/club-hd-125-2.webp": "Étape 3"
 },
-"vignette": "images/club-d-125-2.webp"
+"vignette": "images/club-hd-125-2.webp"
 }
 ]
 },
@@ -6867,50 +6873,50 @@
 "nom": "Morote-gari",
 "fr": "",
 "images": [
-"images/club-bb-152-0.webp",
-"images/club-bb-152-1.webp",
-"images/club-bb-152-2.webp",
-"images/club-bb-152-3.webp"
+"images/club-hd-152-0.webp",
+"images/club-hd-152-1.webp",
+"images/club-hd-152-2.webp",
+"images/club-hd-152-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=BHLQS4K85bs",
 "legendes": {
-"images/club-bb-152-0.webp": "Étape 1",
-"images/club-bb-152-1.webp": "Étape 2",
-"images/club-bb-152-2.webp": "Étape 3",
-"images/club-bb-152-3.webp": "Étape 4"
+"images/club-hd-152-0.webp": "Étape 1",
+"images/club-hd-152-1.webp": "Étape 2",
+"images/club-hd-152-2.webp": "Étape 3",
+"images/club-hd-152-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-152-2.webp"
+"vignette": "images/club-hd-152-2.webp"
 },
 {
 "id": "n410_3yc8r",
 "nom": "Tai-otoshi",
 "fr": "Renversement du corps par barrage",
 "images": [
-"images/club-bb-211-0.webp",
-"images/club-bb-211-1.webp",
-"images/club-bb-211-2.webp",
-"images/club-bb-211-3.webp",
+"images/club-hd-211-0.webp",
+"images/club-hd-211-1.webp",
+"images/club-hd-211-2.webp",
+"images/club-hd-211-3.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
 "legendes": {
-"images/club-bb-211-0.webp": "Étape 1",
-"images/club-bb-211-1.webp": "Étape 2",
-"images/club-bb-211-2.webp": "Étape 3",
-"images/club-bb-211-3.webp": "Étape 4",
+"images/club-hd-211-0.webp": "Étape 1",
+"images/club-hd-211-1.webp": "Étape 2",
+"images/club-hd-211-2.webp": "Étape 3",
+"images/club-hd-211-3.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-211-2.webp"
+"vignette": "images/club-hd-211-2.webp"
 },
 {
 "id": "n411_4pw8i",
 "nom": "Uki-otoshi",
 "fr": "Renversement du corps",
 "images": [
-"images/club-bb-244-0.webp",
-"images/club-bb-244-1.webp",
-"images/club-bb-244-2.webp",
-"images/club-bb-244-3.webp",
+"images/club-hd-244-0.webp",
+"images/club-hd-244-1.webp",
+"images/club-hd-244-2.webp",
+"images/club-hd-244-3.webp",
 "images/ffjda-p-ph-uki-otoshi.webp",
 "images/ffjda-k-nk-uki-otoshi-0.webp",
 "images/ffjda-k-nk-uki-otoshi-1.webp",
@@ -6918,16 +6924,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=6H5tmncOY4Q",
 "legendes": {
-"images/club-bb-244-0.webp": "Étape 1",
-"images/club-bb-244-1.webp": "Étape 2",
-"images/club-bb-244-2.webp": "Étape 3",
-"images/club-bb-244-3.webp": "Étape 4",
+"images/club-hd-244-0.webp": "Étape 1",
+"images/club-hd-244-1.webp": "Étape 2",
+"images/club-hd-244-2.webp": "Étape 3",
+"images/club-hd-244-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-otoshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-otoshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-otoshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-otoshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-244-2.webp"
+"vignette": "images/club-hd-244-2.webp"
 }
 ]
 },
@@ -6942,65 +6948,65 @@
 "nom": "Okuri-ashi-barai",
 "fr": "Balayage des deux pieds",
 "images": [
-"images/club-bb-169-0.webp",
-"images/club-bb-169-1.webp",
-"images/club-bb-169-2.webp",
-"images/club-bb-169-3.webp",
+"images/club-hd-169-0.webp",
+"images/club-hd-169-1.webp",
+"images/club-hd-169-2.webp",
+"images/club-hd-169-3.webp",
 "images/ffjda-p-ph-okuri-ashi-barai.webp"
 ],
 "video": "https://www.youtube.com/watch?v=nw1ZdRjrdRI",
 "legendes": {
-"images/club-bb-169-0.webp": "Étape 1",
-"images/club-bb-169-1.webp": "Étape 2",
-"images/club-bb-169-2.webp": "Étape 3",
-"images/club-bb-169-3.webp": "Étape 4",
+"images/club-hd-169-0.webp": "Étape 1",
+"images/club-hd-169-1.webp": "Étape 2",
+"images/club-hd-169-2.webp": "Étape 3",
+"images/club-hd-169-3.webp": "Étape 4",
 "images/ffjda-p-ph-okuri-ashi-barai.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-169-2.webp"
+"vignette": "images/club-hd-169-2.webp"
 },
 {
 "id": "n414_09oue",
 "nom": "O-soto-otoshi",
 "fr": "Grand renversement extérieur",
 "images": [
-"images/club-bb-166-0.webp",
-"images/club-bb-166-1.webp",
-"images/club-bb-166-2.webp",
-"images/club-bb-166-3.webp",
+"images/club-hd-166-0.webp",
+"images/club-hd-166-1.webp",
+"images/club-hd-166-2.webp",
+"images/club-hd-166-3.webp",
 "images/ffjda-p-ph-o-soto-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=2DsVvDw7b8g",
 "legendes": {
-"images/club-bb-166-0.webp": "Étape 1",
-"images/club-bb-166-1.webp": "Étape 2",
-"images/club-bb-166-2.webp": "Étape 3",
-"images/club-bb-166-3.webp": "Étape 4",
+"images/club-hd-166-0.webp": "Étape 1",
+"images/club-hd-166-1.webp": "Étape 2",
+"images/club-hd-166-2.webp": "Étape 3",
+"images/club-hd-166-3.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-166-2.webp"
+"vignette": "images/club-hd-166-2.webp"
 },
 {
 "id": "n415_7ol0j",
 "nom": "Uchi-mata",
 "fr": "Fauchage interne",
 "images": [
-"images/club-bb-222-0.webp",
-"images/club-bb-222-1.webp",
-"images/club-bb-222-2.webp",
-"images/club-bb-222-3.webp",
+"images/club-hd-222-0.webp",
+"images/club-hd-222-1.webp",
+"images/club-hd-222-2.webp",
+"images/club-hd-222-3.webp",
 "images/ffjda-p-ph-uchi-mata.webp",
 "images/ffjda-p-ph-uchi-mata2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=iUpSu5J-bgw",
 "legendes": {
-"images/club-bb-222-0.webp": "Étape 1",
-"images/club-bb-222-1.webp": "Étape 2",
-"images/club-bb-222-2.webp": "Étape 3",
-"images/club-bb-222-3.webp": "Étape 4",
+"images/club-hd-222-0.webp": "Étape 1",
+"images/club-hd-222-1.webp": "Étape 2",
+"images/club-hd-222-2.webp": "Étape 3",
+"images/club-hd-222-3.webp": "Étape 4",
 "images/ffjda-p-ph-uchi-mata.webp": "Photo : position clé",
 "images/ffjda-p-ph-uchi-mata2.webp": "Photo : vue de dos"
 },
-"vignette": "images/club-bb-222-2.webp"
+"vignette": "images/club-hd-222-2.webp"
 }
 ]
 },
@@ -7015,21 +7021,21 @@
 "nom": "Tani-otoshi",
 "fr": "Chute dans la vallée",
 "images": [
-"images/club-bb-212-0.webp",
-"images/club-bb-212-1.webp",
-"images/club-bb-212-2.webp",
-"images/club-bb-212-3.webp",
+"images/club-hd-212-0.webp",
+"images/club-hd-212-1.webp",
+"images/club-hd-212-2.webp",
+"images/club-hd-212-3.webp",
 "images/ffjda-p-ph-tani-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3b9Me3Fohpk",
 "legendes": {
-"images/club-bb-212-0.webp": "Étape 1",
-"images/club-bb-212-1.webp": "Étape 2",
-"images/club-bb-212-2.webp": "Étape 3",
-"images/club-bb-212-3.webp": "Étape 4",
+"images/club-hd-212-0.webp": "Étape 1",
+"images/club-hd-212-1.webp": "Étape 2",
+"images/club-hd-212-2.webp": "Étape 3",
+"images/club-hd-212-3.webp": "Étape 4",
 "images/ffjda-p-ph-tani-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-212-2.webp"
+"vignette": "images/club-hd-212-2.webp"
 }
 ]
 },
@@ -7044,22 +7050,22 @@
 "nom": "Kata-gatame",
 "fr": "",
 "images": [
-"images/club-bb-100-0.webp",
-"images/club-bb-100-1.webp",
-"images/club-bb-101-0.webp",
-"images/club-bb-101-1.webp",
-"images/club-bb-101-2.webp",
-"images/club-bb-101-3.webp",
+"images/club-hd-100-0.webp",
+"images/club-hd-100-1.webp",
+"images/club-hd-101-0.webp",
+"images/club-hd-101-1.webp",
+"images/club-hd-101-2.webp",
+"images/club-hd-101-3.webp",
 "images/ffjda-nat-102.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zQR3IOXxO_Q",
 "legendes": {
-"images/club-bb-100-0.webp": "Vue générale",
-"images/club-bb-100-1.webp": "Détail",
-"images/club-bb-101-0.webp": "Vue de côté",
-"images/club-bb-101-1.webp": "Vu du bas",
-"images/club-bb-101-2.webp": "Vue de face",
-"images/club-bb-101-3.webp": "Vu du bas (2)",
+"images/club-hd-100-0.webp": "Vue générale",
+"images/club-hd-100-1.webp": "Détail",
+"images/club-hd-101-0.webp": "Vue de côté",
+"images/club-hd-101-1.webp": "Vu du bas",
+"images/club-hd-101-2.webp": "Vue de face",
+"images/club-hd-101-3.webp": "Vu du bas (2)",
 "images/ffjda-nat-102.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-102.webp"
@@ -7069,18 +7075,18 @@
 "nom": "Kuzure-tate-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-213-0.webp",
-"images/club-bb-213-1.webp",
-"images/club-bb-213-2.webp",
-"images/club-bb-213-3.webp",
+"images/club-hd-213-0.webp",
+"images/club-hd-213-1.webp",
+"images/club-hd-213-2.webp",
+"images/club-hd-213-3.webp",
 "images/ffjda-nat-128.webp"
 ],
 "video": "https://www.youtube.com/watch?v=55-rFmBx53g",
 "legendes": {
-"images/club-bb-213-0.webp": "Forme de base : tate-shiho-gatame",
-"images/club-bb-213-1.webp": "Forme de base : tate-shiho-gatame",
-"images/club-bb-213-2.webp": "Forme de base : tate-shiho-gatame",
-"images/club-bb-213-3.webp": "Forme de base : tate-shiho-gatame",
+"images/club-hd-213-0.webp": "Forme de base : tate-shiho-gatame",
+"images/club-hd-213-1.webp": "Forme de base : tate-shiho-gatame",
+"images/club-hd-213-2.webp": "Forme de base : tate-shiho-gatame",
+"images/club-hd-213-3.webp": "Forme de base : tate-shiho-gatame",
 "images/ffjda-nat-128.webp": "Forme de base : tate-shiho-gatame"
 }
 }
@@ -7097,16 +7103,16 @@
 "nom": "Hadaka-jime",
 "fr": "",
 "images": [
-"images/club-bb-52-0.webp",
-"images/club-bb-52-1.webp",
-"images/club-bb-52-2.webp",
+"images/club-hd-52-0.webp",
+"images/club-hd-52-1.webp",
+"images/club-hd-52-2.webp",
 "images/ffjda-nat-107.webp"
 ],
 "video": "https://www.youtube.com/watch?v=9f0n8jez7iA",
 "legendes": {
-"images/club-bb-52-0.webp": "Étape 1",
-"images/club-bb-52-1.webp": "Étape 2",
-"images/club-bb-52-2.webp": "Étape 3",
+"images/club-hd-52-0.webp": "Étape 1",
+"images/club-hd-52-1.webp": "Étape 2",
+"images/club-hd-52-2.webp": "Étape 3",
 "images/ffjda-nat-107.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-107.webp"
@@ -7116,18 +7122,18 @@
 "nom": "Kata-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-106-0.webp",
-"images/club-bb-106-1.webp",
-"images/club-bb-106-2.webp",
-"images/club-bb-106-3.webp",
+"images/club-hd-106-0.webp",
+"images/club-hd-106-1.webp",
+"images/club-hd-106-2.webp",
+"images/club-hd-106-3.webp",
 "images/ffjda-nat-53.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3VZVUAmiMD8",
 "legendes": {
-"images/club-bb-106-0.webp": "Détail des mains",
-"images/club-bb-106-1.webp": "Étape 1",
-"images/club-bb-106-2.webp": "Étape 2",
-"images/club-bb-106-3.webp": "Étape 3",
+"images/club-hd-106-0.webp": "Détail des mains",
+"images/club-hd-106-1.webp": "Étape 1",
+"images/club-hd-106-2.webp": "Étape 2",
+"images/club-hd-106-3.webp": "Étape 3",
 "images/ffjda-nat-53.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-53.webp"
@@ -7145,16 +7151,16 @@
 "nom": "Ude-hishigi-juji-gatame",
 "fr": "",
 "images": [
-"images/club-bb-232-0.webp",
-"images/club-bb-232-1.webp",
-"images/club-bb-232-2.webp",
+"images/club-hd-232-0.webp",
+"images/club-hd-232-1.webp",
+"images/club-hd-232-2.webp",
 "images/ffjda-nat-233.webp"
 ],
 "video": "https://www.youtube.com/watch?v=OWgSOlCuMXw",
 "legendes": {
-"images/club-bb-232-0.webp": "Étape 1",
-"images/club-bb-232-1.webp": "Étape 2",
-"images/club-bb-232-2.webp": "Étape 3",
+"images/club-hd-232-0.webp": "Étape 1",
+"images/club-hd-232-1.webp": "Étape 2",
+"images/club-hd-232-2.webp": "Étape 3",
 "images/ffjda-nat-233.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-233.webp"
@@ -7164,14 +7170,14 @@
 "nom": "Ude-garami",
 "fr": "",
 "images": [
-"images/club-bb-225-0.webp",
-"images/club-bb-225-1.webp",
+"images/club-hd-225-0.webp",
+"images/club-hd-225-1.webp",
 "images/ffjda-nat-226.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AIlTvZb4RlE",
 "legendes": {
-"images/club-bb-225-0.webp": "Étape 1",
-"images/club-bb-225-1.webp": "Étape 2",
+"images/club-hd-225-0.webp": "Étape 1",
+"images/club-hd-225-1.webp": "Étape 2",
 "images/ffjda-nat-226.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-226.webp"
@@ -7189,15 +7195,15 @@
 "nom": "Juji-uke",
 "fr": "",
 "images": [
-"images/club-d-93-0.webp",
-"images/club-d-93-1.webp",
-"images/club-d-94-0.webp"
+"images/club-hd-93-0.webp",
+"images/club-hd-93-1.webp",
+"images/club-hd-94-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=7MEq40A7bJc",
 "legendes": {
-"images/club-d-93-0.webp": "Préparation",
-"images/club-d-93-1.webp": "Blocage haut",
-"images/club-d-94-0.webp": "Blocage bas"
+"images/club-hd-93-0.webp": "Préparation",
+"images/club-hd-93-1.webp": "Blocage haut",
+"images/club-hd-94-0.webp": "Blocage bas"
 }
 }
 ]
@@ -7220,13 +7226,13 @@
 "nom": "Age-tsuki",
 "fr": "",
 "images": [
-"images/club-bb-2-0.webp",
-"images/club-d-3-0.webp"
+"images/club-hd-2-0.webp",
+"images/club-hd-3-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=rovpsYOVPuc",
 "legendes": {
-"images/club-bb-2-0.webp": "En application",
-"images/club-d-3-0.webp": "De profil"
+"images/club-hd-2-0.webp": "En application",
+"images/club-hd-3-0.webp": "De profil"
 }
 },
 {
@@ -7234,13 +7240,11 @@
 "nom": "Ura-uchi",
 "fr": "",
 "images": [
-"images/club-d-248-0.webp",
-"images/club-d-249-0.webp"
+"images/club-hd-248-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Elx4hCWvCY8",
 "legendes": {
-"images/club-d-248-0.webp": "Dessin",
-"images/club-d-249-0.webp": "Dessin"
+"images/club-hd-248-0.webp": "Dessin"
 }
 },
 {
@@ -7248,11 +7252,13 @@
 "nom": "Yoko-uchi",
 "fr": "",
 "images": [
-"images/club-d-267-0.webp"
+"images/club-hd-249-0.webp",
+"images/club-hd-267-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Elx4hCWvCY8",
 "legendes": {
-"images/club-d-267-0.webp": "Dessin"
+"images/club-hd-249-0.webp": "Étape 1",
+"images/club-hd-267-0.webp": "Étape 2"
 }
 },
 {
@@ -7263,14 +7269,14 @@
 "images/ffjda-k-mikazuki-geri-0.webp",
 "images/ffjda-k-mikazuki-geri-1.webp",
 "images/ffjda-k-mikazuki-geri-2.webp",
-"images/club-d-145-0.webp"
+"images/club-hd-145-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=x1bpSgEGroU",
 "legendes": {
 "images/ffjda-k-mikazuki-geri-0.webp": "De profil",
 "images/ffjda-k-mikazuki-geri-1.webp": "De face",
 "images/ffjda-k-mikazuki-geri-2.webp": "En application",
-"images/club-d-145-0.webp": "Dessin"
+"images/club-hd-145-0.webp": "Dessin"
 }
 },
 {
@@ -7278,19 +7284,19 @@
 "nom": "Ushiro-mawashi-geri",
 "fr": "",
 "images": [
-"images/club-d-258-0.webp",
-"images/club-d-258-1.webp",
-"images/club-d-258-2.webp",
-"images/club-d-258-3.webp"
+"images/club-hd-258-0.webp",
+"images/club-hd-258-1.webp",
+"images/club-hd-258-2.webp",
+"images/club-hd-258-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=rQi5kA0jgKQ",
 "legendes": {
-"images/club-d-258-0.webp": "Étape 1",
-"images/club-d-258-1.webp": "Étape 2",
-"images/club-d-258-2.webp": "Étape 3",
-"images/club-d-258-3.webp": "Étape 4"
+"images/club-hd-258-0.webp": "Étape 1",
+"images/club-hd-258-1.webp": "Étape 2",
+"images/club-hd-258-2.webp": "Étape 3",
+"images/club-hd-258-3.webp": "Étape 4"
 },
-"vignette": "images/club-d-258-3.webp"
+"vignette": "images/club-hd-258-3.webp"
 }
 ]
 },
@@ -7327,11 +7333,11 @@
 "nom": "Tenshi-nage",
 "fr": "",
 "images": [
-"images/club-bb-218-0.webp"
+"images/club-hd-218-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=j_HNc2Vt5YA",
 "legendes": {
-"images/club-bb-218-0.webp": "Dessin"
+"images/club-hd-218-0.webp": "Dessin"
 }
 },
 {
@@ -7339,11 +7345,11 @@
 "nom": "Ude-kime-nage",
 "fr": "",
 "images": [
-"images/club-bb-238-0.webp"
+"images/club-hd-238-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TVyPT36gsVU",
 "legendes": {
-"images/club-bb-238-0.webp": "Dessin"
+"images/club-hd-238-0.webp": "Dessin"
 }
 }
 ]
@@ -7556,42 +7562,42 @@
 "nom": "Koshi-guruma",
 "fr": "Enroulement de la hanche",
 "images": [
-"images/club-bb-119-0.webp",
-"images/club-bb-119-1.webp",
-"images/club-bb-119-2.webp",
-"images/club-bb-119-3.webp",
+"images/club-hd-119-0.webp",
+"images/club-hd-119-1.webp",
+"images/club-hd-119-2.webp",
+"images/club-hd-119-3.webp",
 "images/ffjda-p-ph-koshi-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SU7Id6uVJ44",
 "legendes": {
-"images/club-bb-119-0.webp": "Étape 1",
-"images/club-bb-119-1.webp": "Étape 2",
-"images/club-bb-119-2.webp": "Étape 3",
-"images/club-bb-119-3.webp": "Étape 4",
+"images/club-hd-119-0.webp": "Étape 1",
+"images/club-hd-119-1.webp": "Étape 2",
+"images/club-hd-119-2.webp": "Étape 3",
+"images/club-hd-119-3.webp": "Étape 4",
 "images/ffjda-p-ph-koshi-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-119-2.webp"
+"vignette": "images/club-hd-119-2.webp"
 },
 {
 "id": "n457_vlohm",
 "nom": "Ushiro-goshi",
 "fr": "Contre de hanche arrière",
 "images": [
-"images/club-bb-254-0.webp",
-"images/club-bb-254-1.webp",
-"images/club-bb-254-2.webp",
-"images/club-bb-254-3.webp",
+"images/club-hd-254-0.webp",
+"images/club-hd-254-1.webp",
+"images/club-hd-254-2.webp",
+"images/club-hd-254-3.webp",
 "images/ffjda-p-ph-ushiro-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ORIYstuxYT8",
 "legendes": {
-"images/club-bb-254-0.webp": "Étape 1",
-"images/club-bb-254-1.webp": "Étape 2",
-"images/club-bb-254-2.webp": "Étape 3",
-"images/club-bb-254-3.webp": "Étape 4",
+"images/club-hd-254-0.webp": "Étape 1",
+"images/club-hd-254-1.webp": "Étape 2",
+"images/club-hd-254-2.webp": "Étape 3",
+"images/club-hd-254-3.webp": "Étape 4",
 "images/ffjda-p-ph-ushiro-goshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-254-2.webp"
+"vignette": "images/club-hd-254-2.webp"
 }
 ]
 },
@@ -7606,10 +7612,10 @@
 "nom": "Kata-guruma",
 "fr": "Roue autour des épaules",
 "images": [
-"images/club-bb-103-0.webp",
-"images/club-bb-103-1.webp",
-"images/club-bb-103-2.webp",
-"images/club-bb-103-3.webp",
+"images/club-hd-103-0.webp",
+"images/club-hd-103-1.webp",
+"images/club-hd-103-2.webp",
+"images/club-hd-103-3.webp",
 "images/ffjda-p-ph-kata-guruma.webp",
 "images/ffjda-k-nk-kata-0.webp",
 "images/ffjda-k-nk-kata-1.webp",
@@ -7617,52 +7623,52 @@
 ],
 "video": "https://www.youtube.com/watch?v=cnHRhSy8yi4",
 "legendes": {
-"images/club-bb-103-0.webp": "Étape 1",
-"images/club-bb-103-1.webp": "Étape 2",
-"images/club-bb-103-2.webp": "Étape 3",
-"images/club-bb-103-3.webp": "Étape 4",
+"images/club-hd-103-0.webp": "Étape 1",
+"images/club-hd-103-1.webp": "Étape 2",
+"images/club-hd-103-2.webp": "Étape 3",
+"images/club-hd-103-3.webp": "Étape 4",
 "images/ffjda-p-ph-kata-guruma.webp": "Photo : position clé",
 "images/ffjda-k-nk-kata-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-kata-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-kata-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-bb-103-2.webp"
+"vignette": "images/club-hd-103-2.webp"
 },
 {
 "id": "n460_pwqgz",
 "nom": "Seoi-otoshi",
 "fr": "",
 "images": [
-"images/club-bb-186-0.webp",
-"images/club-bb-186-1.webp",
-"images/club-bb-186-2.webp"
+"images/club-hd-186-0.webp",
+"images/club-hd-186-1.webp",
+"images/club-hd-186-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vu1TMVNnq34",
 "legendes": {
-"images/club-bb-186-0.webp": "Étape 1",
-"images/club-bb-186-1.webp": "Étape 2",
-"images/club-bb-186-2.webp": "Étape 3"
+"images/club-hd-186-0.webp": "Étape 1",
+"images/club-hd-186-1.webp": "Étape 2",
+"images/club-hd-186-2.webp": "Étape 3"
 },
-"vignette": "images/club-bb-186-2.webp"
+"vignette": "images/club-hd-186-2.webp"
 },
 {
 "id": "n461_96xhs",
 "nom": "Eri-seoi-nage",
 "fr": "",
 "images": [
-"images/club-bb-40-0.webp",
-"images/club-bb-40-1.webp",
-"images/club-bb-40-2.webp",
-"images/club-bb-40-3.webp"
+"images/club-hd-40-0.webp",
+"images/club-hd-40-1.webp",
+"images/club-hd-40-2.webp",
+"images/club-hd-40-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vOpRNSg1O14",
 "legendes": {
-"images/club-bb-40-0.webp": "Étape 1",
-"images/club-bb-40-1.webp": "Étape 2",
-"images/club-bb-40-2.webp": "Étape 3",
-"images/club-bb-40-3.webp": "Étape 4"
+"images/club-hd-40-0.webp": "Étape 1",
+"images/club-hd-40-1.webp": "Étape 2",
+"images/club-hd-40-2.webp": "Étape 3",
+"images/club-hd-40-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-40-2.webp"
+"vignette": "images/club-hd-40-2.webp"
 }
 ]
 },
@@ -7677,63 +7683,63 @@
 "nom": "Ashi-guruma",
 "fr": "Enroulement autour de la jambe",
 "images": [
-"images/club-bb-6-0.webp",
-"images/club-bb-6-1.webp",
-"images/club-bb-6-2.webp",
-"images/club-bb-6-3.webp",
+"images/club-hd-6-0.webp",
+"images/club-hd-6-1.webp",
+"images/club-hd-6-2.webp",
+"images/club-hd-6-3.webp",
 "images/ffjda-p-ph-ashi-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ROeayhvom9U",
 "legendes": {
-"images/club-bb-6-0.webp": "Étape 1",
-"images/club-bb-6-1.webp": "Étape 2",
-"images/club-bb-6-2.webp": "Étape 3",
-"images/club-bb-6-3.webp": "Étape 4",
+"images/club-hd-6-0.webp": "Étape 1",
+"images/club-hd-6-1.webp": "Étape 2",
+"images/club-hd-6-2.webp": "Étape 3",
+"images/club-hd-6-3.webp": "Étape 4",
 "images/ffjda-p-ph-ashi-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-6-2.webp"
+"vignette": "images/club-hd-6-2.webp"
 },
 {
 "id": "n464_aoiww",
 "nom": "Ko-soto-gake",
 "fr": "",
 "images": [
-"images/club-bb-115-0.webp",
-"images/club-bb-115-1.webp",
-"images/club-bb-115-2.webp",
-"images/club-bb-115-3.webp",
+"images/club-hd-115-0.webp",
+"images/club-hd-115-1.webp",
+"images/club-hd-115-2.webp",
+"images/club-hd-115-3.webp",
 "images/ffjda-k-ko-soto-gake-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8b6kY4s4zH4",
 "legendes": {
-"images/club-bb-115-0.webp": "Étape 1",
-"images/club-bb-115-1.webp": "Étape 2",
-"images/club-bb-115-2.webp": "Étape 3",
-"images/club-bb-115-3.webp": "Étape 4",
+"images/club-hd-115-0.webp": "Étape 1",
+"images/club-hd-115-1.webp": "Étape 2",
+"images/club-hd-115-2.webp": "Étape 3",
+"images/club-hd-115-3.webp": "Étape 4",
 "images/ffjda-k-ko-soto-gake-0.webp": "Photo"
 },
-"vignette": "images/club-bb-115-2.webp"
+"vignette": "images/club-hd-115-2.webp"
 },
 {
 "id": "n465_djwq2",
 "nom": "Ko-uchi-gari",
 "fr": "Petit fauchage intérieur",
 "images": [
-"images/club-bb-117-0.webp",
-"images/club-bb-117-1.webp",
-"images/club-bb-117-2.webp",
-"images/club-bb-117-3.webp",
+"images/club-hd-117-0.webp",
+"images/club-hd-117-1.webp",
+"images/club-hd-117-2.webp",
+"images/club-hd-117-3.webp",
 "images/ffjda-p-ph-ko-uchi-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3Jb3tZvr9Ng",
 "legendes": {
-"images/club-bb-117-0.webp": "Étape 1",
-"images/club-bb-117-1.webp": "Étape 2",
-"images/club-bb-117-2.webp": "Étape 3",
-"images/club-bb-117-3.webp": "Étape 4",
+"images/club-hd-117-0.webp": "Étape 1",
+"images/club-hd-117-1.webp": "Étape 2",
+"images/club-hd-117-2.webp": "Étape 3",
+"images/club-hd-117-3.webp": "Étape 4",
 "images/ffjda-p-ph-ko-uchi-gari.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-117-2.webp"
+"vignette": "images/club-hd-117-2.webp"
 }
 ]
 },
@@ -7748,42 +7754,42 @@
 "nom": "Tomoe-nage",
 "fr": "Projection en cercle",
 "images": [
-"images/club-bb-220-0.webp",
-"images/club-bb-220-1.webp",
-"images/club-bb-220-2.webp",
-"images/club-bb-220-3.webp",
+"images/club-hd-220-0.webp",
+"images/club-hd-220-1.webp",
+"images/club-hd-220-2.webp",
+"images/club-hd-220-3.webp",
 "images/ffjda-p-ph-tomoe-nage.webp",
 "images/ffjda-k-tomoe-k-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=880WbHvHv6A",
 "legendes": {
-"images/club-bb-220-0.webp": "Étape 1",
-"images/club-bb-220-1.webp": "Étape 2",
-"images/club-bb-220-2.webp": "Étape 3",
-"images/club-bb-220-3.webp": "Étape 4",
+"images/club-hd-220-0.webp": "Étape 1",
+"images/club-hd-220-1.webp": "Étape 2",
+"images/club-hd-220-2.webp": "Étape 3",
+"images/club-hd-220-3.webp": "Étape 4",
 "images/ffjda-p-ph-tomoe-nage.webp": "Photo : position clé",
 "images/ffjda-k-tomoe-k-0.webp": "Photo"
 },
-"vignette": "images/club-bb-220-2.webp"
+"vignette": "images/club-hd-220-2.webp"
 },
 {
 "id": "n468_ad0l5",
 "nom": "Soto-makikomi",
 "fr": "",
 "images": [
-"images/club-bb-200-0.webp",
-"images/club-bb-200-1.webp",
-"images/club-bb-200-2.webp",
-"images/club-bb-200-3.webp"
+"images/club-hd-200-0.webp",
+"images/club-hd-200-1.webp",
+"images/club-hd-200-2.webp",
+"images/club-hd-200-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bWG9O1BVKtQ",
 "legendes": {
-"images/club-bb-200-0.webp": "Étape 1",
-"images/club-bb-200-1.webp": "Étape 2",
-"images/club-bb-200-2.webp": "Étape 3",
-"images/club-bb-200-3.webp": "Étape 4"
+"images/club-hd-200-0.webp": "Étape 1",
+"images/club-hd-200-1.webp": "Étape 2",
+"images/club-hd-200-2.webp": "Étape 3",
+"images/club-hd-200-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-200-2.webp"
+"vignette": "images/club-hd-200-2.webp"
 }
 ]
 },
@@ -7798,15 +7804,15 @@
 "nom": "Ushiro-kesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-256-0.webp",
-"images/club-bb-256-1.webp",
+"images/club-hd-256-0.webp",
+"images/club-hd-256-1.webp",
 "images/ffjda-nat-257.webp",
 "images/ffjda-k-ushiro-gesa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBapox2M2dE",
 "legendes": {
-"images/club-bb-256-0.webp": "Vu de devant",
-"images/club-bb-256-1.webp": "Vu de derrière",
+"images/club-hd-256-0.webp": "Vu de devant",
+"images/club-hd-256-1.webp": "Vu de derrière",
 "images/ffjda-nat-257.webp": "Photo",
 "images/ffjda-k-ushiro-gesa-0.webp": "Photo"
 },
@@ -7817,14 +7823,14 @@
 "nom": "Makura-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-140-0.webp",
-"images/club-bb-140-1.webp",
+"images/club-hd-140-0.webp",
+"images/club-hd-140-1.webp",
 "images/ffjda-nat-141.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-140-0.webp": "Variation makura",
-"images/club-bb-140-1.webp": "Variation kashira",
+"images/club-hd-140-0.webp": "Variation makura",
+"images/club-hd-140-1.webp": "Variation kashira",
 "images/ffjda-nat-141.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-141.webp"
@@ -7842,14 +7848,14 @@
 "nom": "Kata-ha-jime",
 "fr": "",
 "images": [
-"images/club-bb-104-0.webp",
-"images/club-bb-104-1.webp",
+"images/club-hd-104-0.webp",
+"images/club-hd-104-1.webp",
 "images/ffjda-nat-105.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yaTGgRjnwB8",
 "legendes": {
-"images/club-bb-104-0.webp": "Étape 1",
-"images/club-bb-104-1.webp": "Étape 2",
+"images/club-hd-104-0.webp": "Étape 1",
+"images/club-hd-104-1.webp": "Étape 2",
 "images/ffjda-nat-105.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-105.webp"
@@ -7859,16 +7865,16 @@
 "nom": "Okuri-eri-jime",
 "fr": "",
 "images": [
-"images/club-bb-171-0.webp",
-"images/club-bb-171-1.webp",
-"images/club-bb-171-2.webp",
+"images/club-hd-171-0.webp",
+"images/club-hd-171-1.webp",
+"images/club-hd-171-2.webp",
 "images/ffjda-nat-183.webp"
 ],
 "video": "https://www.youtube.com/watch?v=EiqyoVcIAi8",
 "legendes": {
-"images/club-bb-171-0.webp": "Étape 1",
-"images/club-bb-171-1.webp": "Étape 2",
-"images/club-bb-171-2.webp": "Étape 3",
+"images/club-hd-171-0.webp": "Étape 1",
+"images/club-hd-171-1.webp": "Étape 2",
+"images/club-hd-171-2.webp": "Étape 3",
 "images/ffjda-nat-183.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-183.webp"
@@ -7878,16 +7884,16 @@
 "nom": "Sankaku-jime",
 "fr": "Ashi-gatame-jime",
 "images": [
-"images/club-bb-182-0.webp",
-"images/club-bb-182-1.webp",
-"images/club-bb-182-2.webp",
+"images/club-hd-182-0.webp",
+"images/club-hd-182-1.webp",
+"images/club-hd-182-2.webp",
 "images/ffjda-nat-172.webp"
 ],
 "video": "https://www.youtube.com/watch?v=lq1CUBRAm7s",
 "legendes": {
-"images/club-bb-182-0.webp": "Étape 1",
-"images/club-bb-182-1.webp": "Étape 2",
-"images/club-bb-182-2.webp": "Étape 3",
+"images/club-hd-182-0.webp": "Étape 1",
+"images/club-hd-182-1.webp": "Étape 2",
+"images/club-hd-182-2.webp": "Étape 3",
 "images/ffjda-nat-172.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-172.webp"
@@ -7905,15 +7911,15 @@
 "nom": "Ude-hishigi-hara-gatame",
 "fr": "",
 "images": [
-"images/club-bb-228-0.webp",
-"images/club-bb-228-1.webp",
+"images/club-hd-228-0.webp",
+"images/club-hd-228-1.webp",
 "images/ffjda-nat-229.webp",
 "images/ffjda-k-hara-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZzEycg8R_9M",
 "legendes": {
-"images/club-bb-228-0.webp": "Étape 1",
-"images/club-bb-228-1.webp": "Étape 2",
+"images/club-hd-228-0.webp": "Étape 1",
+"images/club-hd-228-1.webp": "Étape 2",
 "images/ffjda-nat-229.webp": "Photo",
 "images/ffjda-k-hara-gatame-0.webp": "Photo : forme debout"
 },
@@ -7924,17 +7930,17 @@
 "nom": "Ude-hishigi-waki-gatame",
 "fr": "",
 "images": [
-"images/club-bb-236-0.webp",
-"images/club-bb-236-1.webp",
-"images/club-bb-236-2.webp",
+"images/club-hd-236-0.webp",
+"images/club-hd-236-1.webp",
+"images/club-hd-236-2.webp",
 "images/ffjda-nat-237.webp",
 "images/ffjda-k-waki-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8F5p1zuJRG0",
 "legendes": {
-"images/club-bb-236-0.webp": "Étape 1",
-"images/club-bb-236-1.webp": "Étape 2",
-"images/club-bb-236-2.webp": "Étape 3",
+"images/club-hd-236-0.webp": "Étape 1",
+"images/club-hd-236-1.webp": "Étape 2",
+"images/club-hd-236-2.webp": "Étape 3",
 "images/ffjda-nat-237.webp": "Photo",
 "images/ffjda-k-waki-gatame-0.webp": "Photo : forme debout"
 },
@@ -7953,17 +7959,17 @@
 "nom": "Morote-uke",
 "fr": "",
 "images": [
-"images/club-d-155-0.webp",
-"images/club-d-155-1.webp",
-"images/club-d-156-0.webp",
-"images/club-bb-157-0.webp"
+"images/club-hd-155-0.webp",
+"images/club-hd-155-1.webp",
+"images/club-hd-156-0.webp",
+"images/club-hd-157-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zOz_O0A-v64",
 "legendes": {
-"images/club-d-155-0.webp": "Étape 1",
-"images/club-d-155-1.webp": "Étape 2",
-"images/club-d-156-0.webp": "Dessin",
-"images/club-bb-157-0.webp": "En application"
+"images/club-hd-155-0.webp": "Étape 1",
+"images/club-hd-155-1.webp": "Étape 2",
+"images/club-hd-156-0.webp": "Dessin",
+"images/club-hd-157-0.webp": "En application"
 }
 }
 ]
@@ -7979,15 +7985,15 @@
 "nom": "Maite-tsuki",
 "fr": "",
 "images": [
-"images/club-d-139-0.webp",
-"images/club-d-139-1.webp",
-"images/club-d-139-2.webp"
+"images/club-hd-139-0.webp",
+"images/club-hd-139-1.webp",
+"images/club-hd-139-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XNI14A6Z2EE",
 "legendes": {
-"images/club-d-139-0.webp": "Étape 1",
-"images/club-d-139-1.webp": "Étape 2",
-"images/club-d-139-2.webp": "Étape 3"
+"images/club-hd-139-0.webp": "Étape 1",
+"images/club-hd-139-1.webp": "Étape 2",
+"images/club-hd-139-2.webp": "Étape 3"
 }
 },
 {
@@ -7995,11 +8001,11 @@
 "nom": "Shito",
 "fr": "Nukite",
 "images": [
-"images/club-d-191-0.webp"
+"images/club-hd-191-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Elx4hCWvCY8",
 "legendes": {
-"images/club-d-191-0.webp": "Dessin"
+"images/club-hd-191-0.webp": "Dessin"
 }
 },
 {
@@ -8007,13 +8013,13 @@
 "nom": "Fumi-komi-geri",
 "fr": "",
 "images": [
-"images/club-d-41-0.webp",
-"images/club-d-41-1.webp"
+"images/club-hd-41-0.webp",
+"images/club-hd-41-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=DoD5i_itJzs",
 "legendes": {
-"images/club-d-41-0.webp": "Armé",
-"images/club-d-41-1.webp": "Impact"
+"images/club-hd-41-0.webp": "Armé",
+"images/club-hd-41-1.webp": "Impact"
 }
 },
 {
@@ -8021,13 +8027,13 @@
 "nom": "Gedan-geri",
 "fr": "",
 "images": [
-"images/club-d-44-0.webp",
-"images/club-d-45-0.webp"
+"images/club-hd-44-0.webp",
+"images/club-hd-45-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=-xv3S2VU7-I",
 "legendes": {
-"images/club-d-44-0.webp": "En application",
-"images/club-d-45-0.webp": "Trajectoire"
+"images/club-hd-44-0.webp": "En application",
+"images/club-hd-45-0.webp": "Trajectoire"
 }
 }
 ]
@@ -8043,17 +8049,17 @@
 "nom": "Yubi-kansetsu",
 "fr": "",
 "images": [
-"images/club-v2-268-0.webp",
-"images/club-v2-268-1.webp",
-"images/club-v2-268-2.webp",
-"images/club-v2-268-3.webp"
+"images/club-hd-v2-268-0.webp",
+"images/club-hd-v2-268-1.webp",
+"images/club-hd-v2-268-2.webp",
+"images/club-hd-v2-268-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=946T0ocIu1w",
 "legendes": {
-"images/club-v2-268-0.webp": "Clé de doigts 1",
-"images/club-v2-268-1.webp": "Clé de doigts 2",
-"images/club-v2-268-2.webp": "Clé de doigts 3",
-"images/club-v2-268-3.webp": "Clé de doigts 4"
+"images/club-hd-v2-268-0.webp": "Clé de doigts 1",
+"images/club-hd-v2-268-1.webp": "Clé de doigts 2",
+"images/club-hd-v2-268-2.webp": "Clé de doigts 3",
+"images/club-hd-v2-268-3.webp": "Clé de doigts 4"
 }
 },
 {
@@ -8062,20 +8068,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
-"images/club-bb-122-0.webp",
-"images/club-bb-122-1.webp",
-"images/club-bb-122-2.webp",
-"images/club-bb-122-3.webp",
-"images/club-bb-123-0.webp"
+"images/club-hd-122-0.webp",
+"images/club-hd-122-1.webp",
+"images/club-hd-122-2.webp",
+"images/club-hd-123-0.webp",
+"images/club-hd-122-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bysK87iVM1k",
 "legendes": {
 "images/ffjda-k-kote-hineri-0.webp": "Photo : la clé",
-"images/club-bb-122-0.webp": "Étape 1",
-"images/club-bb-122-1.webp": "Étape 2",
-"images/club-bb-122-2.webp": "Détail de la saisie",
-"images/club-bb-122-3.webp": "Étape 3",
-"images/club-bb-123-0.webp": "Position de la main"
+"images/club-hd-122-0.webp": "Étape 1",
+"images/club-hd-122-1.webp": "Étape 2",
+"images/club-hd-122-2.webp": "Détail de la saisie",
+"images/club-hd-122-3.webp": "Étape 4",
+"images/club-hd-123-0.webp": "Étape 3 : position de la main"
 }
 }
 ]
@@ -8091,32 +8097,32 @@
 "nom": "Irimi-nage",
 "fr": "",
 "images": [
-"images/club-bb-68-0.webp",
-"images/club-bb-68-1.webp",
-"images/club-bb-68-2.webp",
-"images/club-bb-68-3.webp"
+"images/club-hd-68-0.webp",
+"images/club-hd-68-1.webp",
+"images/club-hd-68-2.webp",
+"images/club-hd-68-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=seG7OfF5b-s",
 "legendes": {
-"images/club-bb-68-0.webp": "Étape 1",
-"images/club-bb-68-1.webp": "Étape 2",
-"images/club-bb-68-2.webp": "Étape 3",
-"images/club-bb-68-3.webp": "Étape 4"
+"images/club-hd-68-0.webp": "Étape 1",
+"images/club-hd-68-1.webp": "Étape 2",
+"images/club-hd-68-2.webp": "Étape 3",
+"images/club-hd-68-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-68-3.webp"
+"vignette": "images/club-hd-68-3.webp"
 },
 {
 "id": "n491_2rzrt",
 "nom": "Koshi-nage",
 "fr": "",
 "images": [
-"images/club-bb-120-0.webp",
-"images/club-bb-120-1.webp"
+"images/club-hd-120-0.webp",
+"images/club-hd-120-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AQxjBagR_3g",
 "legendes": {
-"images/club-bb-120-0.webp": "Étape 1",
-"images/club-bb-120-1.webp": "Étape 2"
+"images/club-hd-120-0.webp": "Étape 1",
+"images/club-hd-120-1.webp": "Étape 2"
 }
 }
 ]
@@ -8379,40 +8385,40 @@
 "nom": "Sode-tsurikomi-goshi",
 "fr": "",
 "images": [
-"images/club-bb-194-0.webp",
-"images/club-bb-194-1.webp",
-"images/club-bb-194-2.webp",
-"images/club-bb-194-3.webp"
+"images/club-hd-194-0.webp",
+"images/club-hd-194-1.webp",
+"images/club-hd-194-2.webp",
+"images/club-hd-194-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=QsmAxpmYLOI",
 "legendes": {
-"images/club-bb-194-0.webp": "Étape 1",
-"images/club-bb-194-1.webp": "Étape 2",
-"images/club-bb-194-2.webp": "Étape 3",
-"images/club-bb-194-3.webp": "Étape 4"
+"images/club-hd-194-0.webp": "Étape 1",
+"images/club-hd-194-1.webp": "Étape 2",
+"images/club-hd-194-2.webp": "Étape 3",
+"images/club-hd-194-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-194-2.webp"
+"vignette": "images/club-hd-194-2.webp"
 },
 {
 "id": "n510_ygp9j",
 "nom": "Utsuri-goshi",
 "fr": "",
 "images": [
-"images/club-bb-259-0.webp",
-"images/club-bb-259-1.webp",
-"images/club-bb-259-2.webp",
-"images/club-bb-259-3.webp",
+"images/club-hd-259-0.webp",
+"images/club-hd-259-1.webp",
+"images/club-hd-259-2.webp",
+"images/club-hd-259-3.webp",
 "images/ffjda-k-utsuri-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4pQd_bEnlf0",
 "legendes": {
-"images/club-bb-259-0.webp": "Étape 1",
-"images/club-bb-259-1.webp": "Étape 2",
-"images/club-bb-259-2.webp": "Étape 3",
-"images/club-bb-259-3.webp": "Étape 4",
+"images/club-hd-259-0.webp": "Étape 1",
+"images/club-hd-259-1.webp": "Étape 2",
+"images/club-hd-259-2.webp": "Étape 3",
+"images/club-hd-259-3.webp": "Étape 4",
 "images/ffjda-k-utsuri-0.webp": "Photo"
 },
-"vignette": "images/club-bb-259-2.webp"
+"vignette": "images/club-hd-259-2.webp"
 }
 ]
 },
@@ -8427,80 +8433,80 @@
 "nom": "Kibisu-gaeshi",
 "fr": "",
 "images": [
-"images/club-bb-114-0.webp",
-"images/club-bb-114-1.webp",
-"images/club-bb-114-2.webp",
+"images/club-hd-114-0.webp",
+"images/club-hd-114-1.webp",
+"images/club-hd-114-2.webp",
 "images/ffjda-k-kibisu-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=tJylJYfBliA",
 "legendes": {
-"images/club-bb-114-0.webp": "Étape 1",
-"images/club-bb-114-1.webp": "Étape 2",
-"images/club-bb-114-2.webp": "Étape 3",
+"images/club-hd-114-0.webp": "Étape 1",
+"images/club-hd-114-1.webp": "Étape 2",
+"images/club-hd-114-2.webp": "Étape 3",
 "images/ffjda-k-kibisu-0.webp": "Photo"
 },
-"vignette": "images/club-bb-114-2.webp"
+"vignette": "images/club-hd-114-2.webp"
 },
 {
 "id": "n513_nn38e",
 "nom": "Kuchiki-taoshi",
 "fr": "",
 "images": [
-"images/club-bb-126-0.webp",
-"images/club-bb-126-1.webp",
-"images/club-bb-126-2.webp",
+"images/club-hd-126-0.webp",
+"images/club-hd-126-1.webp",
+"images/club-hd-126-2.webp",
 "images/ffjda-k-kuchiki-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZNL47q1aJNY",
 "legendes": {
-"images/club-bb-126-0.webp": "Étape 1",
-"images/club-bb-126-1.webp": "Étape 2",
-"images/club-bb-126-2.webp": "Étape 3",
+"images/club-hd-126-0.webp": "Étape 1",
+"images/club-hd-126-1.webp": "Étape 2",
+"images/club-hd-126-2.webp": "Étape 3",
 "images/ffjda-k-kuchiki-0.webp": "Photo"
 },
-"vignette": "images/club-bb-126-2.webp"
+"vignette": "images/club-hd-126-2.webp"
 },
 {
 "id": "n514_gy44e",
 "nom": "Sukui-nage",
 "fr": "",
 "images": [
-"images/club-bb-202-0.webp",
-"images/club-bb-202-1.webp",
-"images/club-bb-202-2.webp",
-"images/club-bb-202-3.webp"
+"images/club-hd-202-0.webp",
+"images/club-hd-202-1.webp",
+"images/club-hd-202-2.webp",
+"images/club-hd-202-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=vU6aJ2kFxoI",
 "legendes": {
-"images/club-bb-202-0.webp": "Étape 1",
-"images/club-bb-202-1.webp": "Étape 2",
-"images/club-bb-202-2.webp": "Étape 3",
-"images/club-bb-202-3.webp": "Étape 4"
+"images/club-hd-202-0.webp": "Étape 1",
+"images/club-hd-202-1.webp": "Étape 2",
+"images/club-hd-202-2.webp": "Étape 3",
+"images/club-hd-202-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-202-2.webp"
+"vignette": "images/club-hd-202-2.webp"
 },
 {
 "id": "n515_hliyd",
 "nom": "Te-guruma",
 "fr": "Enroulement par les mains",
 "images": [
-"images/club-bb-215-0.webp",
-"images/club-bb-215-1.webp",
-"images/club-bb-215-2.webp",
-"images/club-bb-215-3.webp",
+"images/club-hd-215-0.webp",
+"images/club-hd-215-1.webp",
+"images/club-hd-215-2.webp",
+"images/club-hd-215-3.webp",
 "images/ffjda-p-ph-te-guruma.webp",
 "images/ffjda-k-te-guruma-k-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=P-4HUgB_rK4",
 "legendes": {
-"images/club-bb-215-0.webp": "Étape 1",
-"images/club-bb-215-1.webp": "Étape 2",
-"images/club-bb-215-2.webp": "Étape 3",
-"images/club-bb-215-3.webp": "Étape 4",
+"images/club-hd-215-0.webp": "Étape 1",
+"images/club-hd-215-1.webp": "Étape 2",
+"images/club-hd-215-2.webp": "Étape 3",
+"images/club-hd-215-3.webp": "Étape 4",
 "images/ffjda-p-ph-te-guruma.webp": "Photo : position clé",
 "images/ffjda-k-te-guruma-k-0.webp": "Photo"
 },
-"vignette": "images/club-bb-215-2.webp"
+"vignette": "images/club-hd-215-2.webp"
 }
 ]
 },
@@ -8515,19 +8521,19 @@
 "nom": "Harai-tsurikomi-ashi",
 "fr": "",
 "images": [
-"images/club-bb-58-0.webp",
-"images/club-bb-58-1.webp",
-"images/club-bb-58-2.webp",
-"images/club-bb-58-3.webp"
+"images/club-hd-58-0.webp",
+"images/club-hd-58-1.webp",
+"images/club-hd-58-2.webp",
+"images/club-hd-58-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=gGPXvWL8VbE",
 "legendes": {
-"images/club-bb-58-0.webp": "Étape 1",
-"images/club-bb-58-1.webp": "Étape 2",
-"images/club-bb-58-2.webp": "Étape 3",
-"images/club-bb-58-3.webp": "Étape 4"
+"images/club-hd-58-0.webp": "Étape 1",
+"images/club-hd-58-1.webp": "Étape 2",
+"images/club-hd-58-2.webp": "Étape 3",
+"images/club-hd-58-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-58-2.webp"
+"vignette": "images/club-hd-58-2.webp"
 }
 ]
 },
@@ -8542,101 +8548,101 @@
 "nom": "Sumi-gaeshi",
 "fr": "Renversement dans l'angle",
 "images": [
-"images/club-bb-203-0.webp",
-"images/club-bb-203-1.webp",
-"images/club-bb-203-2.webp",
-"images/club-bb-203-3.webp",
+"images/club-hd-203-0.webp",
+"images/club-hd-203-1.webp",
+"images/club-hd-203-2.webp",
+"images/club-hd-203-3.webp",
 "images/ffjda-p-ph-sumi-gaeshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5VhduA5xkbA",
 "legendes": {
-"images/club-bb-203-0.webp": "Étape 1",
-"images/club-bb-203-1.webp": "Étape 2",
-"images/club-bb-203-2.webp": "Étape 3",
-"images/club-bb-203-3.webp": "Étape 4",
+"images/club-hd-203-0.webp": "Étape 1",
+"images/club-hd-203-1.webp": "Étape 2",
+"images/club-hd-203-2.webp": "Étape 3",
+"images/club-hd-203-3.webp": "Étape 4",
 "images/ffjda-p-ph-sumi-gaeshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-203-2.webp"
+"vignette": "images/club-hd-203-2.webp"
 },
 {
 "id": "n520_pdm7f",
 "nom": "Ura-nage",
 "fr": "",
 "images": [
-"images/club-bb-247-0.webp",
-"images/club-bb-247-1.webp",
-"images/club-bb-247-2.webp",
-"images/club-bb-247-3.webp",
+"images/club-hd-247-0.webp",
+"images/club-hd-247-1.webp",
+"images/club-hd-247-2.webp",
+"images/club-hd-247-3.webp",
 "images/ffjda-k-ura-nage-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Fgi9b8DJ5sQ",
 "legendes": {
-"images/club-bb-247-0.webp": "Étape 1",
-"images/club-bb-247-1.webp": "Étape 2",
-"images/club-bb-247-2.webp": "Étape 3",
-"images/club-bb-247-3.webp": "Étape 4",
+"images/club-hd-247-0.webp": "Étape 1",
+"images/club-hd-247-1.webp": "Étape 2",
+"images/club-hd-247-2.webp": "Étape 3",
+"images/club-hd-247-3.webp": "Étape 4",
 "images/ffjda-k-ura-nage-0.webp": "Photo"
 },
-"vignette": "images/club-bb-247-2.webp"
+"vignette": "images/club-hd-247-2.webp"
 },
 {
 "id": "n521_bzfij",
 "nom": "Uki-waza",
 "fr": "",
 "images": [
-"images/club-bb-245-0.webp",
-"images/club-bb-245-1.webp",
-"images/club-bb-245-2.webp",
-"images/club-bb-245-3.webp"
+"images/club-hd-245-0.webp",
+"images/club-hd-245-1.webp",
+"images/club-hd-245-2.webp",
+"images/club-hd-245-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=weVOpJ63gII",
 "legendes": {
-"images/club-bb-245-0.webp": "Étape 1",
-"images/club-bb-245-1.webp": "Étape 2",
-"images/club-bb-245-2.webp": "Étape 3",
-"images/club-bb-245-3.webp": "Étape 4"
+"images/club-hd-245-0.webp": "Étape 1",
+"images/club-hd-245-1.webp": "Étape 2",
+"images/club-hd-245-2.webp": "Étape 3",
+"images/club-hd-245-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-245-2.webp"
+"vignette": "images/club-hd-245-2.webp"
 },
 {
 "id": "n522_uuifi",
 "nom": "Yoko-guruma",
 "fr": "Sutemi enroulé de côté",
 "images": [
-"images/club-bb-262-0.webp",
-"images/club-bb-262-1.webp",
-"images/club-bb-262-2.webp",
-"images/club-bb-262-3.webp",
+"images/club-hd-262-0.webp",
+"images/club-hd-262-1.webp",
+"images/club-hd-262-2.webp",
+"images/club-hd-262-3.webp",
 "images/ffjda-p-ph-yoko-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=MehP6I5cY2c",
 "legendes": {
-"images/club-bb-262-0.webp": "Étape 1",
-"images/club-bb-262-1.webp": "Étape 2",
-"images/club-bb-262-2.webp": "Étape 3",
-"images/club-bb-262-3.webp": "Étape 4",
+"images/club-hd-262-0.webp": "Étape 1",
+"images/club-hd-262-1.webp": "Étape 2",
+"images/club-hd-262-2.webp": "Étape 3",
+"images/club-hd-262-3.webp": "Étape 4",
 "images/ffjda-p-ph-yoko-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-bb-262-2.webp"
+"vignette": "images/club-hd-262-2.webp"
 },
 {
 "id": "n523_gr5if",
 "nom": "Yoko-otoshi",
 "fr": "",
 "images": [
-"images/club-bb-263-0.webp",
-"images/club-bb-263-1.webp",
-"images/club-bb-263-2.webp",
-"images/club-bb-263-3.webp"
+"images/club-hd-263-0.webp",
+"images/club-hd-263-1.webp",
+"images/club-hd-263-2.webp",
+"images/club-hd-263-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=MnNG67pF_a0",
 "legendes": {
-"images/club-bb-263-0.webp": "Étape 1",
-"images/club-bb-263-1.webp": "Étape 2",
-"images/club-bb-263-2.webp": "Étape 3",
-"images/club-bb-263-3.webp": "Étape 4"
+"images/club-hd-263-0.webp": "Étape 1",
+"images/club-hd-263-1.webp": "Étape 2",
+"images/club-hd-263-2.webp": "Étape 3",
+"images/club-hd-263-3.webp": "Étape 4"
 },
-"vignette": "images/club-bb-263-2.webp"
+"vignette": "images/club-hd-263-2.webp"
 }
 ]
 },
@@ -8651,21 +8657,21 @@
 "nom": "Ashi-gatame-jime",
 "fr": "",
 "images": [
-"images/club-d-5-0.webp",
-"images/club-d-5-1.webp",
-"images/club-d-5-2.webp",
-"images/club-d-5-3.webp",
-"images/club-d-5-4.webp",
-"images/club-d-5-5.webp"
+"images/club-hd-5-0.webp",
+"images/club-hd-5-1.webp",
+"images/club-hd-5-2.webp",
+"images/club-hd-5-3.webp",
+"images/club-hd-5-4.webp",
+"images/club-hd-5-5.webp"
 ],
 "video": "https://www.youtube.com/watch?v=lq1CUBRAm7s",
 "legendes": {
-"images/club-d-5-0.webp": "Forme 1 · étape 1",
-"images/club-d-5-1.webp": "Forme 1 · étape 2",
-"images/club-d-5-2.webp": "Forme 1 · étape 3",
-"images/club-d-5-3.webp": "Forme 2 · étape 1",
-"images/club-d-5-4.webp": "Forme 2 · étape 2",
-"images/club-d-5-5.webp": "Forme 2 · étape 3"
+"images/club-hd-5-0.webp": "Forme 1 · étape 1",
+"images/club-hd-5-1.webp": "Forme 1 · étape 2",
+"images/club-hd-5-2.webp": "Forme 1 · étape 3",
+"images/club-hd-5-3.webp": "Forme 2 · étape 1",
+"images/club-hd-5-4.webp": "Forme 2 · étape 2",
+"images/club-hd-5-5.webp": "Forme 2 · étape 3"
 }
 },
 {
@@ -8673,16 +8679,16 @@
 "nom": "Kata-te-jime",
 "fr": "",
 "images": [
-"images/club-bb-108-0.webp",
-"images/club-bb-108-1.webp",
-"images/club-bb-108-2.webp",
+"images/club-hd-108-0.webp",
+"images/club-hd-108-1.webp",
+"images/club-hd-108-2.webp",
 "images/ffjda-nat-109.webp"
 ],
 "video": "https://www.youtube.com/watch?v=cHeIs-fSqwE",
 "legendes": {
-"images/club-bb-108-0.webp": "Étape 1",
-"images/club-bb-108-1.webp": "Étape 2",
-"images/club-bb-108-2.webp": "Étape 3",
+"images/club-hd-108-0.webp": "Étape 1",
+"images/club-hd-108-1.webp": "Étape 2",
+"images/club-hd-108-2.webp": "Étape 3",
 "images/ffjda-nat-109.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-109.webp"
@@ -8692,18 +8698,18 @@
 "nom": "Nami-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-160-0.webp",
-"images/club-bb-160-1.webp",
-"images/club-bb-160-2.webp",
-"images/club-bb-160-3.webp",
+"images/club-hd-160-0.webp",
+"images/club-hd-160-1.webp",
+"images/club-hd-160-2.webp",
+"images/club-hd-160-3.webp",
 "images/ffjda-nat-161.webp"
 ],
 "video": "https://www.youtube.com/watch?v=k2cHry9HByQ",
 "legendes": {
-"images/club-bb-160-0.webp": "Détail des mains",
-"images/club-bb-160-1.webp": "Étape 1",
-"images/club-bb-160-2.webp": "Étape 2",
-"images/club-bb-160-3.webp": "Étape 3",
+"images/club-hd-160-0.webp": "Détail des mains",
+"images/club-hd-160-1.webp": "Étape 1",
+"images/club-hd-160-2.webp": "Étape 2",
+"images/club-hd-160-3.webp": "Étape 3",
 "images/ffjda-nat-161.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-161.webp"
@@ -8721,13 +8727,13 @@
 "nom": "Ude-hishigi-ashi-gatame",
 "fr": "",
 "images": [
-"images/club-bb-227-0.webp",
-"images/club-bb-227-1.webp"
+"images/club-hd-227-0.webp",
+"images/club-hd-227-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ClY7g_pX-4s",
 "legendes": {
-"images/club-bb-227-0.webp": "Étape 1",
-"images/club-bb-227-1.webp": "Étape 2"
+"images/club-hd-227-0.webp": "Étape 1",
+"images/club-hd-227-1.webp": "Étape 2"
 }
 },
 {
@@ -8735,16 +8741,16 @@
 "nom": "Ude-hishigi-hiza-gatame",
 "fr": "",
 "images": [
-"images/club-bb-230-0.webp",
-"images/club-bb-230-1.webp",
-"images/club-bb-230-2.webp",
+"images/club-hd-230-0.webp",
+"images/club-hd-230-1.webp",
+"images/club-hd-230-2.webp",
 "images/ffjda-nat-231.webp"
 ],
 "video": "https://www.youtube.com/watch?v=H2HtAJdiJcE",
 "legendes": {
-"images/club-bb-230-0.webp": "Étape 1",
-"images/club-bb-230-1.webp": "Étape 2",
-"images/club-bb-230-2.webp": "Étape 3",
+"images/club-hd-230-0.webp": "Étape 1",
+"images/club-hd-230-1.webp": "Étape 2",
+"images/club-hd-230-2.webp": "Étape 3",
 "images/ffjda-nat-231.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-231.webp"
@@ -8754,15 +8760,15 @@
 "nom": "Ude-hishigi-ude-gatame",
 "fr": "",
 "images": [
-"images/club-bb-234-0.webp",
-"images/club-bb-234-1.webp",
+"images/club-hd-234-0.webp",
+"images/club-hd-234-1.webp",
 "images/ffjda-nat-235.webp",
 "images/ffjda-k-ude-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBf0aTma1VI",
 "legendes": {
-"images/club-bb-234-0.webp": "Étape 1",
-"images/club-bb-234-1.webp": "Étape 2",
+"images/club-hd-234-0.webp": "Étape 1",
+"images/club-hd-234-1.webp": "Étape 2",
 "images/ffjda-nat-235.webp": "Photo",
 "images/ffjda-k-ude-gatame-0.webp": "Photo : forme debout"
 },
@@ -8784,16 +8790,16 @@
 "images/ffjda-k-haito-0.webp",
 "images/ffjda-k-haito-1.webp",
 "images/ffjda-k-haito-2.webp",
-"images/club-d-55-0.webp",
-"images/club-d-55-1.webp"
+"images/club-hd-55-0.webp",
+"images/club-hd-55-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZtF8cKJpiP4",
 "legendes": {
 "images/ffjda-k-haito-0.webp": "De profil",
 "images/ffjda-k-haito-1.webp": "De face",
 "images/ffjda-k-haito-2.webp": "En application",
-"images/club-d-55-0.webp": "Dessin : armé",
-"images/club-d-55-1.webp": "Dessin : impact"
+"images/club-hd-55-0.webp": "Dessin : armé",
+"images/club-hd-55-1.webp": "Dessin : impact"
 }
 },
 {
@@ -8801,11 +8807,11 @@
 "nom": "Empi-uchi",
 "fr": "Higi",
 "images": [
-"images/club-d-248-0.webp"
+"images/club-hd-249-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=XTIiUbDEB-Q",
 "legendes": {
-"images/club-d-248-0.webp": "Dessin"
+"images/club-hd-249-0.webp": "Dessin"
 }
 },
 {
@@ -8816,16 +8822,16 @@
 "images/ffjda-k-tettsui-oroshi-0.webp",
 "images/ffjda-k-tettsui-oroshi-1.webp",
 "images/ffjda-k-tettsui-oroshi-2.webp",
-"images/club-d-219-0.webp",
-"images/club-d-219-1.webp"
+"images/club-hd-219-0.webp",
+"images/club-hd-219-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=GI_eb4wScCM",
 "legendes": {
 "images/ffjda-k-tettsui-oroshi-0.webp": "De profil",
 "images/ffjda-k-tettsui-oroshi-1.webp": "De face",
 "images/ffjda-k-tettsui-oroshi-2.webp": "En application",
-"images/club-d-219-0.webp": "Dessin : armé",
-"images/club-d-219-1.webp": "Dessin : impact"
+"images/club-hd-219-0.webp": "Dessin : armé",
+"images/club-hd-219-1.webp": "Dessin : impact"
 }
 },
 {
@@ -8850,20 +8856,20 @@
 "images/ffjda-k-ura-mawashi-geri-0.webp",
 "images/ffjda-k-ura-mawashi-geri-1.webp",
 "images/ffjda-k-ura-mawashi-geri-2.webp",
-"images/club-d-246-0.webp",
-"images/club-d-246-1.webp",
-"images/club-d-246-2.webp",
-"images/club-d-246-3.webp"
+"images/club-hd-246-0.webp",
+"images/club-hd-246-1.webp",
+"images/club-hd-246-2.webp",
+"images/club-hd-246-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8BymXM_qpbk",
 "legendes": {
 "images/ffjda-k-ura-mawashi-geri-0.webp": "De profil",
 "images/ffjda-k-ura-mawashi-geri-1.webp": "De face",
 "images/ffjda-k-ura-mawashi-geri-2.webp": "En application",
-"images/club-d-246-0.webp": "Étape 1",
-"images/club-d-246-1.webp": "Étape 2",
-"images/club-d-246-2.webp": "Étape 3",
-"images/club-d-246-3.webp": "Étape 4"
+"images/club-hd-246-0.webp": "Étape 1",
+"images/club-hd-246-1.webp": "Étape 2",
+"images/club-hd-246-2.webp": "Étape 3",
+"images/club-hd-246-3.webp": "Étape 4"
 }
 }
 ]
@@ -8899,11 +8905,11 @@
 "nom": "Kaiten-nage",
 "fr": "",
 "images": [
-"images/club-bb-95-0.webp"
+"images/club-hd-95-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=2-iqDQxygVI",
 "legendes": {
-"images/club-bb-95-0.webp": "Dessin"
+"images/club-hd-95-0.webp": "Dessin"
 }
 },
 {
@@ -8911,11 +8917,11 @@
 "nom": "Kokyu-nage",
 "fr": "",
 "images": [
-"images/club-bb-118-0.webp"
+"images/club-hd-118-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Sv3Dcj7AZCY",
 "legendes": {
-"images/club-bb-118-0.webp": "Dessin"
+"images/club-hd-118-0.webp": "Dessin"
 }
 }
 ]
@@ -9266,27 +9272,27 @@
 "nom": "Shintai",
 "fr": "Postures : shizen-hontai, jigo-hontai, seiza…",
 "images": [
-"images/club-t-posture-1.webp",
-"images/club-posture-2.webp",
-"images/club-posture-3.webp",
-"images/club-posture-4.webp",
-"images/club-posture-5.webp",
-"images/club-posture-6.webp",
-"images/club-posture-7.webp",
-"images/club-t-posture-8.webp",
-"images/club-t-posture-9.webp"
+"images/club-hd-t-posture-1.webp",
+"images/club-hd-posture-2.webp",
+"images/club-hd-posture-3.webp",
+"images/club-hd-posture-4.webp",
+"images/club-hd-posture-5.webp",
+"images/club-hd-posture-6.webp",
+"images/club-hd-posture-7.webp",
+"images/club-hd-t-posture-8.webp",
+"images/club-hd-t-posture-9.webp"
 ],
 "video": "https://www.youtube.com/watch?v=UdokT9VLCz4",
 "legendes": {
-"images/club-t-posture-1.webp": "Tyokuritsu : debout, pieds joints",
-"images/club-posture-2.webp": "Shizentai : posture naturelle",
-"images/club-posture-3.webp": "Migi-shizentai : pied droit avancé",
-"images/club-posture-4.webp": "Hidari-shizentai : pied gauche avancé",
-"images/club-posture-5.webp": "Jigotai : posture défensive",
-"images/club-posture-6.webp": "Migi-jigotai : pied droit avancé",
-"images/club-posture-7.webp": "Hidari-jigotai : pied gauche avancé",
-"images/club-t-posture-8.webp": "Seiza : assis sur les talons",
-"images/club-t-posture-9.webp": "Agura : assis en tailleur"
+"images/club-hd-t-posture-1.webp": "Tyokuritsu : debout, pieds joints",
+"images/club-hd-posture-2.webp": "Shizentai : posture naturelle",
+"images/club-hd-posture-3.webp": "Migi-shizentai : pied droit avancé",
+"images/club-hd-posture-4.webp": "Hidari-shizentai : pied gauche avancé",
+"images/club-hd-posture-5.webp": "Jigotai : posture défensive",
+"images/club-hd-posture-6.webp": "Migi-jigotai : pied droit avancé",
+"images/club-hd-posture-7.webp": "Hidari-jigotai : pied gauche avancé",
+"images/club-hd-t-posture-8.webp": "Seiza : assis sur les talons",
+"images/club-hd-t-posture-9.webp": "Agura : assis en tailleur"
 }
 },
 {
@@ -9294,22 +9300,22 @@
 "nom": "Ukemi waza",
 "fr": "Brise-chutes : ushiro, zempo kaiten, yoko, mae",
 "images": [
-"images/club-ukemi-1-1.webp",
-"images/club-ukemi-1-2.webp",
-"images/club-ukemi-1-3.webp",
-"images/club-ukemi-1-4.webp",
-"images/club-ukemi-2-1.webp",
-"images/club-ukemi-2-2.webp",
-"images/club-ukemi-2-3.webp",
-"images/club-ukemi-2-4.webp",
-"images/club-ukemi-3-1.webp",
-"images/club-ukemi-3-2.webp",
-"images/club-ukemi-3-3.webp",
-"images/club-ukemi-3-4.webp",
-"images/club-ukemi-4-1.webp",
-"images/club-ukemi-4-2.webp",
-"images/club-ukemi-4-3.webp",
-"images/club-ukemi-4-4.webp",
+"images/club-hd-ukemi-1-1.webp",
+"images/club-hd-ukemi-1-2.webp",
+"images/club-hd-ukemi-1-3.webp",
+"images/club-hd-ukemi-1-4.webp",
+"images/club-hd-ukemi-2-1.webp",
+"images/club-hd-ukemi-2-2.webp",
+"images/club-hd-ukemi-2-3.webp",
+"images/club-hd-ukemi-2-4.webp",
+"images/club-hd-ukemi-3-1.webp",
+"images/club-hd-ukemi-3-2.webp",
+"images/club-hd-ukemi-3-3.webp",
+"images/club-hd-ukemi-3-4.webp",
+"images/club-hd-ukemi-4-1.webp",
+"images/club-hd-ukemi-4-2.webp",
+"images/club-hd-ukemi-4-3.webp",
+"images/club-hd-ukemi-4-4.webp",
 "images/ffjda-k-chute-arriere-0.webp",
 "images/ffjda-k-chute-arriere-1.webp",
 "images/ffjda-k-chute-arriere-2.webp",
@@ -9326,22 +9332,22 @@
 ],
 "video": "https://www.youtube.com/watch?v=TtLzccspV_o",
 "legendes": {
-"images/club-ukemi-1-1.webp": "Ushiro-ukemi (chute arrière) · 1",
-"images/club-ukemi-1-2.webp": "Ushiro-ukemi (chute arrière) · 2",
-"images/club-ukemi-1-3.webp": "Ushiro-ukemi (chute arrière) · 3",
-"images/club-ukemi-1-4.webp": "Ushiro-ukemi (chute arrière) · 4",
-"images/club-ukemi-2-1.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 1",
-"images/club-ukemi-2-2.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 2",
-"images/club-ukemi-2-3.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 3",
-"images/club-ukemi-2-4.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 4",
-"images/club-ukemi-3-1.webp": "Yoko-ukemi (chute latérale) · 1",
-"images/club-ukemi-3-2.webp": "Yoko-ukemi (chute latérale) · 2",
-"images/club-ukemi-3-3.webp": "Yoko-ukemi (chute latérale) · 3",
-"images/club-ukemi-3-4.webp": "Yoko-ukemi (chute latérale) · 4",
-"images/club-ukemi-4-1.webp": "Mae-ukemi (chute avant) · 1",
-"images/club-ukemi-4-2.webp": "Mae-ukemi (chute avant) · 2",
-"images/club-ukemi-4-3.webp": "Mae-ukemi (chute avant) · 3",
-"images/club-ukemi-4-4.webp": "Mae-ukemi (chute avant) · 4",
+"images/club-hd-ukemi-1-1.webp": "Ushiro-ukemi (chute arrière) · 1",
+"images/club-hd-ukemi-1-2.webp": "Ushiro-ukemi (chute arrière) · 2",
+"images/club-hd-ukemi-1-3.webp": "Ushiro-ukemi (chute arrière) · 3",
+"images/club-hd-ukemi-1-4.webp": "Ushiro-ukemi (chute arrière) · 4",
+"images/club-hd-ukemi-2-1.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 1",
+"images/club-hd-ukemi-2-2.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 2",
+"images/club-hd-ukemi-2-3.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 3",
+"images/club-hd-ukemi-2-4.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 4",
+"images/club-hd-ukemi-3-1.webp": "Yoko-ukemi (chute latérale) · 1",
+"images/club-hd-ukemi-3-2.webp": "Yoko-ukemi (chute latérale) · 2",
+"images/club-hd-ukemi-3-3.webp": "Yoko-ukemi (chute latérale) · 3",
+"images/club-hd-ukemi-3-4.webp": "Yoko-ukemi (chute latérale) · 4",
+"images/club-hd-ukemi-4-1.webp": "Mae-ukemi (chute avant) · 1",
+"images/club-hd-ukemi-4-2.webp": "Mae-ukemi (chute avant) · 2",
+"images/club-hd-ukemi-4-3.webp": "Mae-ukemi (chute avant) · 3",
+"images/club-hd-ukemi-4-4.webp": "Mae-ukemi (chute avant) · 4",
 "images/ffjda-k-chute-arriere-0.webp": "Chute arrière 1",
 "images/ffjda-k-chute-arriere-1.webp": "Chute arrière 2",
 "images/ffjda-k-chute-arriere-2.webp": "Chute arrière 3",
@@ -9470,14 +9476,14 @@
 "nom": "Hon-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-64-0.webp",
-"images/club-bb-64-1.webp",
+"images/club-hd-64-0.webp",
+"images/club-hd-64-1.webp",
 "images/ffjda-nat-265.webp"
 ],
 "video": "https://www.youtube.com/watch?v=NDaQuJOFBYk",
 "legendes": {
-"images/club-bb-64-0.webp": "Vu de devant",
-"images/club-bb-64-1.webp": "Vu de derrière",
+"images/club-hd-64-0.webp": "Vu de devant",
+"images/club-hd-64-1.webp": "Vu de derrière",
 "images/ffjda-nat-265.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-265.webp"
@@ -9487,14 +9493,14 @@
 "nom": "Yoko-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-264-0.webp",
-"images/club-bb-264-1.webp",
+"images/club-hd-264-0.webp",
+"images/club-hd-264-1.webp",
 "images/ffjda-nat-99.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TT7XJVSEQxA",
 "legendes": {
-"images/club-bb-264-0.webp": "Vu de devant",
-"images/club-bb-264-1.webp": "Vu de derrière",
+"images/club-hd-264-0.webp": "Vu de devant",
+"images/club-hd-264-1.webp": "Vu de derrière",
 "images/ffjda-nat-99.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-99.webp"
@@ -9504,14 +9510,14 @@
 "nom": "Kami-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-98-0.webp",
-"images/club-bb-98-1.webp",
+"images/club-hd-98-0.webp",
+"images/club-hd-98-1.webp",
 "images/ffjda-nat-65.webp"
 ],
 "video": "https://www.youtube.com/watch?v=HFuMjOv0WN8",
 "legendes": {
-"images/club-bb-98-0.webp": "Vue générale",
-"images/club-bb-98-1.webp": "Détail",
+"images/club-hd-98-0.webp": "Vue générale",
+"images/club-hd-98-1.webp": "Détail",
 "images/ffjda-nat-65.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-65.webp"
@@ -9521,14 +9527,14 @@
 "nom": "Kuzure-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-127-0.webp",
-"images/club-bb-127-1.webp",
+"images/club-hd-127-0.webp",
+"images/club-hd-127-1.webp",
 "images/ffjda-nat-214.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-127-0.webp": "Vu de devant",
-"images/club-bb-127-1.webp": "Vu de derrière",
+"images/club-hd-127-0.webp": "Vu de devant",
+"images/club-hd-127-1.webp": "Vu de derrière",
 "images/ffjda-nat-214.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-214.webp"
@@ -9538,18 +9544,18 @@
 "nom": "Tate-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-bb-213-0.webp",
-"images/club-bb-213-1.webp",
-"images/club-bb-213-2.webp",
-"images/club-bb-213-3.webp",
+"images/club-hd-213-0.webp",
+"images/club-hd-213-1.webp",
+"images/club-hd-213-2.webp",
+"images/club-hd-213-3.webp",
 "images/ffjda-nat-128.webp"
 ],
 "video": "https://www.youtube.com/watch?v=55-rFmBx53g",
 "legendes": {
-"images/club-bb-213-0.webp": "Vue générale",
-"images/club-bb-213-1.webp": "Détail vu du bas",
-"images/club-bb-213-2.webp": "Vu de côté",
-"images/club-bb-213-3.webp": "Position des pieds",
+"images/club-hd-213-0.webp": "Vue générale",
+"images/club-hd-213-1.webp": "Détail vu du bas",
+"images/club-hd-213-2.webp": "Vu de côté",
+"images/club-hd-213-3.webp": "Position des pieds",
 "images/ffjda-nat-128.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-128.webp"
@@ -9559,16 +9565,16 @@
 "nom": "Kuzure-kami-shiho-gatame",
 "fr": "",
 "images": [
-"images/club-d-129-0.webp",
-"images/club-d-129-1.webp",
-"images/club-d-129-2.webp",
+"images/club-hd-129-0.webp",
+"images/club-hd-129-1.webp",
+"images/club-hd-129-2.webp",
 "images/ffjda-nat-130.webp"
 ],
 "video": "https://www.youtube.com/watch?v=YUrogQWdwiY",
 "legendes": {
-"images/club-d-129-0.webp": "Étape 1",
-"images/club-d-129-1.webp": "Étape 2",
-"images/club-d-129-2.webp": "Étape 3",
+"images/club-hd-129-0.webp": "Étape 1",
+"images/club-hd-129-1.webp": "Étape 2",
+"images/club-hd-129-2.webp": "Étape 3",
 "images/ffjda-nat-130.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-130.webp"
@@ -9578,22 +9584,22 @@
 "nom": "Kata-gatame",
 "fr": "",
 "images": [
-"images/club-bb-100-0.webp",
-"images/club-bb-100-1.webp",
-"images/club-bb-101-0.webp",
-"images/club-bb-101-1.webp",
-"images/club-bb-101-2.webp",
-"images/club-bb-101-3.webp",
+"images/club-hd-100-0.webp",
+"images/club-hd-100-1.webp",
+"images/club-hd-101-0.webp",
+"images/club-hd-101-1.webp",
+"images/club-hd-101-2.webp",
+"images/club-hd-101-3.webp",
 "images/ffjda-nat-102.webp"
 ],
 "video": "https://www.youtube.com/watch?v=zQR3IOXxO_Q",
 "legendes": {
-"images/club-bb-100-0.webp": "Vue générale",
-"images/club-bb-100-1.webp": "Détail",
-"images/club-bb-101-0.webp": "Vue de côté",
-"images/club-bb-101-1.webp": "Vu du bas",
-"images/club-bb-101-2.webp": "Vue de face",
-"images/club-bb-101-3.webp": "Vu du bas (2)",
+"images/club-hd-100-0.webp": "Vue générale",
+"images/club-hd-100-1.webp": "Détail",
+"images/club-hd-101-0.webp": "Vue de côté",
+"images/club-hd-101-1.webp": "Vu du bas",
+"images/club-hd-101-2.webp": "Vue de face",
+"images/club-hd-101-3.webp": "Vu du bas (2)",
 "images/ffjda-nat-102.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-102.webp"
@@ -9603,14 +9609,14 @@
 "nom": "Makura-gesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-140-0.webp",
-"images/club-bb-140-1.webp",
+"images/club-hd-140-0.webp",
+"images/club-hd-140-1.webp",
 "images/ffjda-nat-141.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Q2fb9jaoUFQ",
 "legendes": {
-"images/club-bb-140-0.webp": "Variation makura",
-"images/club-bb-140-1.webp": "Variation kashira",
+"images/club-hd-140-0.webp": "Variation makura",
+"images/club-hd-140-1.webp": "Variation kashira",
 "images/ffjda-nat-141.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-141.webp"
@@ -9620,15 +9626,15 @@
 "nom": "Ushiro-kesa-gatame",
 "fr": "",
 "images": [
-"images/club-bb-256-0.webp",
-"images/club-bb-256-1.webp",
+"images/club-hd-256-0.webp",
+"images/club-hd-256-1.webp",
 "images/ffjda-nat-257.webp",
 "images/ffjda-k-ushiro-gesa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBapox2M2dE",
 "legendes": {
-"images/club-bb-256-0.webp": "Vu de devant",
-"images/club-bb-256-1.webp": "Vu de derrière",
+"images/club-hd-256-0.webp": "Vu de devant",
+"images/club-hd-256-1.webp": "Vu de derrière",
 "images/ffjda-nat-257.webp": "Photo",
 "images/ffjda-k-ushiro-gesa-0.webp": "Photo"
 },
@@ -9647,18 +9653,18 @@
 "nom": "Gyaku-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-48-0.webp",
-"images/club-bb-48-1.webp",
-"images/club-bb-48-2.webp",
-"images/club-bb-48-3.webp",
+"images/club-hd-48-0.webp",
+"images/club-hd-48-1.webp",
+"images/club-hd-48-2.webp",
+"images/club-hd-48-3.webp",
 "images/ffjda-nat-49.webp"
 ],
 "video": "https://www.youtube.com/watch?v=t3tQriIPdlI",
 "legendes": {
-"images/club-bb-48-0.webp": "Détail des mains",
-"images/club-bb-48-1.webp": "Étape 1",
-"images/club-bb-48-2.webp": "Étape 2",
-"images/club-bb-48-3.webp": "Étape 3",
+"images/club-hd-48-0.webp": "Détail des mains",
+"images/club-hd-48-1.webp": "Étape 1",
+"images/club-hd-48-2.webp": "Étape 2",
+"images/club-hd-48-3.webp": "Étape 3",
 "images/ffjda-nat-49.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-49.webp"
@@ -9668,18 +9674,18 @@
 "nom": "Kata-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-106-0.webp",
-"images/club-bb-106-1.webp",
-"images/club-bb-106-2.webp",
-"images/club-bb-106-3.webp",
+"images/club-hd-106-0.webp",
+"images/club-hd-106-1.webp",
+"images/club-hd-106-2.webp",
+"images/club-hd-106-3.webp",
 "images/ffjda-nat-53.webp"
 ],
 "video": "https://www.youtube.com/watch?v=3VZVUAmiMD8",
 "legendes": {
-"images/club-bb-106-0.webp": "Détail des mains",
-"images/club-bb-106-1.webp": "Étape 1",
-"images/club-bb-106-2.webp": "Étape 2",
-"images/club-bb-106-3.webp": "Étape 3",
+"images/club-hd-106-0.webp": "Détail des mains",
+"images/club-hd-106-1.webp": "Étape 1",
+"images/club-hd-106-2.webp": "Étape 2",
+"images/club-hd-106-3.webp": "Étape 3",
 "images/ffjda-nat-53.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-53.webp"
@@ -9689,16 +9695,16 @@
 "nom": "Hadaka-jime",
 "fr": "",
 "images": [
-"images/club-bb-52-0.webp",
-"images/club-bb-52-1.webp",
-"images/club-bb-52-2.webp",
+"images/club-hd-52-0.webp",
+"images/club-hd-52-1.webp",
+"images/club-hd-52-2.webp",
 "images/ffjda-nat-107.webp"
 ],
 "video": "https://www.youtube.com/watch?v=9f0n8jez7iA",
 "legendes": {
-"images/club-bb-52-0.webp": "Étape 1",
-"images/club-bb-52-1.webp": "Étape 2",
-"images/club-bb-52-2.webp": "Étape 3",
+"images/club-hd-52-0.webp": "Étape 1",
+"images/club-hd-52-1.webp": "Étape 2",
+"images/club-hd-52-2.webp": "Étape 3",
 "images/ffjda-nat-107.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-107.webp"
@@ -9708,16 +9714,16 @@
 "nom": "Sankaku-jime",
 "fr": "",
 "images": [
-"images/club-bb-182-0.webp",
-"images/club-bb-182-1.webp",
-"images/club-bb-182-2.webp",
+"images/club-hd-182-0.webp",
+"images/club-hd-182-1.webp",
+"images/club-hd-182-2.webp",
 "images/ffjda-nat-172.webp"
 ],
 "video": "https://www.youtube.com/watch?v=lq1CUBRAm7s",
 "legendes": {
-"images/club-bb-182-0.webp": "Étape 1",
-"images/club-bb-182-1.webp": "Étape 2",
-"images/club-bb-182-2.webp": "Étape 3",
+"images/club-hd-182-0.webp": "Étape 1",
+"images/club-hd-182-1.webp": "Étape 2",
+"images/club-hd-182-2.webp": "Étape 3",
 "images/ffjda-nat-172.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-172.webp"
@@ -9727,14 +9733,14 @@
 "nom": "Kata-ha-jime",
 "fr": "",
 "images": [
-"images/club-bb-104-0.webp",
-"images/club-bb-104-1.webp",
+"images/club-hd-104-0.webp",
+"images/club-hd-104-1.webp",
 "images/ffjda-nat-105.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yaTGgRjnwB8",
 "legendes": {
-"images/club-bb-104-0.webp": "Étape 1",
-"images/club-bb-104-1.webp": "Étape 2",
+"images/club-hd-104-0.webp": "Étape 1",
+"images/club-hd-104-1.webp": "Étape 2",
 "images/ffjda-nat-105.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-105.webp"
@@ -9744,16 +9750,16 @@
 "nom": "Okuri-eri-jime",
 "fr": "",
 "images": [
-"images/club-bb-171-0.webp",
-"images/club-bb-171-1.webp",
-"images/club-bb-171-2.webp",
+"images/club-hd-171-0.webp",
+"images/club-hd-171-1.webp",
+"images/club-hd-171-2.webp",
 "images/ffjda-nat-183.webp"
 ],
 "video": "https://www.youtube.com/watch?v=EiqyoVcIAi8",
 "legendes": {
-"images/club-bb-171-0.webp": "Étape 1",
-"images/club-bb-171-1.webp": "Étape 2",
-"images/club-bb-171-2.webp": "Étape 3",
+"images/club-hd-171-0.webp": "Étape 1",
+"images/club-hd-171-1.webp": "Étape 2",
+"images/club-hd-171-2.webp": "Étape 3",
 "images/ffjda-nat-183.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-183.webp"
@@ -9763,18 +9769,18 @@
 "nom": "Nami-juji-jime",
 "fr": "",
 "images": [
-"images/club-bb-160-0.webp",
-"images/club-bb-160-1.webp",
-"images/club-bb-160-2.webp",
-"images/club-bb-160-3.webp",
+"images/club-hd-160-0.webp",
+"images/club-hd-160-1.webp",
+"images/club-hd-160-2.webp",
+"images/club-hd-160-3.webp",
 "images/ffjda-nat-161.webp"
 ],
 "video": "https://www.youtube.com/watch?v=k2cHry9HByQ",
 "legendes": {
-"images/club-bb-160-0.webp": "Détail des mains",
-"images/club-bb-160-1.webp": "Étape 1",
-"images/club-bb-160-2.webp": "Étape 2",
-"images/club-bb-160-3.webp": "Étape 3",
+"images/club-hd-160-0.webp": "Détail des mains",
+"images/club-hd-160-1.webp": "Étape 1",
+"images/club-hd-160-2.webp": "Étape 2",
+"images/club-hd-160-3.webp": "Étape 3",
 "images/ffjda-nat-161.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-161.webp"
@@ -9784,16 +9790,16 @@
 "nom": "Kata-te-jime",
 "fr": "",
 "images": [
-"images/club-bb-108-0.webp",
-"images/club-bb-108-1.webp",
-"images/club-bb-108-2.webp",
+"images/club-hd-108-0.webp",
+"images/club-hd-108-1.webp",
+"images/club-hd-108-2.webp",
 "images/ffjda-nat-109.webp"
 ],
 "video": "https://www.youtube.com/watch?v=cHeIs-fSqwE",
 "legendes": {
-"images/club-bb-108-0.webp": "Étape 1",
-"images/club-bb-108-1.webp": "Étape 2",
-"images/club-bb-108-2.webp": "Étape 3",
+"images/club-hd-108-0.webp": "Étape 1",
+"images/club-hd-108-1.webp": "Étape 2",
+"images/club-hd-108-2.webp": "Étape 3",
 "images/ffjda-nat-109.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-109.webp"
@@ -9811,14 +9817,14 @@
 "nom": "Ude-garami",
 "fr": "",
 "images": [
-"images/club-bb-225-0.webp",
-"images/club-bb-225-1.webp",
+"images/club-hd-225-0.webp",
+"images/club-hd-225-1.webp",
 "images/ffjda-nat-226.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AIlTvZb4RlE",
 "legendes": {
-"images/club-bb-225-0.webp": "Étape 1",
-"images/club-bb-225-1.webp": "Étape 2",
+"images/club-hd-225-0.webp": "Étape 1",
+"images/club-hd-225-1.webp": "Étape 2",
 "images/ffjda-nat-226.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-226.webp"
@@ -9828,16 +9834,16 @@
 "nom": "Ude-hishigi-juji-gatame",
 "fr": "",
 "images": [
-"images/club-bb-232-0.webp",
-"images/club-bb-232-1.webp",
-"images/club-bb-232-2.webp",
+"images/club-hd-232-0.webp",
+"images/club-hd-232-1.webp",
+"images/club-hd-232-2.webp",
 "images/ffjda-nat-233.webp"
 ],
 "video": "https://www.youtube.com/watch?v=OWgSOlCuMXw",
 "legendes": {
-"images/club-bb-232-0.webp": "Étape 1",
-"images/club-bb-232-1.webp": "Étape 2",
-"images/club-bb-232-2.webp": "Étape 3",
+"images/club-hd-232-0.webp": "Étape 1",
+"images/club-hd-232-1.webp": "Étape 2",
+"images/club-hd-232-2.webp": "Étape 3",
 "images/ffjda-nat-233.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-233.webp"
@@ -9847,15 +9853,15 @@
 "nom": "Ude-hishigi-hara-gatame",
 "fr": "",
 "images": [
-"images/club-bb-228-0.webp",
-"images/club-bb-228-1.webp",
+"images/club-hd-228-0.webp",
+"images/club-hd-228-1.webp",
 "images/ffjda-nat-229.webp",
 "images/ffjda-k-hara-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=ZzEycg8R_9M",
 "legendes": {
-"images/club-bb-228-0.webp": "Étape 1",
-"images/club-bb-228-1.webp": "Étape 2",
+"images/club-hd-228-0.webp": "Étape 1",
+"images/club-hd-228-1.webp": "Étape 2",
 "images/ffjda-nat-229.webp": "Photo",
 "images/ffjda-k-hara-gatame-0.webp": "Photo : forme debout"
 },
@@ -9866,17 +9872,17 @@
 "nom": "Ude-hishigi-waki-gatame",
 "fr": "",
 "images": [
-"images/club-bb-236-0.webp",
-"images/club-bb-236-1.webp",
-"images/club-bb-236-2.webp",
+"images/club-hd-236-0.webp",
+"images/club-hd-236-1.webp",
+"images/club-hd-236-2.webp",
 "images/ffjda-nat-237.webp",
 "images/ffjda-k-waki-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=8F5p1zuJRG0",
 "legendes": {
-"images/club-bb-236-0.webp": "Étape 1",
-"images/club-bb-236-1.webp": "Étape 2",
-"images/club-bb-236-2.webp": "Étape 3",
+"images/club-hd-236-0.webp": "Étape 1",
+"images/club-hd-236-1.webp": "Étape 2",
+"images/club-hd-236-2.webp": "Étape 3",
 "images/ffjda-nat-237.webp": "Photo",
 "images/ffjda-k-waki-gatame-0.webp": "Photo : forme debout"
 },
@@ -9887,15 +9893,15 @@
 "nom": "Ude-hishigi-ude-gatame",
 "fr": "",
 "images": [
-"images/club-bb-234-0.webp",
-"images/club-bb-234-1.webp",
+"images/club-hd-234-0.webp",
+"images/club-hd-234-1.webp",
 "images/ffjda-nat-235.webp",
 "images/ffjda-k-ude-gatame-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=SBf0aTma1VI",
 "legendes": {
-"images/club-bb-234-0.webp": "Étape 1",
-"images/club-bb-234-1.webp": "Étape 2",
+"images/club-hd-234-0.webp": "Étape 1",
+"images/club-hd-234-1.webp": "Étape 2",
 "images/ffjda-nat-235.webp": "Photo",
 "images/ffjda-k-ude-gatame-0.webp": "Photo : forme debout"
 },
@@ -9906,16 +9912,16 @@
 "nom": "Ude-hishigi-hiza-gatame",
 "fr": "",
 "images": [
-"images/club-bb-230-0.webp",
-"images/club-bb-230-1.webp",
-"images/club-bb-230-2.webp",
+"images/club-hd-230-0.webp",
+"images/club-hd-230-1.webp",
+"images/club-hd-230-2.webp",
 "images/ffjda-nat-231.webp"
 ],
 "video": "https://www.youtube.com/watch?v=H2HtAJdiJcE",
 "legendes": {
-"images/club-bb-230-0.webp": "Étape 1",
-"images/club-bb-230-1.webp": "Étape 2",
-"images/club-bb-230-2.webp": "Étape 3",
+"images/club-hd-230-0.webp": "Étape 1",
+"images/club-hd-230-1.webp": "Étape 2",
+"images/club-hd-230-2.webp": "Étape 3",
 "images/ffjda-nat-231.webp": "Photo"
 },
 "vignette": "images/ffjda-nat-231.webp"
