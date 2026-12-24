@@ -13,7 +13,7 @@ export async function preparerImage(ref, src, nom) {
   const reponse = await fetch(src);
   if (!reponse.ok) throw new Error("image introuvable");
   const image = await createImageBitmap(await reponse.blob());
-  const bande = /\/club-fd-/.test(ref) ? Math.round(image.width * 0.115) + 4 : 0;
+  const bande = /\/club-(fd|gm)-/.test(ref) ? Math.round(image.width * 0.115) + 4 : 0;
   const canvas = document.createElement("canvas");
   canvas.width = image.width;
   canvas.height = image.height - bande;
@@ -41,19 +41,20 @@ FAÇON DE TRAVAILLER
 POSITION (le plus important)
 - Reproduis exactement la position de la référence : pieds, hanches, bras, têtes, saisies, sens de la projection et angle de vue.
 - N'inverse jamais la gauche et la droite, ni les deux personnages.
+- Chaque main saisit la même chose que sur la référence (manche, revers, dos, bras). Aucune main ne tient sa propre ceinture ni ne reste dans le vide.
 - Si une partie est illisible, pose-moi une question au lieu d'inventer.
 
 PERSONNAGES
 - Garde la couleur de judogi de chaque personnage de la référence. S'ils sont deux : tori, qui fait la technique, est en blanc ; uke, qui la subit, est en bleu (#3E82EE).
-- Judogis complets : col croisé, manches longues, pantalon long, tout de la même couleur. Jamais de hakama.
+- Judogis complets : col croisé, manches longues, pantalon long, tout de la même couleur. Les manches sont entières, jamais déchirées, et vont jusqu'au poignet. Jamais de hakama.
 - Ceinture noire bien visible, nouée à la taille, avec ses deux pans quand l'angle le permet.
-- Adultes, cheveux noirs courts, pieds nus, peau claire et unie.
+- Adultes, cheveux noirs courts, pieds nus, peau unie de couleur #F8D2B5.
 - Visages lisses, sans yeux, ni nez, ni bouche.
 - Anatomie correcte : deux bras, deux jambes et cinq doigts par main pour chacun. On voit tout de suite à qui appartient chaque membre.
 
 STYLE
 - Illustration de manuel technique, très nette, haute définition.
-- Contours noirs, lisses et réguliers. Quelques plis simples sur les judogis.
+- Contours noirs, lisses, réguliers et assez épais, identiques sur toutes les images. Quelques plis simples sur les judogis.
 - Couleurs en aplats, sans dégradé, sans ombre, sans effet photo.
 - Fond uni vert clair (#C8D9CD), sans tapis ni décor.
 - Format carré, corps entiers avec une marge autour. Si la référence est un gros plan, garde le même gros plan.
