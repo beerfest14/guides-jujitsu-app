@@ -2,17 +2,22 @@ import { useState } from "react";
 import Modal from "./Modal";
 import ImageZoom from "./ImageZoom";
 import LecteurVideo from "./LecteurVideo";
+import GeminiModal from "./GeminiModal";
 import { useDonnees } from "../context/DataContext";
+import { estDessin } from "../lib/gemini";
 import { NAVY } from "../lib/constants";
 
 // Fiche technique en lecture : nom japonais, traduction, images séquentielles
 // légendées et zoomables (lazy loading), vidéo optionnelle.
 export default function ItemModal({ item, onClose }) {
-  const { resoudreSrc } = useDonnees();
+  const { resoudreSrc, admin } = useDonnees();
+  const [gemini, setGemini] = useState(false);
   const [indexZoom, setIndexZoom] = useState(null);
   const images = (item.images || [])
     .map((ref, i) => ({ src: resoudreSrc(ref), legende: item.legendes?.[ref] || `Vue ${i + 1}` }))
     .filter((im) => im.src);
+
+  if (gemini) return <GeminiModal item={item} onClose={() => setGemini(false)} />;
 
   return (
     <Modal onClose={onClose} wide titre={item.nom}>
@@ -24,6 +29,9 @@ export default function ItemModal({ item, onClose }) {
           </div>
           <button onClick={onClose} className="text-gray-400 hover:text-gray-700 text-2xl leading-none px-2" aria-label="Fermer">×</button>
         </div>
+        {admin && item.images?.some(estDessin) && (
+          <button onClick={() => setGemini(true)} className="mt-3 min-h-11 px-4 rounded-full border border-gray-400 text-sm font-bold text-gray-800">Refaire ces dessins avec Gemini</button>
+        )}
         {images.length > 0 ? (
           <div className={`mt-4 grid gap-3 ${images.length === 1 ? "" : "sm:grid-cols-2"}`}>
             {images.map((im, i) => (
