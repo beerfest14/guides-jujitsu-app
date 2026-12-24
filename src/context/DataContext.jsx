@@ -4,6 +4,7 @@ import { lireBrouillon, ecrireBrouillon, supprimerBrouillon, listerImagesNouvell
 import { sha256Hex } from "../lib/crypto";
 import { resoudreImage } from "../lib/imageUtils";
 import { preparerZipPublication, telechargerBlob } from "../lib/zip";
+import { preparerHorsLigne } from "../lib/miseAJour";
 import { construireSauvegardeComplete, restaurerSauvegarde } from "../lib/sauvegarde";
 
 const DataContext = createContext(null);
@@ -28,6 +29,7 @@ export function DataProvider({ children }) {
         if (!reponse.ok) throw new Error("data.json introuvable");
         const publiees = await reponse.json();
         setDonneesPubliees(publiees);
+        preparerHorsLigne(publiees).catch(() => {});
 
         const brouillon = await lireBrouillon();
         if (brouillon) {

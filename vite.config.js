@@ -7,6 +7,9 @@ import { VitePWA } from 'vite-plugin-pwa'
 // le nom du dépôt GitHub, sans configuration supplémentaire.
 export default defineConfig({
   base: './',
+  define: {
+    __DATE_VERSION__: JSON.stringify(new Date().toLocaleString('fr-FR', { timeZone: 'Europe/Paris', dateStyle: 'short', timeStyle: 'short' })),
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -29,9 +32,11 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // data.json et les images (public/) sont copiés dans dist/ au build :
-        // globPatterns les inclut automatiquement dans le précache du service worker.
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,json}'],
+        // Seuls l'application et data.json sont installés d'un bloc : la mise à jour
+        // est ainsi rapide et fiable sur téléphone. Les images sont mises en cache
+        // ensuite, en tâche de fond (voir src/lib/miseAJour.js).
+        // Une image modifiée doit donc changer de nom de fichier.
+        globPatterns: ['**/*.{js,css,html,svg,png,json}'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         runtimeCaching: [
           {
