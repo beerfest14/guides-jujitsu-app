@@ -9,7 +9,7 @@ import Lexique from "./pages/Lexique";
 import CodeMoral from "./pages/CodeMoral";
 
 export default function App() {
-  const { data, erreurChargement } = useDonnees();
+  const { data, erreurChargement, brouillonPerime, abandonnerBrouillon, exporterSauvegardeComplete } = useDonnees();
 
   if (erreurChargement) {
     return (
@@ -35,6 +35,20 @@ export default function App() {
   return (
     <div className="min-h-screen" style={{ background: "#F2F1EC" }}>
       <Header />
+      {brouillonPerime && (
+        <div className="no-print bg-amber-100 border-b border-amber-300 px-4 py-3 text-sm text-amber-950">
+          <div className="max-w-3xl mx-auto flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p className="flex-1 min-w-60">Une nouvelle version des guides est en ligne, mais cet appareil affiche encore ton ancien brouillon.</p>
+            <button onClick={exporterSauvegardeComplete} className="font-bold underline">Sauvegarder le brouillon</button>
+            <button
+              onClick={() => window.confirm("Remplacer le brouillon de cet appareil par la version en ligne ? Les modifications non publiées seront perdues.") && abandonnerBrouillon()}
+              className="px-3 py-1.5 rounded-full font-bold bg-amber-950 text-white"
+            >
+              Afficher la nouvelle version
+            </button>
+          </div>
+        </div>
+      )}
       <main className="conteneur-page max-w-3xl mx-auto px-4 py-5 pb-24">
         <Routes>
           <Route path="/" element={<Home />} />

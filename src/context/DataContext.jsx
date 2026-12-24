@@ -110,7 +110,11 @@ export function DataProvider({ children }) {
 
   const resoudreSrc = useCallback((reference) => resoudreImage(reference, BASE_PATH, imagesLocales), [imagesLocales]);
 
+  // Un brouillon créé avant une mise à jour du site masque les nouveautés sur cet appareil.
+  const brouillonPerime = aUnBrouillon && (data?.version || 1) < (donneesPubliees?.version || 1);
+
   const valeur = {
+    brouillonPerime,
     data,
     erreurChargement,
     admin,

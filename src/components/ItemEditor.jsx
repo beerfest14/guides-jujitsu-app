@@ -56,9 +56,12 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
                 {src === "PENDING" ? (
                   <div className="h-20 rounded-lg bg-gray-100 animate-pulse" />
                 ) : (
-                  <img src={resoudreSrc(src)} alt="" className="h-20 w-full object-cover rounded-lg border" />
+                  <img src={resoudreSrc(src)} alt="" className="h-20 w-full object-contain bg-white rounded-lg border" />
                 )}
                 <button onClick={() => setImages((im) => im.filter((_, j) => j !== i))} className="absolute -top-1.5 -right-1.5 bg-red-600 text-white rounded-full w-5 h-5 text-xs font-bold" aria-label="Retirer cette image">×</button>
+                {i > 0 && (
+                  <button onClick={() => setImages((im) => { const c = [...im]; [c[i - 1], c[i]] = [c[i], c[i - 1]]; return c; })} className="absolute bottom-1 left-1 bg-white border rounded w-6 h-6 text-xs font-bold" aria-label="Avancer cette image">←</button>
+                )}
               </div>
             ))}
           </div>

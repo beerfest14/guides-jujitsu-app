@@ -67,16 +67,19 @@ export default function SectionRenderer({ section: s, admin, onOpenItem, onEditI
           <div key={it.id} className="relative">
             <button onClick={() => onOpenItem(it)} className="w-full text-left bg-white rounded-xl border border-gray-200 overflow-hidden hover:border-gray-400 transition-colors">
               {it.images && it.images.length > 0 ? (
-                <img src={resoudreSrc(it.images[0])} alt="" loading="lazy" className="h-24 w-full object-cover" />
+                <img src={resoudreSrc(it.images.includes(it.vignette) ? it.vignette : it.images[0])} alt="" loading="lazy" className="h-32 w-full object-contain bg-white p-1" />
               ) : (
-                <div className="h-24 w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: `linear-gradient(135deg, ${NAVY}, #33477e)` }}>
+                <div className="h-32 w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: `linear-gradient(135deg, ${NAVY}, #33477e)` }}>
                   {it.nom.charAt(0)}
                 </div>
               )}
               <div className="p-2">
                 <p className="text-sm font-bold leading-tight" style={{ color: NAVY }}>{it.nom}</p>
                 {it.fr && <p className="text-xs text-gray-500 leading-tight mt-0.5 line-clamp-2">{it.fr}</p>}
-                {it.video && <span className="text-xs font-bold" style={{ color: RED }}>▶ vidéo</span>}
+                <p className="mt-1 flex gap-2 text-xs">
+                  {it.images?.length > 0 && <span className="text-gray-500">{it.images.length} vue{it.images.length > 1 ? "s" : ""}</span>}
+                  {it.video && <span className="font-bold" style={{ color: RED }}>▶ vidéo</span>}
+                </p>
               </div>
             </button>
             {admin && (

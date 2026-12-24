@@ -1,15 +1,18 @@
 import { useState } from "react";
 import Modal from "./Modal";
 import ImageZoom from "./ImageZoom";
+import LecteurVideo from "./LecteurVideo";
 import { useDonnees } from "../context/DataContext";
-import { NAVY, RED } from "../lib/constants";
+import { NAVY } from "../lib/constants";
 
 // Fiche technique en lecture : nom japonais, traduction, images séquentielles
-// zoomables (lazy loading), lien vidéo optionnel.
+// légendées et zoomables (lazy loading), vidéo optionnelle.
 export default function ItemModal({ item, onClose }) {
   const { resoudreSrc } = useDonnees();
   const [indexZoom, setIndexZoom] = useState(null);
-  const images = (item.images || []).map(resoudreSrc).filter(Boolean);
+  const images = (item.images || [])
+    .map((ref, i) => ({ src: resoudreSrc(ref), legende: item.legendes?.[ref] || `Vue ${i + 1}` }))
+    .filter((im) => im.src);
 
   return (
     <Modal onClose={onClose} wide titre={item.nom}>
@@ -22,26 +25,23 @@ export default function ItemModal({ item, onClose }) {
           <button onClick={onClose} className="text-gray-400 hover:text-gray-700 text-2xl leading-none px-2" aria-label="Fermer">×</button>
         </div>
         {images.length > 0 ? (
-          <div className="mt-4 space-y-3">
-            {images.map((src, i) => (
-              <button key={i} onClick={() => setIndexZoom(i)} className="block w-full">
+          <div className={`mt-4 grid gap-3 ${images.length === 1 ? "" : images.length === 2 ? "grid-cols-2" : "grid-cols-2 sm:grid-cols-3"}`}>
+            {images.map((im, i) => (
+              <button key={i} onClick={() => setIndexZoom(i)} className="text-left" aria-label={`Agrandir : ${im.legende}`}>
                 <img
-                  src={src}
-                  alt={`${item.nom} — étape ${i + 1}`}
+                  src={im.src}
+                  alt={`${item.nom} : ${im.legende}`}
                   loading="lazy"
-                  className="w-full rounded-xl border border-gray-200 cursor-zoom-in"
+                  className={`w-full bg-white rounded-xl border border-gray-200 cursor-zoom-in object-contain ${images.length === 1 ? "max-h-[60vh]" : "aspect-square"}`}
                 />
+                <span className="mt-1 block text-xs font-semibold text-gray-600 leading-snug">{im.legende}</span>
               </button>
             ))}
           </div>
         ) : (
-          <p className="mt-4 text-sm text-gray-400 italic">Pas encore d'illustration pour cette technique.</p>
+          <p className="mt-4 text-sm text-gray-500 italic">Pas encore d'illustration pour cette technique.</p>
         )}
-        {item.video && (
-          <a href={item.video} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full text-white font-bold text-sm" style={{ background: RED }}>
-            ▶ Voir la vidéo
-          </a>
-        )}
+        {item.video && <LecteurVideo url={item.video} titre={item.nom} />}
       </div>
       {indexZoom !== null && (
         <ImageZoom images={images} indexInitial={indexZoom} alt={item.nom} onClose={() => setIndexZoom(null)} />
