@@ -3922,20 +3922,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
-"images/club-d-122-0.webp",
-"images/club-d-122-1.webp",
-"images/club-d-122-2.webp",
-"images/club-d-122-3.webp",
-"images/club-d-123-0.webp"
+"images/club-v2-122-0.webp",
+"images/club-v2-122-1.webp",
+"images/club-v2-122-2.webp",
+"images/club-v2-122-3.webp",
+"images/club-v2-123-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bysK87iVM1k",
 "legendes": {
 "images/ffjda-k-kote-hineri-0.webp": "Photo : la clé",
-"images/club-d-122-0.webp": "Étape 1",
-"images/club-d-122-1.webp": "Étape 2",
-"images/club-d-122-2.webp": "Détail de la saisie",
-"images/club-d-122-3.webp": "Étape 3",
-"images/club-d-123-0.webp": "Position de la main"
+"images/club-v2-122-0.webp": "Étape 1",
+"images/club-v2-122-1.webp": "Étape 2",
+"images/club-v2-122-2.webp": "Détail de la saisie",
+"images/club-v2-122-3.webp": "Étape 3",
+"images/club-v2-123-0.webp": "Position de la main"
 }
 },
 {
@@ -3960,20 +3960,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
-"images/club-d-121-0.webp",
-"images/club-d-121-1.webp",
-"images/club-d-121-2.webp",
-"images/club-d-121-3.webp",
-"images/club-d-121-4.webp"
+"images/club-v2-121-0.webp",
+"images/club-v2-121-1.webp",
+"images/club-v2-121-2.webp",
+"images/club-v2-121-3.webp",
+"images/club-v2-121-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yWwsz-17tSU",
 "legendes": {
 "images/ffjda-k-kote-gaeshi-0.webp": "Photo : la saisie",
-"images/club-d-121-0.webp": "Étape 1",
-"images/club-d-121-1.webp": "Étape 2",
-"images/club-d-121-2.webp": "Détail de la saisie",
-"images/club-d-121-3.webp": "Étape 3",
-"images/club-d-121-4.webp": "Détail du contrôle"
+"images/club-v2-121-0.webp": "Étape 1",
+"images/club-v2-121-1.webp": "Étape 2",
+"images/club-v2-121-2.webp": "Détail de la saisie",
+"images/club-v2-121-3.webp": "Étape 3",
+"images/club-v2-121-4.webp": "Détail du contrôle"
 }
 },
 {
@@ -6015,20 +6015,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
-"images/club-d-121-0.webp",
-"images/club-d-121-1.webp",
-"images/club-d-121-2.webp",
-"images/club-d-121-3.webp",
-"images/club-d-121-4.webp"
+"images/club-v2-121-0.webp",
+"images/club-v2-121-1.webp",
+"images/club-v2-121-2.webp",
+"images/club-v2-121-3.webp",
+"images/club-v2-121-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yWwsz-17tSU",
 "legendes": {
 "images/ffjda-k-kote-gaeshi-0.webp": "Photo : la saisie",
-"images/club-d-121-0.webp": "Étape 1",
-"images/club-d-121-1.webp": "Étape 2",
-"images/club-d-121-2.webp": "Détail de la saisie",
-"images/club-d-121-3.webp": "Étape 3",
-"images/club-d-121-4.webp": "Détail du contrôle"
+"images/club-v2-121-0.webp": "Étape 1",
+"images/club-v2-121-1.webp": "Étape 2",
+"images/club-v2-121-2.webp": "Détail de la saisie",
+"images/club-v2-121-3.webp": "Étape 3",
+"images/club-v2-121-4.webp": "Détail du contrôle"
 }
 },
 {
@@ -6647,13 +6647,13 @@
 "nom": "Ude-osae",
 "fr": "Ikkyo",
 "images": [
-"images/club-d-241-0.webp",
-"images/club-d-240-0.webp"
+"images/club-v2-241-0.webp",
+"images/club-v2-240-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5M5swP62c14",
 "legendes": {
-"images/club-d-241-0.webp": "Contrôle debout",
-"images/club-d-240-0.webp": "Détail de la saisie"
+"images/club-v2-241-0.webp": "Contrôle debout",
+"images/club-v2-240-0.webp": "Détail de la saisie"
 }
 },
 {
@@ -8043,17 +8043,17 @@
 "nom": "Yubi-kansetsu",
 "fr": "",
 "images": [
-"images/club-d-268-0.webp",
-"images/club-d-268-1.webp",
-"images/club-d-268-2.webp",
-"images/club-d-268-3.webp"
+"images/club-v2-268-0.webp",
+"images/club-v2-268-1.webp",
+"images/club-v2-268-2.webp",
+"images/club-v2-268-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=946T0ocIu1w",
 "legendes": {
-"images/club-d-268-0.webp": "Clé de doigts 1",
-"images/club-d-268-1.webp": "Clé de doigts 2",
-"images/club-d-268-2.webp": "Clé de doigts 3",
-"images/club-d-268-3.webp": "Clé de doigts 4"
+"images/club-v2-268-0.webp": "Clé de doigts 1",
+"images/club-v2-268-1.webp": "Clé de doigts 2",
+"images/club-v2-268-2.webp": "Clé de doigts 3",
+"images/club-v2-268-3.webp": "Clé de doigts 4"
 }
 },
 {
@@ -8062,20 +8062,20 @@
 "fr": "",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
-"images/club-d-122-0.webp",
-"images/club-d-122-1.webp",
-"images/club-d-122-2.webp",
-"images/club-d-122-3.webp",
-"images/club-d-123-0.webp"
+"images/club-v2-122-0.webp",
+"images/club-v2-122-1.webp",
+"images/club-v2-122-2.webp",
+"images/club-v2-122-3.webp",
+"images/club-v2-123-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=bysK87iVM1k",
 "legendes": {
 "images/ffjda-k-kote-hineri-0.webp": "Photo : la clé",
-"images/club-d-122-0.webp": "Étape 1",
-"images/club-d-122-1.webp": "Étape 2",
-"images/club-d-122-2.webp": "Détail de la saisie",
-"images/club-d-122-3.webp": "Étape 3",
-"images/club-d-123-0.webp": "Position de la main"
+"images/club-v2-122-0.webp": "Étape 1",
+"images/club-v2-122-1.webp": "Étape 2",
+"images/club-v2-122-2.webp": "Détail de la saisie",
+"images/club-v2-122-3.webp": "Étape 3",
+"images/club-v2-123-0.webp": "Position de la main"
 }
 }
 ]
@@ -9266,13 +9266,27 @@
 "nom": "Shintai",
 "fr": "Postures : shizen-hontai, jigo-hontai, seiza…",
 "images": [
-"images/club-nat-188.webp",
-"images/club-nat-189.webp"
+"images/club-posture-1.webp",
+"images/club-posture-2.webp",
+"images/club-posture-3.webp",
+"images/club-posture-4.webp",
+"images/club-posture-5.webp",
+"images/club-posture-6.webp",
+"images/club-posture-7.webp",
+"images/club-posture-8.webp",
+"images/club-posture-9.webp"
 ],
 "video": "https://www.youtube.com/watch?v=UdokT9VLCz4",
 "legendes": {
-"images/club-nat-188.webp": "Les postures",
-"images/club-nat-189.webp": "Shizentai et jigotai"
+"images/club-posture-1.webp": "Tyokuritsu : debout, pieds joints",
+"images/club-posture-2.webp": "Shizentai : posture naturelle",
+"images/club-posture-3.webp": "Migi-shizentai : pied droit avancé",
+"images/club-posture-4.webp": "Hidari-shizentai : pied gauche avancé",
+"images/club-posture-5.webp": "Jigotai : posture défensive",
+"images/club-posture-6.webp": "Migi-jigotai : pied droit avancé",
+"images/club-posture-7.webp": "Hidari-jigotai : pied gauche avancé",
+"images/club-posture-8.webp": "Seiza : assis sur les talons",
+"images/club-posture-9.webp": "Agura : assis en tailleur"
 }
 },
 {
@@ -9280,7 +9294,22 @@
 "nom": "Ukemi waza",
 "fr": "Brise-chutes : ushiro, zempo kaiten, yoko, mae",
 "images": [
-"images/club-nat-242.webp",
+"images/club-ukemi-1-1.webp",
+"images/club-ukemi-1-2.webp",
+"images/club-ukemi-1-3.webp",
+"images/club-ukemi-1-4.webp",
+"images/club-ukemi-2-1.webp",
+"images/club-ukemi-2-2.webp",
+"images/club-ukemi-2-3.webp",
+"images/club-ukemi-2-4.webp",
+"images/club-ukemi-3-1.webp",
+"images/club-ukemi-3-2.webp",
+"images/club-ukemi-3-3.webp",
+"images/club-ukemi-3-4.webp",
+"images/club-ukemi-4-1.webp",
+"images/club-ukemi-4-2.webp",
+"images/club-ukemi-4-3.webp",
+"images/club-ukemi-4-4.webp",
 "images/ffjda-k-chute-arriere-0.webp",
 "images/ffjda-k-chute-arriere-1.webp",
 "images/ffjda-k-chute-arriere-2.webp",
@@ -9297,7 +9326,22 @@
 ],
 "video": "https://www.youtube.com/watch?v=TtLzccspV_o",
 "legendes": {
-"images/club-nat-242.webp": "Les brise-chutes",
+"images/club-ukemi-1-1.webp": "Ushiro-ukemi (chute arrière) · 1",
+"images/club-ukemi-1-2.webp": "Ushiro-ukemi (chute arrière) · 2",
+"images/club-ukemi-1-3.webp": "Ushiro-ukemi (chute arrière) · 3",
+"images/club-ukemi-1-4.webp": "Ushiro-ukemi (chute arrière) · 4",
+"images/club-ukemi-2-1.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 1",
+"images/club-ukemi-2-2.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 2",
+"images/club-ukemi-2-3.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 3",
+"images/club-ukemi-2-4.webp": "Zempo-kaiten-ukemi (chute avant roulée) · 4",
+"images/club-ukemi-3-1.webp": "Yoko-ukemi (chute latérale) · 1",
+"images/club-ukemi-3-2.webp": "Yoko-ukemi (chute latérale) · 2",
+"images/club-ukemi-3-3.webp": "Yoko-ukemi (chute latérale) · 3",
+"images/club-ukemi-3-4.webp": "Yoko-ukemi (chute latérale) · 4",
+"images/club-ukemi-4-1.webp": "Mae-ukemi (chute avant) · 1",
+"images/club-ukemi-4-2.webp": "Mae-ukemi (chute avant) · 2",
+"images/club-ukemi-4-3.webp": "Mae-ukemi (chute avant) · 3",
+"images/club-ukemi-4-4.webp": "Mae-ukemi (chute avant) · 4",
 "images/ffjda-k-chute-arriere-0.webp": "Chute arrière 1",
 "images/ffjda-k-chute-arriere-1.webp": "Chute arrière 2",
 "images/ffjda-k-chute-arriere-2.webp": "Chute arrière 3",
