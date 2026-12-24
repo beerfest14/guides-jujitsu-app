@@ -62,12 +62,13 @@ export function DataProvider({ children }) {
 
   const connecterAdmin = useCallback(async (motDePasse) => {
     const empreinte = await sha256Hex(motDePasse);
-    if (data && empreinte === data.adminPasswordHash) {
+    // Le mot de passe du site en ligne reste valable même si un brouillon local en contient un autre.
+    if ([data?.adminPasswordHash, donneesPubliees?.adminPasswordHash].includes(empreinte)) {
       setAdmin(true);
       return true;
     }
     return false;
-  }, [data]);
+  }, [data, donneesPubliees]);
 
   const deconnecterAdmin = useCallback(() => setAdmin(false), []);
 
