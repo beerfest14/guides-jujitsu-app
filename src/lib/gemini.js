@@ -48,13 +48,13 @@ PERSONNAGES
 - Garde la couleur de judogi de chaque personnage de la référence. S'ils sont deux : tori, qui fait la technique, est en blanc ; uke, qui la subit, est en bleu (#3E82EE).
 - Judogis complets : col croisé, manches longues, pantalon long, tout de la même couleur. Les manches sont entières, jamais déchirées, et vont jusqu'au poignet. Jamais de hakama.
 - Ceinture noire bien visible, nouée à la taille, avec ses deux pans quand l'angle le permet.
-- Adultes, cheveux noirs courts, pieds nus, peau claire et unie.
+- Adultes, cheveux noirs courts, pieds nus, peau unie de couleur #F8D2B5.
 - Visages lisses, sans yeux, ni nez, ni bouche.
 - Anatomie correcte : deux bras, deux jambes et cinq doigts par main pour chacun. On voit tout de suite à qui appartient chaque membre.
 
 STYLE
 - Illustration de manuel technique, très nette, haute définition.
-- Contours noirs, lisses et réguliers. Quelques plis simples sur les judogis.
+- Contours noirs, lisses, réguliers et assez épais, identiques sur toutes les images. Quelques plis simples sur les judogis.
 - Couleurs en aplats, sans dégradé, sans ombre, sans effet photo.
 - Fond uni vert clair (#C8D9CD), sans tapis ni décor.
 - Format carré, corps entiers avec une marge autour. Si la référence est un gros plan, garde le même gros plan.

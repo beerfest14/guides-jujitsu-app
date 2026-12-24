@@ -153,21 +153,21 @@
 "nom": "Tai-otoshi",
 "fr": "Renversement du corps",
 "images": [
-"images/club-fd-211-0.webp",
-"images/club-fd-211-1.webp",
-"images/club-fd-211-2.webp",
-"images/club-fd-211-3.webp",
+"images/club-gm-211-0.webp",
+"images/club-gm-211-1.webp",
+"images/club-gm-211-2.webp",
+"images/club-gm-211-3.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
 "legendes": {
-"images/club-fd-211-0.webp": "Étape 1",
-"images/club-fd-211-1.webp": "Étape 2",
-"images/club-fd-211-2.webp": "Étape 3",
-"images/club-fd-211-3.webp": "Étape 4",
+"images/club-gm-211-0.webp": "Étape 1",
+"images/club-gm-211-1.webp": "Étape 2",
+"images/club-gm-211-2.webp": "Étape 3",
+"images/club-gm-211-3.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-211-2.webp"
+"vignette": "images/club-gm-211-2.webp"
 }
 ]
 },
@@ -6892,21 +6892,21 @@
 "nom": "Tai-otoshi",
 "fr": "Renversement du corps par barrage",
 "images": [
-"images/club-fd-211-0.webp",
-"images/club-fd-211-1.webp",
-"images/club-fd-211-2.webp",
-"images/club-fd-211-3.webp",
+"images/club-gm-211-0.webp",
+"images/club-gm-211-1.webp",
+"images/club-gm-211-2.webp",
+"images/club-gm-211-3.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
 "legendes": {
-"images/club-fd-211-0.webp": "Étape 1",
-"images/club-fd-211-1.webp": "Étape 2",
-"images/club-fd-211-2.webp": "Étape 3",
-"images/club-fd-211-3.webp": "Étape 4",
+"images/club-gm-211-0.webp": "Étape 1",
+"images/club-gm-211-1.webp": "Étape 2",
+"images/club-gm-211-2.webp": "Étape 3",
+"images/club-gm-211-3.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-211-2.webp"
+"vignette": "images/club-gm-211-2.webp"
 },
 {
 "id": "n411_4pw8i",
