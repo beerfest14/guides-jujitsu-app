@@ -44,3 +44,13 @@ export async function preparerHorsLigne(data) {
   const cache = await caches.open("images-guides");
   for (const requete of await cache.keys()) if (!utiles.has(requete.url)) await cache.delete(requete);
 }
+
+// Bouton « Mettre à jour » : repart de la version en ligne. Les images déjà
+// téléchargées et le brouillon admin sont conservés.
+export async function forcerMiseAJour() {
+  const reponse = await fetch(`${BASE_PATH}index.html?maj=${Date.now()}`, { cache: "no-store" });
+  if (!reponse.ok) throw new Error("site injoignable");
+  for (const nom of await caches.keys()) if (nom !== "images-guides") await caches.delete(nom);
+  for (const e of await navigator.serviceWorker.getRegistrations()) await e.unregister();
+  location.reload();
+}

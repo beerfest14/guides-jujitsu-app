@@ -1,0 +1,44 @@
+// Un brouillon admin est une copie complète des données : sans précaution, il
+// masque sur cet appareil les images publiées depuis sa création.
+
+// Mot de passe remplacé le 24/12/2026 : un vieux brouillon ne doit pas le rétablir.
+const ANCIENNE_EMPREINTE = "32ce545c88241948aadccb0a71ed9b477a7f";
+
+// images/club-fd-164-0.webp et images/club-gm-164-0.webp sont deux versions du même dessin.
+const cleDessin = (ref) => {
+  const m = /^images\/club-(?:(?:d|bb|hd|fd|gm|t|v2|judogi)-)*(.+?)(?:-b)?\.webp$/.exec(ref);
+  return m && m[1];
+};
+
+const fiches = function* (data) {
+  for (const guide of data.guides) {
+    for (const bloc of [guide, ...guide.grades]) {
+      for (const section of bloc.sections || []) if (section.type === "items") yield* section.contenu;
+    }
+  }
+};
+
+// Remplace dans le brouillon les dessins retirés du site par leur nouvelle version.
+// Les autres modifications de l'enseignant ne changent pas.
+export function actualiserBrouillon(brouillon, publiees) {
+  const copie = structuredClone(brouillon);
+  const enLigne = new Set();
+  for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
+  const parCle = new Map([...enLigne].map((r) => [cleDessin(r), r]).filter(([c]) => c));
+  const nouvelle = (r) => (enLigne.has(r) ? r : parCle.get(cleDessin(r) ?? "") || r);
+
+  for (const f of fiches(copie)) {
+    if (f.images) f.images = f.images.map(nouvelle);
+    if (f.vignette) f.vignette = nouvelle(f.vignette);
+    if (f.legendes) f.legendes = Object.fromEntries(Object.entries(f.legendes).map(([r, l]) => [nouvelle(r), l]));
+  }
+  if (copie.adminPasswordHash?.startsWith(ANCIENNE_EMPREINTE)) copie.adminPasswordHash = publiees.adminPasswordHash;
+  return copie;
+}
+
+const normaliser = (v) => {
+  if (Array.isArray(v)) return v.map(normaliser);
+  if (v && typeof v === "object") return Object.fromEntries(Object.keys(v).sort().filter((k) => v[k] !== undefined).map((k) => [k, normaliser(v[k])]));
+  return v;
+};
+export const identiques = (a, b) => JSON.stringify(normaliser(a)) === JSON.stringify(normaliser(b));
