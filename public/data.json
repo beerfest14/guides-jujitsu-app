@@ -7327,11 +7327,11 @@
 "nom": "Tenshi-nage",
 "fr": "",
 "images": [
-"images/club-d-218-0.webp"
+"images/club-judogi-218-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=j_HNc2Vt5YA",
 "legendes": {
-"images/club-d-218-0.webp": "Dessin"
+"images/club-judogi-218-0.webp": "Dessin"
 }
 },
 {
@@ -7339,11 +7339,11 @@
 "nom": "Ude-kime-nage",
 "fr": "",
 "images": [
-"images/club-d-238-0.webp"
+"images/club-judogi-238-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=TVyPT36gsVU",
 "legendes": {
-"images/club-d-238-0.webp": "Dessin"
+"images/club-judogi-238-0.webp": "Dessin"
 }
 }
 ]
@@ -8110,13 +8110,13 @@
 "nom": "Koshi-nage",
 "fr": "",
 "images": [
-"images/club-d-120-0.webp",
-"images/club-d-120-1.webp"
+"images/club-judogi-120-0.webp",
+"images/club-judogi-120-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=AQxjBagR_3g",
 "legendes": {
-"images/club-d-120-0.webp": "Étape 1",
-"images/club-d-120-1.webp": "Étape 2"
+"images/club-judogi-120-0.webp": "Étape 1",
+"images/club-judogi-120-1.webp": "Étape 2"
 }
 }
 ]
@@ -8899,11 +8899,11 @@
 "nom": "Kaiten-nage",
 "fr": "",
 "images": [
-"images/club-d-95-0.webp"
+"images/club-judogi-95-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=2-iqDQxygVI",
 "legendes": {
-"images/club-d-95-0.webp": "Dessin"
+"images/club-judogi-95-0.webp": "Dessin"
 }
 },
 {
@@ -8911,11 +8911,11 @@
 "nom": "Kokyu-nage",
 "fr": "",
 "images": [
-"images/club-d-118-0.webp"
+"images/club-judogi-118-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Sv3Dcj7AZCY",
 "legendes": {
-"images/club-d-118-0.webp": "Dessin"
+"images/club-judogi-118-0.webp": "Dessin"
 }
 }
 ]
