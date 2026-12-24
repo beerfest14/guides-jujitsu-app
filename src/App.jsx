@@ -58,6 +58,7 @@ export default function App() {
           <Route path="/code-moral" element={<CodeMoral />} />
         </Routes>
       </main>
+      <footer className="no-print pb-6 text-center text-xs text-gray-600">Version du {__DATE_VERSION__}</footer>
     </div>
   );
 }

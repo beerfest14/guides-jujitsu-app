@@ -4,6 +4,9 @@ import { HashRouter } from "react-router-dom";
 import "./index.css";
 import App from "./App.jsx";
 import { DataProvider } from "./context/DataContext.jsx";
+import { activerMisesAJour } from "./lib/miseAJour";
+
+activerMisesAJour();
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
