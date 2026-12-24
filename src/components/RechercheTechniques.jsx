@@ -104,9 +104,9 @@ export default function RechercheTechniques({ children }) {
               return (
                 <button key={r.id} onClick={() => setItemOuvert(item)} className="text-left bg-white rounded-xl border border-gray-200 overflow-hidden hover:border-gray-400 flex flex-col">
                   {image ? (
-                    <img src={image} alt="" loading="lazy" className="h-32 w-full object-contain bg-white p-1" />
+                    <img src={image} alt="" loading="lazy" className="aspect-square w-full object-contain bg-white p-1" />
                   ) : (
-                    <span className="h-32 w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: NAVY }}>{item.nom.charAt(0)}</span>
+                    <span className="aspect-square w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: NAVY }}>{item.nom.charAt(0)}</span>
                   )}
                   <span className="block p-2">
                     <span className="block text-sm font-bold leading-tight" style={{ color: NAVY }}>{item.nom}</span>

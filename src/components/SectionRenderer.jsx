@@ -67,9 +67,9 @@ export default function SectionRenderer({ section: s, admin, onOpenItem, onEditI
           <div key={it.id} className="relative">
             <button onClick={() => onOpenItem(it)} className="w-full text-left bg-white rounded-xl border border-gray-200 overflow-hidden hover:border-gray-400 transition-colors">
               {it.images && it.images.length > 0 ? (
-                <img src={resoudreSrc(it.images.includes(it.vignette) ? it.vignette : it.images[0])} alt="" loading="lazy" className="h-32 w-full object-contain bg-white p-1" />
+                <img src={resoudreSrc(it.images.includes(it.vignette) ? it.vignette : it.images[0])} alt="" loading="lazy" className="aspect-square w-full object-contain bg-white p-1" />
               ) : (
-                <div className="h-32 w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: `linear-gradient(135deg, ${NAVY}, #33477e)` }}>
+                <div className="aspect-square w-full flex items-center justify-center text-3xl font-black text-white" style={{ background: `linear-gradient(135deg, ${NAVY}, #33477e)` }}>
                   {it.nom.charAt(0)}
                 </div>
               )}

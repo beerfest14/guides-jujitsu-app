@@ -25,16 +25,16 @@ export default function ItemModal({ item, onClose }) {
           <button onClick={onClose} className="text-gray-400 hover:text-gray-700 text-2xl leading-none px-2" aria-label="Fermer">×</button>
         </div>
         {images.length > 0 ? (
-          <div className={`mt-4 grid gap-3 ${images.length === 1 ? "" : images.length === 2 ? "grid-cols-2" : "grid-cols-2 sm:grid-cols-3"}`}>
+          <div className={`mt-4 grid gap-3 ${images.length === 1 ? "" : "sm:grid-cols-2"}`}>
             {images.map((im, i) => (
               <button key={i} onClick={() => setIndexZoom(i)} className="text-left" aria-label={`Agrandir : ${im.legende}`}>
                 <img
                   src={im.src}
                   alt={`${item.nom} : ${im.legende}`}
                   loading="lazy"
-                  className={`w-full bg-white rounded-xl border border-gray-200 cursor-zoom-in object-contain ${images.length === 1 ? "max-h-[60vh]" : "aspect-square"}`}
+                  className={`w-full bg-white rounded-xl border border-gray-200 cursor-zoom-in object-contain ${images.length === 1 ? "max-h-[70vh]" : ""}`}
                 />
-                <span className="mt-1 block text-xs font-semibold text-gray-600 leading-snug">{im.legende}</span>
+                <span className="mt-1 block text-base font-bold text-gray-700 leading-snug">{im.legende}</span>
               </button>
             ))}
           </div>
