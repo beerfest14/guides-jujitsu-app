@@ -13,6 +13,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
   const [video, setVideo] = useState(initial?.video || "");
   const [images, setImages] = useState(initial?.images ? [...initial.images] : []);
   const [urlImg, setUrlImg] = useState("");
+  const [tampon, setTampon] = useState(false);
   const [dest, setDest] = useState(location);
   const fileRef = useRef(null);
   const guide = guides.find((g) => g.id === dest.guideId);
@@ -22,7 +23,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
     for (const f of Array.from(fichiers)) {
       setImages((im) => [...im, "PENDING"]);
       try {
-        const { id, blob, extension } = await compresserImage(f);
+        const { id, blob, extension } = await compresserImage(f, { tampon });
         const clef = `${id}.${extension}`;
         await ajouterImage(clef, blob);
         setImages((im) => { const i = im.lastIndexOf("PENDING"); const copie = [...im]; copie[i] = `brouillon:${clef}`; return copie; });
@@ -71,6 +72,10 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
             <input value={urlImg} onChange={(e) => setUrlImg(e.target.value)} placeholder="ou coller une URL d'image" className="flex-1 min-w-40 border border-gray-300 rounded-lg px-3 py-1.5 text-sm" />
             {urlImg && <button onClick={() => { setImages((im) => [...im, urlImg.trim()]); setUrlImg(""); }} className="px-3 py-1.5 rounded-lg text-white text-sm font-bold" style={{ background: NAVY }}>Ajouter</button>}
           </div>
+          <label className="mt-2 flex items-start gap-2 text-sm">
+            <input type="checkbox" checked={tampon} onChange={(e) => setTampon(e.target.checked)} className="mt-1" />
+            <span>Ajouter le logo du club sous les prochaines photos <span className="text-gray-500">(seulement pour les photos prises par le club)</span></span>
+          </label>
           <p className="text-xs text-gray-400 mt-1">Les photos sont compressées et converties en WebP automatiquement.</p>
         </div>
         <div className="border-t pt-3">

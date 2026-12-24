@@ -38,4 +38,9 @@ export async function preparerHorsLigne(data) {
     }
   };
   await Promise.all([telecharger(), telecharger(), telecharger(), telecharger()]);
+
+  // Libère la place prise par les images des versions précédentes.
+  const utiles = new Set(images.map((url) => new URL(url, location.href).href));
+  const cache = await caches.open("images-guides");
+  for (const requete of await cache.keys()) if (!utiles.has(requete.url)) await cache.delete(requete);
 }
