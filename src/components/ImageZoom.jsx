@@ -6,6 +6,7 @@ export default function ImageZoom({ images, indexInitial, alt, onClose }) {
   const [index, setIndex] = useState(indexInitial);
   const [zoom, setZoom] = useState(false);
   const departX = useRef(null);
+  const cadre = useRef(null);
   const aller = (pas) => { setZoom(false); setIndex((i) => Math.max(0, Math.min(images.length - 1, i + pas))); };
 
   useEffect(() => {
@@ -18,6 +19,12 @@ export default function ImageZoom({ images, indexInitial, alt, onClose }) {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [images.length, onClose]);
 
+  // Au zoom, on se place au milieu de l'image ; le doigt permet ensuite de se déplacer.
+  useEffect(() => {
+    const c = cadre.current;
+    if (zoom && c) c.scrollTo((c.scrollWidth - c.clientWidth) / 2, (c.scrollHeight - c.clientHeight) / 2);
+  }, [zoom]);
+
   return (
     <div className="fixed inset-0 z-[60] bg-black/90 flex flex-col" onClick={onClose}>
       <div className="flex items-center justify-between text-white p-3 text-sm">
@@ -25,7 +32,8 @@ export default function ImageZoom({ images, indexInitial, alt, onClose }) {
         <button onClick={onClose} className="text-2xl leading-none px-2" aria-label="Fermer">×</button>
       </div>
       <div
-        className="flex-1 min-h-0 flex items-center justify-center overflow-auto p-2"
+        ref={cadre}
+        className="flex-1 min-h-0 flex overflow-auto p-2"
         onClick={(e) => { e.stopPropagation(); setZoom((z) => !z); }}
         onTouchStart={(e) => { departX.current = e.touches.length === 1 ? e.touches[0].clientX : null; }}
         onTouchEnd={(e) => {
@@ -37,8 +45,8 @@ export default function ImageZoom({ images, indexInitial, alt, onClose }) {
         <img
           src={images[index].src}
           alt={`${alt} : ${images[index].legende}`}
-          className={zoom ? "max-w-none cursor-zoom-out" : "w-full h-full max-w-3xl cursor-zoom-in object-contain"}
-          style={zoom ? { width: "auto", height: "auto", transform: "scale(2)", transformOrigin: "center" } : {}}
+          className={zoom ? "max-w-none shrink-0 m-auto cursor-zoom-out" : "w-full h-full max-w-5xl m-auto cursor-zoom-in object-contain"}
+          style={zoom ? { width: "220%" } : {}}
         />
       </div>
       {images.length > 1 && (

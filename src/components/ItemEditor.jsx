@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import Modal from "./Modal";
 import { useDonnees } from "../context/DataContext";
 import { compresserImage } from "../lib/imageUtils";
+import { THEMES } from "../lib/themes";
 import { NAVY } from "../lib/constants";
 
 // Édition (admin) d'une fiche technique : nom, traduction, vidéo, photos,
@@ -11,8 +12,10 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
   const [nom, setNom] = useState(initial?.nom || "");
   const [fr, setFr] = useState(initial?.fr || "");
   const [video, setVideo] = useState(initial?.video || "");
+  const [theme, setTheme] = useState(initial?.theme || "");
   const [images, setImages] = useState(initial?.images ? [...initial.images] : []);
   const [urlImg, setUrlImg] = useState("");
+  const [tampon, setTampon] = useState(false);
   const [dest, setDest] = useState(location);
   const fileRef = useRef(null);
   const guide = guides.find((g) => g.id === dest.guideId);
@@ -22,7 +25,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
     for (const f of Array.from(fichiers)) {
       setImages((im) => [...im, "PENDING"]);
       try {
-        const { id, blob, extension } = await compresserImage(f);
+        const { id, blob, extension } = await compresserImage(f, { tampon });
         const clef = `${id}.${extension}`;
         await ajouterImage(clef, blob);
         setImages((im) => { const i = im.lastIndexOf("PENDING"); const copie = [...im]; copie[i] = `brouillon:${clef}`; return copie; });
@@ -44,6 +47,13 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
           <label className="text-xs font-bold text-gray-500 uppercase">Traduction / description</label>
           <input value={fr} onChange={(e) => setFr(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="Ex : Grande bascule de hanche" />
         </div>
+        <label className="block">
+          <span className="text-xs font-bold text-gray-500 uppercase">Thème dans la recherche</span>
+          <select value={theme} onChange={(e) => setTheme(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2">
+            <option value="">Automatique</option>
+            {THEMES.map((t) => <option key={t.id} value={t.id}>{`${t.nom} · ${t.jp}`}</option>)}
+          </select>
+        </label>
         <div>
           <label className="text-xs font-bold text-gray-500 uppercase">Lien vidéo (optionnel)</label>
           <input value={video} onChange={(e) => setVideo(e.target.value)} className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2" placeholder="https://youtube.com/…" />
@@ -71,6 +81,10 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
             <input value={urlImg} onChange={(e) => setUrlImg(e.target.value)} placeholder="ou coller une URL d'image" className="flex-1 min-w-40 border border-gray-300 rounded-lg px-3 py-1.5 text-sm" />
             {urlImg && <button onClick={() => { setImages((im) => [...im, urlImg.trim()]); setUrlImg(""); }} className="px-3 py-1.5 rounded-lg text-white text-sm font-bold" style={{ background: NAVY }}>Ajouter</button>}
           </div>
+          <label className="mt-2 flex items-start gap-2 text-sm">
+            <input type="checkbox" checked={tampon} onChange={(e) => setTampon(e.target.checked)} className="mt-1" />
+            <span>Ajouter le logo du club sous les prochaines photos <span className="text-gray-500">(seulement pour les photos prises par le club)</span></span>
+          </label>
           <p className="text-xs text-gray-400 mt-1">Les photos sont compressées et converties en WebP automatiquement.</p>
         </div>
         <div className="border-t pt-3">
@@ -89,7 +103,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
         </div>
         <div className="flex gap-2 pt-2">
           <button
-            onClick={() => nom.trim() && onSave({ nom: nom.trim(), fr: fr.trim(), video: video.trim(), images: images.filter((x) => x !== "PENDING") }, dest)}
+            onClick={() => nom.trim() && onSave({ nom: nom.trim(), fr: fr.trim(), video: video.trim(), theme: theme || undefined, images: images.filter((x) => x !== "PENDING") }, dest)}
             disabled={!nom.trim()}
             className="flex-1 py-2.5 rounded-xl text-white font-bold disabled:opacity-40"
             style={{ background: NAVY }}
