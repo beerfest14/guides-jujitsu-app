@@ -39,9 +39,9 @@ export default function ItemModal({ item, onClose }) {
             ))}
           </div>
         ) : (
-          <p className="mt-4 text-sm text-gray-500 italic">Pas encore d'illustration pour cette technique.</p>
+          <p className="mt-4 text-sm text-gray-500 italic">Pas encore de photo pour cette technique.</p>
         )}
-        {item.video && <LecteurVideo url={item.video} titre={item.nom} />}
+        {item.video && <LecteurVideo url={item.video} titre={item.nom} apercu={images.length < 3} />}
       </div>
       {indexZoom !== null && (
         <ImageZoom images={images} indexInitial={indexZoom} alt={item.nom} onClose={() => setIndexZoom(null)} />

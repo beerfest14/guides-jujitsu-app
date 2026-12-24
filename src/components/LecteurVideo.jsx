@@ -2,9 +2,28 @@ import { useState } from "react";
 import { idYoutube } from "../lib/video";
 import { NAVY, RED } from "../lib/constants";
 
+// Une image extraite de la vidéo, fournie par YouTube. Masquée si elle n'existe
+// pas (YouTube renvoie alors une image grise de 120 px) ou hors-ligne.
+function ImageVideo({ id, n, titre, onClick }) {
+  const [visible, setVisible] = useState(true);
+  if (!visible) return null;
+  return (
+    <button onClick={onClick} aria-label={`Lire la vidéo de ${titre}`}>
+      <img
+        src={`https://i.ytimg.com/vi/${id}/hq${n}.jpg`}
+        alt={`Image ${n} de la vidéo : ${titre}`}
+        className="w-full aspect-video object-cover rounded-lg bg-gray-100"
+        onError={() => setVisible(false)}
+        onLoad={(e) => { if (e.currentTarget.naturalWidth <= 120) setVisible(false); }}
+      />
+    </button>
+  );
+}
+
 // Vidéo de la technique. Le lecteur YouTube n'est chargé qu'au clic : la fiche
-// reste légère et utilisable hors-ligne, et rien n'est envoyé à YouTube avant.
-export default function LecteurVideo({ url, titre }) {
+// reste légère. Avec « apercu », trois images de la vidéo sont affichées
+// au-dessus du bouton (utile quand la fiche a peu de photos).
+export default function LecteurVideo({ url, titre, apercu }) {
   const [lecture, setLecture] = useState(false);
   const id = idYoutube(url);
 
@@ -19,6 +38,13 @@ export default function LecteurVideo({ url, titre }) {
           allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
           allowFullScreen
         />
+      )}
+      {id && !lecture && apercu && (
+        <div className="mb-2">
+          <div className="grid grid-cols-3 gap-2">
+            {[1, 2, 3].map((n) => <ImageVideo key={n} id={id} n={n} titre={titre} onClick={() => setLecture(true)} />)}
+          </div>
+        </div>
       )}
       {id && !lecture && (
         <button
