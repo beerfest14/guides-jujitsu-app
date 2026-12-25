@@ -1,4 +1,6 @@
 import { Routes, Route } from "react-router-dom";
+import { useState } from "react";
+import { forcerMiseAJour } from "./lib/miseAJour";
 import { useDonnees } from "./context/DataContext";
 import Belt from "./components/Belt";
 import Header from "./components/Header";
@@ -9,7 +11,17 @@ import Lexique from "./pages/Lexique";
 import CodeMoral from "./pages/CodeMoral";
 
 export default function App() {
-  const { data, erreurChargement, brouillonPerime, abandonnerBrouillon, exporterSauvegardeComplete } = useDonnees();
+  const [etatMaj, setEtatMaj] = useState("");
+  const { data, erreurChargement, brouillonPerime, aUnBrouillon, admin, abandonnerBrouillon, exporterSauvegardeComplete } = useDonnees();
+
+  const mettreAJour = async () => {
+    setEtatMaj("Mise à jour…");
+    try {
+      await forcerMiseAJour();
+    } catch {
+      setEtatMaj("Pas de connexion : réessaie plus tard.");
+    }
+  };
 
   if (erreurChargement) {
     return (
@@ -35,16 +47,18 @@ export default function App() {
   return (
     <div className="min-h-screen" style={{ background: "#F2F1EC" }}>
       <Header />
-      {brouillonPerime && (
+      {(brouillonPerime || (aUnBrouillon && !admin)) && (
         <div className="no-print bg-amber-100 border-b border-amber-300 px-4 py-3 text-sm text-amber-950">
           <div className="max-w-3xl mx-auto flex flex-wrap items-center gap-x-4 gap-y-2">
-            <p className="flex-1 min-w-60">Une nouvelle version des guides est en ligne, mais cet appareil affiche encore ton ancien brouillon.</p>
+            <p className="flex-1 min-w-60">{brouillonPerime
+                ? "Une nouvelle version des guides est en ligne, mais cet appareil affiche encore ton ancien brouillon."
+                : "Cet appareil affiche tes modifications non publiées. Les adhérents, eux, voient la version en ligne."}</p>
             <button onClick={exporterSauvegardeComplete} className="font-bold underline">Sauvegarder le brouillon</button>
             <button
               onClick={() => window.confirm("Remplacer le brouillon de cet appareil par la version en ligne ? Les modifications non publiées seront perdues.") && abandonnerBrouillon()}
               className="px-3 py-1.5 rounded-full font-bold bg-amber-950 text-white"
             >
-              Afficher la nouvelle version
+              Afficher la version en ligne
             </button>
           </div>
         </div>
@@ -58,7 +72,10 @@ export default function App() {
           <Route path="/code-moral" element={<CodeMoral />} />
         </Routes>
       </main>
-      <footer className="no-print pb-6 text-center text-xs text-gray-600">Version du {__DATE_VERSION__}</footer>
+      <footer className="no-print pb-8 text-center text-sm text-gray-700">
+        <p aria-live="polite">{etatMaj || `Version du ${__DATE_VERSION__}`}</p>
+        <button onClick={mettreAJour} className="mt-2 min-h-11 px-4 rounded-full border border-gray-400 font-bold">Mettre à jour l'application</button>
+      </footer>
     </div>
   );
 }

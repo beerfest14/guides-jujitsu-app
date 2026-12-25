@@ -4,6 +4,7 @@ import { lireBrouillon, ecrireBrouillon, supprimerBrouillon, listerImagesNouvell
 import { sha256Hex } from "../lib/crypto";
 import { resoudreImage } from "../lib/imageUtils";
 import { preparerZipPublication, telechargerBlob } from "../lib/zip";
+import { actualiserBrouillon, identiques } from "../lib/brouillon";
 import { preparerHorsLigne } from "../lib/miseAJour";
 import { construireSauvegardeComplete, restaurerSauvegarde } from "../lib/sauvegarde";
 
@@ -31,7 +32,18 @@ export function DataProvider({ children }) {
         setDonneesPubliees(publiees);
         preparerHorsLigne(publiees).catch(() => {});
 
-        const brouillon = await lireBrouillon();
+        let brouillon = await lireBrouillon();
+        if (brouillon) {
+          const aJour = actualiserBrouillon(brouillon, publiees);
+          if (identiques(aJour, publiees)) {
+            // Plus aucune différence avec le site : le brouillon est inutile.
+            await supprimerBrouillon();
+            brouillon = null;
+          } else {
+            if (!identiques(aJour, brouillon)) await ecrireBrouillon(aJour);
+            brouillon = aJour;
+          }
+        }
         if (brouillon) {
           setData(brouillon);
           setAUnBrouillon(true);
