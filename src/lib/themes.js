@@ -21,7 +21,7 @@ export const sansAccent = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u0
 
 const typeProjection = (n) => {
   if (/makikomi|maki-komi|ura-nage|tomoe|tani-otoshi|yoko-|sumi-gaeshi|uki-waza/.test(n)) return "sutemi";
-  if (/irimi|kaiten|kokyu|koshi-nage|shio-nage|tenshi|ude-kime/.test(n)) return "jujitsu";
+  if (/irimi|kaiten|kokyu|koshi-nage|shih?o-nage|tenshi|ude-kime/.test(n)) return "jujitsu";
   if (/goshi|kubi-nage|koshi/.test(n)) return "koshi";
   if (/^o-guruma|ashi|gake|hiza|uchi-mata|soto|(ko|o)-uchi/.test(n)) return "ashi";
   return "te";
