@@ -254,7 +254,7 @@
 {
 "id": "n65_0mghl",
 "nom": "Oi-tsuki",
-"fr": "",
+"fr": "Coup de poing direct en avançant",
 "images": [
 "images/ffjda-k-oi-tsuki-0.webp",
 "images/ffjda-k-oi-tsuki-1.webp",
@@ -280,7 +280,7 @@
 {
 "id": "n68_rrxww",
 "nom": "Mae-geri",
-"fr": "",
+"fr": "Coup de pied de face",
 "images": [
 "images/ffjda-k-mae-geri-0.webp",
 "images/ffjda-k-mae-geri-1.webp",
@@ -302,7 +302,7 @@
 {
 "id": "n72_082o4",
 "nom": "Gedan-barai",
-"fr": "",
+"fr": "Balayage bas de l'avant-bras",
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
@@ -572,7 +572,7 @@
 {
 "id": "n66_q4b1y",
 "nom": "Gyaku-tsuki",
-"fr": "",
+"fr": "Coup de poing du bras arrière",
 "images": [
 "images/ffjda-k-gyaku-tsuki-0.webp",
 "images/ffjda-k-gyaku-tsuki-1.webp",
@@ -893,7 +893,7 @@
 {
 "id": "n70_zhsg0",
 "nom": "Yoko-geri",
-"fr": "",
+"fr": "Coup de pied de côté",
 "images": [
 "images/ffjda-k-yoko-geri-0.webp",
 "images/ffjda-k-yoko-geri-1.webp",
@@ -1037,7 +1037,7 @@
 {
 "id": "n51_gjo4j",
 "nom": "Eri-otoshi",
-"fr": "",
+"fr": "Renversement par le revers",
 "images": [
 "images/ffjda-k-eri-otoshi-0.webp"
 ],
@@ -1118,7 +1118,7 @@
 {
 "id": "n54_yzdkr",
 "nom": "Kuzure-kami-shiho-gatame",
-"fr": "Varante de kami shiho gatame",
+"fr": "Variante de kami-shiho-gatame",
 "images": [
 "images/club-fd-129-0.webp",
 "images/club-fd-129-1.webp",
@@ -1300,7 +1300,7 @@
 {
 "id": "n67_4nh0b",
 "nom": "Teisho-tsuki",
-"fr": "",
+"fr": "Paume de la main",
 "images": [
 "images/ffjda-k-teisho-tsuki-0.webp",
 "images/ffjda-k-teisho-tsuki-1.webp",
@@ -1318,7 +1318,7 @@
 {
 "id": "n69_1f7rg",
 "nom": "Ushiro-geri",
-"fr": "",
+"fr": "Coup de pied vers l'arrière",
 "images": [
 "images/ffjda-k-ushiro-geri-0.webp",
 "images/ffjda-k-ushiro-geri-1.webp",
@@ -1616,7 +1616,7 @@
 {
 "id": "n90_kt8o0",
 "nom": "Ashi-guruma",
-"fr": "",
+"fr": "Enroulement autour de la jambe",
 "images": [
 "images/club-fd-6-0.webp",
 "images/club-fd-6-1.webp",
@@ -1637,7 +1637,7 @@
 {
 "id": "n91_m6cbe",
 "nom": "Harai-goshi",
-"fr": "",
+"fr": "Fauchage de hanche",
 "images": [
 "images/club-fd-57-0.webp",
 "images/club-fd-57-1.webp",
@@ -1664,7 +1664,7 @@
 {
 "id": "n92_dzzcy",
 "nom": "Okuri-ashi-baraï",
-"fr": "",
+"fr": "Balayage des deux pieds",
 "images": [
 "images/club-fd-169-0.webp",
 "images/club-fd-169-1.webp",
@@ -1903,7 +1903,7 @@
 {
 "id": "n106_bw7gr",
 "nom": "Ushiro-gesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal arrière",
 "images": [
 "images/club-fd-256-0.webp",
 "images/club-fd-256-1.webp",
@@ -2060,7 +2060,7 @@
 {
 "id": "n116_sxxac",
 "nom": "Haito",
-"fr": "",
+"fr": "Tranchant intérieur de la main",
 "images": [
 "images/ffjda-k-haito-0.webp",
 "images/ffjda-k-haito-1.webp",
@@ -2076,7 +2076,7 @@
 {
 "id": "n117_5vpyu",
 "nom": "Ura-uchi-haishu",
-"fr": "",
+"fr": "Revers de la main ouverte",
 "images": [
 "images/ffjda-k-hura-uchi-0.webp",
 "images/ffjda-k-hura-uchi-1.webp",
@@ -2092,7 +2092,7 @@
 {
 "id": "n118_h2zq2",
 "nom": "Yoko-tsuki",
-"fr": "",
+"fr": "Coup de poing sur le côté",
 "images": [
 "images/ffjda-k-yoko-tsuki-0.webp",
 "images/ffjda-k-yoko-tsuki-1.webp",
@@ -2108,7 +2108,7 @@
 {
 "id": "n119_ldbr3",
 "nom": "Mawashi-geri",
-"fr": "",
+"fr": "Coup de pied circulaire",
 "images": [
 "images/ffjda-k-mawashi-geri-0.webp",
 "images/ffjda-k-mawashi-geri-1.webp",
@@ -2132,7 +2132,7 @@
 {
 "id": "n120_5tl3b",
 "nom": "Ura-mawashi-geri",
-"fr": "",
+"fr": "Coup de pied circulaire en revers",
 "images": [
 "images/ffjda-k-ura-mawashi-geri-0.webp",
 "images/ffjda-k-ura-mawashi-geri-1.webp",
@@ -2156,7 +2156,7 @@
 {
 "id": "n121_xjzxm",
 "nom": "Mikazuki-geri",
-"fr": "",
+"fr": "Coup de pied en croissant",
 "images": [
 "images/ffjda-k-mikazuki-geri-0.webp",
 "images/ffjda-k-mikazuki-geri-1.webp",
@@ -2182,7 +2182,7 @@
 {
 "id": "n123_gauln",
 "nom": "Soto-uke",
-"fr": "",
+"fr": "Blocage de l'extérieur vers l'intérieur",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
 "images/ffjda-k-soto-uke-1.webp",
@@ -2456,7 +2456,7 @@
 {
 "id": "n141_sn3cw",
 "nom": "Sode-tsuri-komi-goshi",
-"fr": "",
+"fr": "Hanche pêchée par les manches",
 "images": [
 "images/club-fd-194-0.webp",
 "images/club-fd-194-1.webp",
@@ -2475,7 +2475,7 @@
 {
 "id": "n142_4584y",
 "nom": "Uchi-mata",
-"fr": "",
+"fr": "Fauchage par l'intérieur de la cuisse",
 "images": [
 "images/club-fd-222-0.webp",
 "images/club-fd-222-1.webp",
@@ -2498,7 +2498,7 @@
 {
 "id": "n143_u3hpy",
 "nom": "Tani-otoshi",
-"fr": "",
+"fr": "Chute dans la vallée",
 "images": [
 "images/club-fd-212-0.webp",
 "images/club-fd-212-1.webp",
@@ -2555,7 +2555,7 @@
 {
 "id": "n147_qtn0w",
 "nom": "Ushiro-gesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal arrière",
 "images": [
 "images/club-fd-256-0.webp",
 "images/club-fd-256-1.webp",
@@ -2764,7 +2764,7 @@
 {
 "id": "n158_yl7vo",
 "nom": "Ushiro-goshi",
-"fr": "",
+"fr": "Hanche arrière",
 "images": [
 "images/club-fd-254-0.webp",
 "images/club-fd-254-1.webp",
@@ -2785,7 +2785,7 @@
 {
 "id": "n159_svuvf",
 "nom": "Tomoe-nage",
-"fr": "",
+"fr": "Projection en cercle",
 "images": [
 "images/club-fd-220-0.webp",
 "images/club-fd-220-1.webp",
@@ -2808,7 +2808,7 @@
 {
 "id": "n160_rggw2",
 "nom": "Yoko-tomoe-nage",
-"fr": "",
+"fr": "Projection en cercle sur le côté",
 "images": [
 "images/ffjda-p-ph-yoko-tomoe-nage.webp"
 ],
@@ -2985,7 +2985,7 @@
 {
 "id": "n172_x2kxz",
 "nom": "Uchi-oroshi",
-"fr": "",
+"fr": "Coup descendant",
 "images": [
 "images/ffjda-k-uchi-oroshi-0.webp",
 "images/ffjda-k-uchi-oroshi-1.webp",
@@ -3001,7 +3001,7 @@
 {
 "id": "n173_tljdc",
 "nom": "Tettsui-oroshi",
-"fr": "",
+"fr": "Marteau de poing descendant",
 "images": [
 "images/ffjda-k-tettsui-oroshi-0.webp",
 "images/ffjda-k-tettsui-oroshi-1.webp",
@@ -3021,7 +3021,7 @@
 {
 "id": "n174_n2q50",
 "nom": "Naname-tsuki",
-"fr": "",
+"fr": "Coup de poing oblique",
 "images": [
 "images/ffjda-k-naname-tsuki-0.webp",
 "images/club-fd-162-0.webp"
@@ -3035,7 +3035,7 @@
 {
 "id": "n175_2rcpw",
 "nom": "Hiza-geri",
-"fr": "",
+"fr": "Coup de genou",
 "images": [
 "images/ffjda-k-hiza-geri-0.webp",
 "images/ffjda-k-hiza-geri-1.webp",
@@ -3057,7 +3057,7 @@
 {
 "id": "n176_1ru59",
 "nom": "Kakato-geri",
-"fr": "",
+"fr": "Coup de talon descendant",
 "images": [
 "images/ffjda-k-kakato-geri-0.webp",
 "images/ffjda-k-kakato-geri-1.webp",
@@ -3087,7 +3087,7 @@
 {
 "id": "n178_lqtzs",
 "nom": "Jodan-age-uke",
-"fr": "",
+"fr": "Blocage haut remontant",
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
@@ -3350,7 +3350,7 @@
 {
 "id": "n196_6ozn7",
 "nom": "Hane-goshi",
-"fr": "",
+"fr": "Coup de hanche percuté",
 "images": [
 "images/club-fd-56-0.webp",
 "images/club-fd-56-1.webp",
@@ -3369,7 +3369,7 @@
 {
 "id": "n197_2tma7",
 "nom": "Haraï-tsuri-komi-ashi",
-"fr": "",
+"fr": "Balayage du pied en pêchant",
 "images": [
 "images/club-fd-58-0.webp",
 "images/club-fd-58-1.webp",
@@ -3388,7 +3388,7 @@
 {
 "id": "n198_kylw6",
 "nom": "Morote-gari",
-"fr": "",
+"fr": "Fauchage à deux mains",
 "images": [
 "images/club-fd-152-0.webp",
 "images/club-fd-152-1.webp",
@@ -3583,7 +3583,7 @@
 {
 "id": "n209_jjjdw",
 "nom": "Kuchiki-taoshi",
-"fr": "",
+"fr": "Renversement de l'arbre mort",
 "images": [
 "images/club-fd-126-0.webp",
 "images/club-fd-126-1.webp",
@@ -3602,7 +3602,7 @@
 {
 "id": "n210_ufold",
 "nom": "Kibisu-gaeshi",
-"fr": "",
+"fr": "Renversement par le talon",
 "images": [
 "images/club-fd-114-0.webp",
 "images/club-fd-114-1.webp",
@@ -3621,7 +3621,7 @@
 {
 "id": "n211_8otsy",
 "nom": "Utsuri-goshi",
-"fr": "",
+"fr": "Hanche changée",
 "images": [
 "images/club-fd-259-0.webp",
 "images/club-fd-259-1.webp",
@@ -3642,7 +3642,7 @@
 {
 "id": "n212_ifung",
 "nom": "Ura-nage",
-"fr": "",
+"fr": "Projection en arrière",
 "images": [
 "images/club-fd-247-0.webp",
 "images/club-fd-247-1.webp",
@@ -3671,7 +3671,7 @@
 {
 "id": "n214_kvbxs",
 "nom": "Sankaku-jime",
-"fr": "",
+"fr": "Étranglement en triangle avec les jambes",
 "images": [
 "images/club-fd-182-0.webp",
 "images/club-fd-182-1.webp",
@@ -3690,7 +3690,7 @@
 {
 "id": "n215_dpf5h",
 "nom": "Yoko-guruma",
-"fr": "",
+"fr": "Roue sur le côté",
 "images": [
 "images/club-fd-262-0.webp",
 "images/club-fd-262-1.webp",
@@ -3711,7 +3711,7 @@
 {
 "id": "n216_mdwcv",
 "nom": "Sumi-gaeshi",
-"fr": "",
+"fr": "Renversement dans l'angle",
 "images": [
 "images/club-fd-203-0.webp",
 "images/club-fd-203-1.webp",
@@ -3889,7 +3889,7 @@
 {
 "id": "n227_2eatx",
 "nom": "Ke-age",
-"fr": "",
+"fr": "Coup de pied remontant",
 "images": [
 "images/ffjda-k-ke-age-0.webp",
 "images/ffjda-k-ke-age-1.webp",
@@ -3905,7 +3905,7 @@
 {
 "id": "n228_ej34m",
 "nom": "Shiho-nage",
-"fr": "",
+"fr": "Projection dans les quatre directions",
 "images": [
 "images/ffjda-k-shiho-nage-0.webp",
 "images/club-fd-190-0.webp",
@@ -3923,7 +3923,7 @@
 {
 "id": "n229_ikvrb",
 "nom": "Kote-hineri",
-"fr": "",
+"fr": "Torsion du poignet",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
 "images/club-fd-122-0.webp",
@@ -3945,7 +3945,7 @@
 {
 "id": "n230_vflgq",
 "nom": "Kote-mawashi",
-"fr": "",
+"fr": "Rotation du poignet",
 "images": [
 "images/ffjda-k-kote-mawashi-0.webp",
 "images/club-fd-124-0.webp",
@@ -3961,7 +3961,7 @@
 {
 "id": "n231_2yhoq",
 "nom": "Kote-gaeshi",
-"fr": "",
+"fr": "Retournement du poignet vers l'extérieur",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
 "images/club-fd-121-0.webp",
@@ -4011,7 +4011,7 @@
 {
 "id": "n234_w624z",
 "nom": "Uchi-uke",
-"fr": "",
+"fr": "Blocage de l'intérieur vers l'extérieur",
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
@@ -4107,7 +4107,7 @@
 {
 "id": "n240_tqcea",
 "nom": "Kata-ashi-hishigi",
-"fr": "",
+"fr": "Clé sur une jambe",
 "images": [
 "https://commons.wikimedia.org/wiki/Special:FilePath/Leglock_straight_ankle_lock.jpg"
 ],
@@ -4362,7 +4362,7 @@
 {
 "id": "n256_2xeeo",
 "nom": "Uki-otoshi",
-"fr": "",
+"fr": "Chute flottante",
 "images": [
 "images/club-fd-244-0.webp",
 "images/club-fd-244-1.webp",
@@ -4389,7 +4389,7 @@
 {
 "id": "n257_uabui",
 "nom": "Ippon-seoi-nage",
-"fr": "",
+"fr": "Projection par une épaule",
 "images": [
 "images/club-gm-67-0.webp",
 "images/club-gm-67-1.webp",
@@ -4416,7 +4416,7 @@
 {
 "id": "n258_r4bd9",
 "nom": "Kata-guruma",
-"fr": "",
+"fr": "Roue autour des épaules",
 "images": [
 "images/club-fd-103-0.webp",
 "images/club-fd-103-1.webp",
@@ -4451,7 +4451,7 @@
 {
 "id": "n260_fsie9",
 "nom": "Kata-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, une main dans chaque sens",
 "images": [
 "images/club-fd-106-0.webp",
 "images/club-fd-106-1.webp",
@@ -4472,7 +4472,7 @@
 {
 "id": "n261_xf3wh",
 "nom": "Nami-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, pouces à l'intérieur",
 "images": [
 "images/club-fd-160-0.webp",
 "images/club-fd-160-1.webp",
@@ -4493,7 +4493,7 @@
 {
 "id": "n262_hxtas",
 "nom": "Gyaku-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, doigts à l'intérieur",
 "images": [
 "images/club-fd-48-0.webp",
 "images/club-fd-48-1.webp",
@@ -4514,7 +4514,7 @@
 {
 "id": "n263_qon4f",
 "nom": "Hadaka-jime",
-"fr": "",
+"fr": "Étranglement à mains nues",
 "images": [
 "images/club-fd-52-0.webp",
 "images/club-fd-52-1.webp",
@@ -4533,7 +4533,7 @@
 {
 "id": "n264_6hsk4",
 "nom": "Okuri-eri-jime",
-"fr": "",
+"fr": "Étranglement en faisant glisser les revers",
 "images": [
 "images/club-fd-171-0.webp",
 "images/club-fd-171-1.webp",
@@ -4552,7 +4552,7 @@
 {
 "id": "n265_p7yym",
 "nom": "Sankaku-jime",
-"fr": "",
+"fr": "Étranglement en triangle avec les jambes",
 "images": [
 "images/club-fd-182-0.webp",
 "images/club-fd-182-1.webp",
@@ -4571,7 +4571,7 @@
 {
 "id": "n266_ep3z0",
 "nom": "Kata-ha-jime",
-"fr": "",
+"fr": "Étranglement en contrôlant un bras",
 "images": [
 "images/club-fd-104-0.webp",
 "images/club-fd-104-1.webp",
@@ -4588,7 +4588,7 @@
 {
 "id": "n267_wzp3j",
 "nom": "Kata-te-jime",
-"fr": "",
+"fr": "Étranglement d'une main",
 "images": [
 "images/club-fd-108-0.webp",
 "images/club-fd-108-1.webp",
@@ -4813,7 +4813,7 @@
 {
 "id": "n280_vwgoe",
 "nom": "Uki-otoshi",
-"fr": "",
+"fr": "Chute flottante",
 "images": [
 "images/club-fd-244-0.webp",
 "images/club-fd-244-1.webp",
@@ -4840,7 +4840,7 @@
 {
 "id": "n281_fq919",
 "nom": "Ippon-seoi-nage",
-"fr": "",
+"fr": "Projection par une épaule",
 "images": [
 "images/club-gm-67-0.webp",
 "images/club-gm-67-1.webp",
@@ -4867,7 +4867,7 @@
 {
 "id": "n282_ah22w",
 "nom": "Kata-guruma",
-"fr": "",
+"fr": "Roue autour des épaules",
 "images": [
 "images/club-fd-103-0.webp",
 "images/club-fd-103-1.webp",
@@ -4902,7 +4902,7 @@
 {
 "id": "n284_dvfsf",
 "nom": "Uki-goshi",
-"fr": "",
+"fr": "Hanche flottante",
 "images": [
 "images/club-gm-243-0.webp",
 "images/club-gm-243-1.webp",
@@ -4929,7 +4929,7 @@
 {
 "id": "n285_okvdf",
 "nom": "Haraï-goshi",
-"fr": "",
+"fr": "Fauchage de hanche",
 "images": [
 "images/club-fd-57-0.webp",
 "images/club-fd-57-1.webp",
@@ -4956,7 +4956,7 @@
 {
 "id": "n286_rxxv0",
 "nom": "Tsuri-komi-goshi",
-"fr": "",
+"fr": "Hanche pêchée",
 "images": [
 "images/club-fd-221-0.webp",
 "images/club-fd-221-1.webp",
@@ -4991,7 +4991,7 @@
 {
 "id": "n288_o2sbk",
 "nom": "Kata-gatame",
-"fr": "",
+"fr": "Contrôle par l'épaule",
 "images": [
 "images/club-fd-100-0.webp",
 "images/club-fd-100-1.webp",
@@ -5016,7 +5016,7 @@
 {
 "id": "n289_e2s09",
 "nom": "Makura-gesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal en oreiller",
 "images": [
 "images/club-fd-140-0.webp",
 "images/club-fd-140-1.webp",
@@ -5041,7 +5041,7 @@
 {
 "id": "n291_ju66k",
 "nom": "Ude-garami",
-"fr": "",
+"fr": "Clé de bras fléchi",
 "images": [
 "images/club-fd-225-0.webp",
 "images/club-fd-225-1.webp",
@@ -5058,7 +5058,7 @@
 {
 "id": "n292_t59zv",
 "nom": "Ude-hishigi-ude-gatame",
-"fr": "",
+"fr": "Clé de bras avec les mains",
 "images": [
 "images/club-fd-234-0.webp",
 "images/club-fd-234-1.webp",
@@ -5077,7 +5077,7 @@
 {
 "id": "n293_8quo4",
 "nom": "Ude-hishigi-juji-gatame",
-"fr": "",
+"fr": "Clé de bras en croix",
 "images": [
 "images/club-fd-232-0.webp",
 "images/club-fd-232-1.webp",
@@ -5096,7 +5096,7 @@
 {
 "id": "n294_r0wv6",
 "nom": "Ude-hishigi-waki-gatame",
-"fr": "",
+"fr": "Clé de bras avec l'aisselle",
 "images": [
 "images/club-fd-236-0.webp",
 "images/club-fd-236-1.webp",
@@ -5117,7 +5117,7 @@
 {
 "id": "n295_ytrd9",
 "nom": "Ude-hishigi-hara-gatame",
-"fr": "",
+"fr": "Clé de bras avec le ventre",
 "images": [
 "images/club-fd-228-0.webp",
 "images/club-fd-228-1.webp",
@@ -5136,7 +5136,7 @@
 {
 "id": "n296_7chje",
 "nom": "Ude-hishigi-hiza-gatame",
-"fr": "",
+"fr": "Clé de bras avec le genou",
 "images": [
 "images/club-fd-230-0.webp",
 "images/club-fd-230-1.webp",
@@ -5267,7 +5267,7 @@
 {
 "id": "n304_sn3ki",
 "nom": "Ude-hishigi-ude-gatame",
-"fr": "",
+"fr": "Clé de bras avec les mains",
 "images": [
 "images/club-fd-234-0.webp",
 "images/club-fd-234-1.webp",
@@ -5286,7 +5286,7 @@
 {
 "id": "n305_6aom3",
 "nom": "Ude-hishigi-waki-gatame",
-"fr": "",
+"fr": "Clé de bras avec l'aisselle",
 "images": [
 "images/club-fd-236-0.webp",
 "images/club-fd-236-1.webp",
@@ -5307,7 +5307,7 @@
 {
 "id": "n306_m50q4",
 "nom": "Ude-hishigi-hara-gatame",
-"fr": "",
+"fr": "Clé de bras avec le ventre",
 "images": [
 "images/club-fd-228-0.webp",
 "images/club-fd-228-1.webp",
@@ -5326,7 +5326,7 @@
 {
 "id": "n307_ln3e2",
 "nom": "Tekubi-osae",
-"fr": "",
+"fr": "Contrôle du poignet",
 "images": [
 "images/ffjda-k-tekubi-osae-0.webp",
 "images/v-nat-217.webp"
@@ -5378,7 +5378,7 @@
 {
 "id": "n310_rme7q",
 "nom": "Gedan-barai",
-"fr": "",
+"fr": "Balayage bas de l'avant-bras",
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
@@ -5396,7 +5396,7 @@
 {
 "id": "n311_jsidf",
 "nom": "Soto-uke",
-"fr": "",
+"fr": "Blocage de l'extérieur vers l'intérieur",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
 "images/ffjda-k-soto-uke-1.webp",
@@ -5412,7 +5412,7 @@
 {
 "id": "n312_bz5ug",
 "nom": "Jodan-age-uke",
-"fr": "",
+"fr": "Blocage haut remontant",
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
@@ -5428,7 +5428,7 @@
 {
 "id": "n313_fxaq4",
 "nom": "Uchi-uke",
-"fr": "",
+"fr": "Blocage de l'intérieur vers l'extérieur",
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
@@ -5508,7 +5508,7 @@
 {
 "id": "n318_2j2xg",
 "nom": "Hiza-hishigi",
-"fr": "",
+"fr": "Clé de genou",
 "images": [],
 "video": "https://www.youtube.com/watch?v=oBlMI4iKm3c"
 }
@@ -5794,7 +5794,7 @@
 {
 "id": "n337_a8z5l",
 "nom": "Hon-gesa-gatame",
-"fr": "",
+"fr": "« Sauteur de haies », contrôle latéro-costal",
 "images": [
 "images/club-fd-64-0.webp",
 "images/club-fd-64-1.webp",
@@ -5811,7 +5811,7 @@
 {
 "id": "n338_obcv5",
 "nom": "Yoko-shiho-gatame",
-"fr": "",
+"fr": "« La croix »",
 "images": [
 "images/club-fd-264-0.webp",
 "images/club-fd-264-1.webp",
@@ -5828,7 +5828,7 @@
 {
 "id": "n339_5pzp2",
 "nom": "Kami-shiho-gatame",
-"fr": "",
+"fr": "« Le casque », contrôle des quatre coins par le dessus",
 "images": [
 "images/club-fd-98-0.webp",
 "images/club-fd-98-1.webp",
@@ -5853,7 +5853,7 @@
 {
 "id": "n341_lh2ng",
 "nom": "Gedan-barai",
-"fr": "",
+"fr": "Balayage bas de l'avant-bras",
 "images": [
 "images/ffjda-k-gedan-barai-0.webp",
 "images/ffjda-k-gedan-barai-1.webp",
@@ -5871,7 +5871,7 @@
 {
 "id": "n342_jka6z",
 "nom": "Jodan-age-uke",
-"fr": "",
+"fr": "Blocage haut remontant",
 "images": [
 "images/ffjda-k-jodan-age-uke-0.webp",
 "images/ffjda-k-jodan-age-uke-1.webp",
@@ -5895,7 +5895,7 @@
 {
 "id": "n344_qdnti",
 "nom": "Oi-tsuki",
-"fr": "",
+"fr": "Coup de poing direct en avançant",
 "images": [
 "images/ffjda-k-oi-tsuki-0.webp",
 "images/ffjda-k-oi-tsuki-1.webp",
@@ -5928,7 +5928,7 @@
 {
 "id": "n346_zpdk6",
 "nom": "Teisho-tsuki",
-"fr": "",
+"fr": "Paume de la main",
 "images": [
 "images/ffjda-k-teisho-tsuki-0.webp",
 "images/ffjda-k-teisho-tsuki-1.webp",
@@ -5946,7 +5946,7 @@
 {
 "id": "n347_d3g3e",
 "nom": "Shuto",
-"fr": "",
+"fr": "Tranchant de la main",
 "images": [
 "images/club-fd-192-0.webp",
 "images/ffjda-p-duoc-2.webp"
@@ -5968,7 +5968,7 @@
 {
 "id": "n349_fl0ea",
 "nom": "Hiza-geri",
-"fr": "",
+"fr": "Coup de genou",
 "images": [
 "images/ffjda-k-hiza-geri-0.webp",
 "images/ffjda-k-hiza-geri-1.webp",
@@ -6020,7 +6020,7 @@
 {
 "id": "n352_oddg6",
 "nom": "Kote-gaeshi",
-"fr": "",
+"fr": "Retournement du poignet vers l'extérieur",
 "images": [
 "images/ffjda-k-kote-gaeshi-0.webp",
 "images/club-fd-121-0.webp",
@@ -6042,7 +6042,7 @@
 {
 "id": "n353_8zavy",
 "nom": "Kote-mawashi",
-"fr": "",
+"fr": "Rotation du poignet",
 "images": [
 "images/ffjda-k-kote-mawashi-0.webp",
 "images/club-fd-124-0.webp",
@@ -6289,7 +6289,7 @@
 {
 "id": "n370_xtki9",
 "nom": "Kuzure-gesa-gatame",
-"fr": "",
+"fr": "Variante de gesa-gatame",
 "images": [
 "images/club-fd-127-0.webp",
 "images/club-fd-127-1.webp",
@@ -6306,7 +6306,7 @@
 {
 "id": "n371_9ntz9",
 "nom": "Kuzure-yoko-shiho-gatame",
-"fr": "",
+"fr": "Variante de yoko-shiho-gatame",
 "images": [
 "images/club-fd-131-0.webp",
 "images/club-fd-131-1.webp",
@@ -6322,7 +6322,7 @@
 {
 "id": "n372_d8rbh",
 "nom": "Kuzure-kami-shiho-gatame",
-"fr": "",
+"fr": "Variante de kami-shiho-gatame",
 "images": [
 "images/club-fd-129-0.webp",
 "images/club-fd-129-1.webp",
@@ -6341,7 +6341,7 @@
 {
 "id": "n373_yrm5p",
 "nom": "Tate-shiho-gatame",
-"fr": "",
+"fr": "« Le cheval »",
 "images": [
 "images/club-fd-213-0.webp",
 "images/club-fd-213-1.webp",
@@ -6370,7 +6370,7 @@
 {
 "id": "n375_2m0y0",
 "nom": "Gyaku-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, doigts à l'intérieur",
 "images": [
 "images/club-fd-48-0.webp",
 "images/club-fd-48-1.webp",
@@ -6399,7 +6399,7 @@
 {
 "id": "n377_3t8pe",
 "nom": "Uchi-uke",
-"fr": "",
+"fr": "Blocage de l'intérieur vers l'extérieur",
 "images": [
 "images/ffjda-k-uchi-uke-0.webp",
 "images/ffjda-k-uchi-uke-1.webp",
@@ -6421,7 +6421,7 @@
 {
 "id": "n378_kfgrx",
 "nom": "Soto-uke",
-"fr": "",
+"fr": "Blocage de l'extérieur vers l'intérieur",
 "images": [
 "images/ffjda-k-soto-uke-0.webp",
 "images/ffjda-k-soto-uke-1.webp",
@@ -6465,7 +6465,7 @@
 {
 "id": "n381_zzgkn",
 "nom": "Gyaku-tsuki",
-"fr": "",
+"fr": "Coup de poing du bras arrière",
 "images": [
 "images/ffjda-k-gyaku-tsuki-0.webp",
 "images/ffjda-k-gyaku-tsuki-1.webp",
@@ -6491,7 +6491,7 @@
 {
 "id": "n382_i2f8n",
 "nom": "Mawashi-tsuki",
-"fr": "",
+"fr": "Coup de poing circulaire",
 "images": [
 "images/club-fd-143-0.webp"
 ],
@@ -6503,7 +6503,7 @@
 {
 "id": "n383_qkaiz",
 "nom": "Naname-tsuki",
-"fr": "",
+"fr": "Coup de poing oblique",
 "images": [
 "images/ffjda-k-naname-tsuki-0.webp",
 "images/club-fd-162-0.webp"
@@ -6525,7 +6525,7 @@
 {
 "id": "n385_u0thn",
 "nom": "Mawashi-geri",
-"fr": "",
+"fr": "Coup de pied circulaire",
 "images": [
 "images/ffjda-k-mawashi-geri-0.webp",
 "images/ffjda-k-mawashi-geri-1.webp",
@@ -6549,7 +6549,7 @@
 {
 "id": "n386_ru3kn",
 "nom": "Yoko-geri",
-"fr": "",
+"fr": "Coup de pied de côté",
 "images": [
 "images/ffjda-k-yoko-geri-0.webp",
 "images/ffjda-k-yoko-geri-1.webp",
@@ -6575,7 +6575,7 @@
 {
 "id": "n387_74vhb",
 "nom": "Ushiro-geri",
-"fr": "",
+"fr": "Coup de pied vers l'arrière",
 "images": [
 "images/ffjda-k-ushiro-geri-0.webp",
 "images/ffjda-k-ushiro-geri-1.webp",
@@ -6599,7 +6599,7 @@
 {
 "id": "n388_v9o2n",
 "nom": "Kakato-geri",
-"fr": "",
+"fr": "Coup de talon descendant",
 "images": [
 "images/ffjda-k-kakato-geri-0.webp",
 "images/ffjda-k-kakato-geri-1.webp",
@@ -6629,7 +6629,7 @@
 {
 "id": "n390_rc6ke",
 "nom": "Shiho-nage",
-"fr": "",
+"fr": "Projection dans les quatre directions",
 "images": [
 "images/ffjda-k-shiho-nage-0.webp",
 "images/club-fd-190-0.webp",
@@ -6669,7 +6669,7 @@
 {
 "id": "n393_m7rt5",
 "nom": "Ude-nobashi",
-"fr": "",
+"fr": "Contrôle en extension du bras",
 "images": [
 "images/club-fd-239-0.webp"
 ],
@@ -6831,7 +6831,7 @@
 {
 "id": "n406_q57af",
 "nom": "Hane-goshi",
-"fr": "",
+"fr": "Coup de hanche percuté",
 "images": [
 "images/club-fd-56-0.webp",
 "images/club-fd-56-1.webp",
@@ -6850,7 +6850,7 @@
 {
 "id": "n407_4sdsd",
 "nom": "Kubi-nage",
-"fr": "",
+"fr": "Projection par le cou",
 "images": [
 "images/club-gm-125-0.webp",
 "images/club-gm-125-1.webp",
@@ -6875,7 +6875,7 @@
 {
 "id": "n409_uolvw",
 "nom": "Morote-gari",
-"fr": "",
+"fr": "Fauchage à deux mains",
 "images": [
 "images/club-fd-152-0.webp",
 "images/club-fd-152-1.webp",
@@ -7052,7 +7052,7 @@
 {
 "id": "n419_4waau",
 "nom": "Kata-gatame",
-"fr": "",
+"fr": "Contrôle par l'épaule",
 "images": [
 "images/club-fd-100-0.webp",
 "images/club-fd-100-1.webp",
@@ -7077,7 +7077,7 @@
 {
 "id": "n420_4pa8n",
 "nom": "Kuzure-tate-shiho-gatame",
-"fr": "",
+"fr": "Variante de tate-shiho-gatame",
 "images": [
 "images/club-fd-213-0.webp",
 "images/club-fd-213-1.webp",
@@ -7105,7 +7105,7 @@
 {
 "id": "n422_09mt0",
 "nom": "Hadaka-jime",
-"fr": "",
+"fr": "Étranglement à mains nues",
 "images": [
 "images/club-fd-52-0.webp",
 "images/club-fd-52-1.webp",
@@ -7124,7 +7124,7 @@
 {
 "id": "n423_s0ckz",
 "nom": "Kata-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, une main dans chaque sens",
 "images": [
 "images/club-fd-106-0.webp",
 "images/club-fd-106-1.webp",
@@ -7153,7 +7153,7 @@
 {
 "id": "n425_0qmd3",
 "nom": "Ude-hishigi-juji-gatame",
-"fr": "",
+"fr": "Clé de bras en croix",
 "images": [
 "images/club-fd-232-0.webp",
 "images/club-fd-232-1.webp",
@@ -7172,7 +7172,7 @@
 {
 "id": "n426_2x58b",
 "nom": "Ude-garami",
-"fr": "",
+"fr": "Clé de bras fléchi",
 "images": [
 "images/club-fd-225-0.webp",
 "images/club-fd-225-1.webp",
@@ -7197,7 +7197,7 @@
 {
 "id": "n428_51x7p",
 "nom": "Juji-uke",
-"fr": "",
+"fr": "Blocage en croix",
 "images": [
 "images/club-fd-93-0.webp",
 "images/club-fd-93-1.webp",
@@ -7228,7 +7228,7 @@
 {
 "id": "n431_gdrwq",
 "nom": "Age-tsuki",
-"fr": "",
+"fr": "Coup de poing remontant",
 "images": [
 "images/club-fd-2-0.webp",
 "images/club-fd-3-0.webp"
@@ -7242,7 +7242,7 @@
 {
 "id": "n432_xukj8",
 "nom": "Ura-uchi",
-"fr": "",
+"fr": "Revers du poing",
 "images": [
 "images/club-fd-248-0.webp"
 ],
@@ -7254,7 +7254,7 @@
 {
 "id": "n433_e63k0",
 "nom": "Yoko-uchi",
-"fr": "",
+"fr": "Coup de côté",
 "images": [
 "images/club-fd-249-0.webp",
 "images/club-fd-267-0.webp"
@@ -7268,7 +7268,7 @@
 {
 "id": "n434_4vhz9",
 "nom": "Mikasuki-geri",
-"fr": "",
+"fr": "Coup de pied en croissant",
 "images": [
 "images/ffjda-k-mikazuki-geri-0.webp",
 "images/ffjda-k-mikazuki-geri-1.webp",
@@ -7286,7 +7286,7 @@
 {
 "id": "n435_caedo",
 "nom": "Ushiro-mawashi-geri",
-"fr": "",
+"fr": "Coup de pied circulaire retourné",
 "images": [
 "images/club-fd-258-0.webp",
 "images/club-fd-258-1.webp",
@@ -7313,7 +7313,7 @@
 {
 "id": "n437_stuwh",
 "nom": "Tekubi-osae",
-"fr": "",
+"fr": "Contrôle du poignet",
 "images": [
 "images/ffjda-k-tekubi-osae-0.webp",
 "images/v-nat-217.webp"
@@ -7335,7 +7335,7 @@
 {
 "id": "n439_vpubg",
 "nom": "Tenshi-nage",
-"fr": "",
+"fr": "Projection ciel et terre",
 "images": [
 "images/club-fd-218-0.webp"
 ],
@@ -7347,7 +7347,7 @@
 {
 "id": "n440_403so",
 "nom": "Ude-kime-nage",
-"fr": "",
+"fr": "Projection par contrôle du bras tendu",
 "images": [
 "images/club-fd-238-0.webp"
 ],
@@ -7405,7 +7405,7 @@
 {
 "id": "n444_03jih",
 "nom": "Ryote-dori",
-"fr": "",
+"fr": "Saisie des deux poignets",
 "images": [
 "images/ffjda-p-g-ryote-dori-0.webp",
 "images/ffjda-p-g-ryote-dori-1.webp",
@@ -7423,7 +7423,7 @@
 {
 "id": "n445_0rbqe",
 "nom": "Hidari-eri-dori",
-"fr": "",
+"fr": "Saisie du revers gauche",
 "images": [
 "images/ffjda-p-g-hidari-eri-dori-0.webp",
 "images/ffjda-p-g-hidari-eri-dori-1.webp",
@@ -7443,7 +7443,7 @@
 {
 "id": "n446_kwz8d",
 "nom": "Migi-eri-dori",
-"fr": "",
+"fr": "Saisie du revers droit",
 "images": [
 "images/ffjda-p-g-migi-eri-dori-0.webp",
 "images/ffjda-p-g-migi-eri-dori-1.webp",
@@ -7641,7 +7641,7 @@
 {
 "id": "n460_pwqgz",
 "nom": "Seoi-otoshi",
-"fr": "",
+"fr": "Renversement par l'épaule",
 "images": [
 "images/club-fd-186-0.webp",
 "images/club-fd-186-1.webp",
@@ -7658,7 +7658,7 @@
 {
 "id": "n461_96xhs",
 "nom": "Eri-seoi-nage",
-"fr": "",
+"fr": "Projection par l'épaule, revers croisé",
 "images": [
 "images/club-fd-40-0.webp",
 "images/club-fd-40-1.webp",
@@ -7706,7 +7706,7 @@
 {
 "id": "n464_aoiww",
 "nom": "Ko-soto-gake",
-"fr": "",
+"fr": "Petit accrochage extérieur",
 "images": [
 "images/club-fd-115-0.webp",
 "images/club-fd-115-1.webp",
@@ -7779,7 +7779,7 @@
 {
 "id": "n468_ad0l5",
 "nom": "Soto-makikomi",
-"fr": "",
+"fr": "Enroulement extérieur",
 "images": [
 "images/club-fd-200-0.webp",
 "images/club-fd-200-1.webp",
@@ -7806,7 +7806,7 @@
 {
 "id": "n470_b6wsg",
 "nom": "Ushiro-kesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal arrière",
 "images": [
 "images/club-fd-256-0.webp",
 "images/club-fd-256-1.webp",
@@ -7825,7 +7825,7 @@
 {
 "id": "n471_0aexl",
 "nom": "Makura-gesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal en oreiller",
 "images": [
 "images/club-fd-140-0.webp",
 "images/club-fd-140-1.webp",
@@ -7850,7 +7850,7 @@
 {
 "id": "n473_1170u",
 "nom": "Kata-ha-jime",
-"fr": "",
+"fr": "Étranglement en contrôlant un bras",
 "images": [
 "images/club-fd-104-0.webp",
 "images/club-fd-104-1.webp",
@@ -7867,7 +7867,7 @@
 {
 "id": "n474_r49f5",
 "nom": "Okuri-eri-jime",
-"fr": "",
+"fr": "Étranglement en faisant glisser les revers",
 "images": [
 "images/club-fd-171-0.webp",
 "images/club-fd-171-1.webp",
@@ -7913,7 +7913,7 @@
 {
 "id": "n477_8raaw",
 "nom": "Ude-hishigi-hara-gatame",
-"fr": "",
+"fr": "Clé de bras avec le ventre",
 "images": [
 "images/club-fd-228-0.webp",
 "images/club-fd-228-1.webp",
@@ -7932,7 +7932,7 @@
 {
 "id": "n478_hxtcz",
 "nom": "Ude-hishigi-waki-gatame",
-"fr": "",
+"fr": "Clé de bras avec l'aisselle",
 "images": [
 "images/club-fd-236-0.webp",
 "images/club-fd-236-1.webp",
@@ -7961,7 +7961,7 @@
 {
 "id": "n480_ovjt7",
 "nom": "Morote-uke",
-"fr": "",
+"fr": "Blocage renforcé à deux mains",
 "images": [
 "images/club-fd-155-0.webp",
 "images/club-fd-155-1.webp",
@@ -7987,7 +7987,7 @@
 {
 "id": "n482_urvsl",
 "nom": "Maite-tsuki",
-"fr": "",
+"fr": "Coup de poing du bras avant",
 "images": [
 "images/club-fd-139-0.webp",
 "images/club-fd-139-1.webp",
@@ -8015,7 +8015,7 @@
 {
 "id": "n484_64qwo",
 "nom": "Fumi-komi-geri",
-"fr": "",
+"fr": "Coup de pied écrasant",
 "images": [
 "images/club-fd-41-0.webp",
 "images/club-fd-41-1.webp"
@@ -8029,7 +8029,7 @@
 {
 "id": "n485_qbgof",
 "nom": "Gedan-geri",
-"fr": "",
+"fr": "Coup de pied bas",
 "images": [
 "images/club-fd-44-0.webp",
 "images/club-fd-45-0.webp"
@@ -8051,7 +8051,7 @@
 {
 "id": "n487_ea60z",
 "nom": "Yubi-kansetsu",
-"fr": "",
+"fr": "Clé de doigts",
 "images": [
 "images/club-fd-v2-268-0.webp",
 "images/club-fd-v2-268-1.webp",
@@ -8069,7 +8069,7 @@
 {
 "id": "n488_qhdbl",
 "nom": "Kote-hineri",
-"fr": "",
+"fr": "Torsion du poignet",
 "images": [
 "images/ffjda-k-kote-hineri-0.webp",
 "images/club-fd-122-0.webp",
@@ -8099,7 +8099,7 @@
 {
 "id": "n490_vejpj",
 "nom": "Irimi-nage",
-"fr": "",
+"fr": "Projection en entrant",
 "images": [
 "images/club-fd-68-0.webp",
 "images/club-fd-68-1.webp",
@@ -8118,7 +8118,7 @@
 {
 "id": "n491_2rzrt",
 "nom": "Koshi-nage",
-"fr": "",
+"fr": "Projection par la hanche",
 "images": [
 "images/club-fd-120-0.webp",
 "images/club-fd-120-1.webp"
@@ -8188,7 +8188,7 @@
 {
 "id": "n495_diin3",
 "nom": "Ryote-dori",
-"fr": "",
+"fr": "Saisie des deux poignets",
 "images": [
 "images/ffjda-p-g-ryote-dori-0.webp",
 "images/ffjda-p-g-ryote-dori-1.webp",
@@ -8206,7 +8206,7 @@
 {
 "id": "n496_t9s5f",
 "nom": "Hidari-eri-dori",
-"fr": "",
+"fr": "Saisie du revers gauche",
 "images": [
 "images/ffjda-p-g-hidari-eri-dori-0.webp",
 "images/ffjda-p-g-hidari-eri-dori-1.webp",
@@ -8226,7 +8226,7 @@
 {
 "id": "n497_uyg0p",
 "nom": "Migi-eri-dori",
-"fr": "",
+"fr": "Saisie du revers droit",
 "images": [
 "images/ffjda-p-g-migi-eri-dori-0.webp",
 "images/ffjda-p-g-migi-eri-dori-1.webp",
@@ -8246,7 +8246,7 @@
 {
 "id": "n498_dmm38",
 "nom": "Kata-ude-dori",
-"fr": "",
+"fr": "Saisie du coude",
 "images": [
 "images/ffjda-p-g-kata-ude-dori-0.webp",
 "images/ffjda-p-g-kata-ude-dori-1.webp",
@@ -8266,7 +8266,7 @@
 {
 "id": "n499_0ctho",
 "nom": "Ushiro-eri-dori",
-"fr": "",
+"fr": "Saisie du col par derrière",
 "images": [
 "images/ffjda-p-g-ushiro-eri-dori-0.webp",
 "images/ffjda-p-g-ushiro-eri-dori-1.webp",
@@ -8387,7 +8387,7 @@
 {
 "id": "n509_6j869",
 "nom": "Sode-tsurikomi-goshi",
-"fr": "",
+"fr": "Hanche pêchée par les manches",
 "images": [
 "images/club-fd-194-0.webp",
 "images/club-fd-194-1.webp",
@@ -8406,7 +8406,7 @@
 {
 "id": "n510_ygp9j",
 "nom": "Utsuri-goshi",
-"fr": "",
+"fr": "Hanche changée",
 "images": [
 "images/club-fd-259-0.webp",
 "images/club-fd-259-1.webp",
@@ -8435,7 +8435,7 @@
 {
 "id": "n512_6pw1y",
 "nom": "Kibisu-gaeshi",
-"fr": "",
+"fr": "Renversement par le talon",
 "images": [
 "images/club-fd-114-0.webp",
 "images/club-fd-114-1.webp",
@@ -8454,7 +8454,7 @@
 {
 "id": "n513_nn38e",
 "nom": "Kuchiki-taoshi",
-"fr": "",
+"fr": "Renversement de l'arbre mort",
 "images": [
 "images/club-fd-126-0.webp",
 "images/club-fd-126-1.webp",
@@ -8473,7 +8473,7 @@
 {
 "id": "n514_gy44e",
 "nom": "Sukui-nage",
-"fr": "",
+"fr": "Projection en cuillère",
 "images": [
 "images/club-fd-202-0.webp",
 "images/club-fd-202-1.webp",
@@ -8523,7 +8523,7 @@
 {
 "id": "n517_eovv9",
 "nom": "Harai-tsurikomi-ashi",
-"fr": "",
+"fr": "Balayage du pied en pêchant",
 "images": [
 "images/club-fd-58-0.webp",
 "images/club-fd-58-1.webp",
@@ -8571,7 +8571,7 @@
 {
 "id": "n520_pdm7f",
 "nom": "Ura-nage",
-"fr": "",
+"fr": "Projection en arrière",
 "images": [
 "images/club-fd-247-0.webp",
 "images/club-fd-247-1.webp",
@@ -8592,7 +8592,7 @@
 {
 "id": "n521_bzfij",
 "nom": "Uki-waza",
-"fr": "",
+"fr": "Technique flottante",
 "images": [
 "images/club-fd-245-0.webp",
 "images/club-fd-245-1.webp",
@@ -8632,7 +8632,7 @@
 {
 "id": "n523_gr5if",
 "nom": "Yoko-otoshi",
-"fr": "",
+"fr": "Chute sur le côté",
 "images": [
 "images/club-fd-263-0.webp",
 "images/club-fd-263-1.webp",
@@ -8659,7 +8659,7 @@
 {
 "id": "n525_5mw6r",
 "nom": "Ashi-gatame-jime",
-"fr": "",
+"fr": "Étranglement avec la jambe",
 "images": [
 "images/club-fd-5-0.webp",
 "images/club-fd-5-1.webp",
@@ -8681,7 +8681,7 @@
 {
 "id": "n526_cnwts",
 "nom": "Kata-te-jime",
-"fr": "",
+"fr": "Étranglement d'une main",
 "images": [
 "images/club-fd-108-0.webp",
 "images/club-fd-108-1.webp",
@@ -8700,7 +8700,7 @@
 {
 "id": "n527_hobuj",
 "nom": "Nami-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, pouces à l'intérieur",
 "images": [
 "images/club-fd-160-0.webp",
 "images/club-fd-160-1.webp",
@@ -8729,7 +8729,7 @@
 {
 "id": "n529_z2drh",
 "nom": "Ude-hishigi-ashi-gatame",
-"fr": "",
+"fr": "Clé de bras avec la jambe",
 "images": [
 "images/club-fd-227-0.webp",
 "images/club-fd-227-1.webp"
@@ -8743,7 +8743,7 @@
 {
 "id": "n530_1jm3r",
 "nom": "Ude-hishigi-hiza-gatame",
-"fr": "",
+"fr": "Clé de bras avec le genou",
 "images": [
 "images/club-fd-230-0.webp",
 "images/club-fd-230-1.webp",
@@ -8762,7 +8762,7 @@
 {
 "id": "n531_1qibd",
 "nom": "Ude-hishigi-ude-gatame",
-"fr": "",
+"fr": "Clé de bras avec les mains",
 "images": [
 "images/club-fd-234-0.webp",
 "images/club-fd-234-1.webp",
@@ -8789,7 +8789,7 @@
 {
 "id": "n533_yx2qh",
 "nom": "Haito-uchi",
-"fr": "",
+"fr": "Tranchant intérieur de la main",
 "images": [
 "images/ffjda-k-haito-0.webp",
 "images/ffjda-k-haito-1.webp",
@@ -8821,7 +8821,7 @@
 {
 "id": "n535_xlh6z",
 "nom": "Tettsui-oroshi",
-"fr": "",
+"fr": "Marteau de poing descendant",
 "images": [
 "images/ffjda-k-tettsui-oroshi-0.webp",
 "images/ffjda-k-tettsui-oroshi-1.webp",
@@ -8855,7 +8855,7 @@
 {
 "id": "n538_f6lqf",
 "nom": "Ura-mawashi-geri",
-"fr": "",
+"fr": "Coup de pied circulaire en revers",
 "images": [
 "images/ffjda-k-ura-mawashi-geri-0.webp",
 "images/ffjda-k-ura-mawashi-geri-1.webp",
@@ -8907,7 +8907,7 @@
 {
 "id": "n542_rzw81",
 "nom": "Kaiten-nage",
-"fr": "",
+"fr": "Projection en rotation",
 "images": [
 "images/club-fd-95-0.webp"
 ],
@@ -8919,7 +8919,7 @@
 {
 "id": "n543_ist1v",
 "nom": "Kokyu-nage",
-"fr": "",
+"fr": "Projection par le souffle",
 "images": [
 "images/club-fd-118-0.webp"
 ],
@@ -8997,7 +8997,7 @@
 {
 "id": "n547_2bsph",
 "nom": "Ryote-dori",
-"fr": "",
+"fr": "Saisie des deux poignets",
 "images": [
 "images/ffjda-p-g-ryote-dori-0.webp",
 "images/ffjda-p-g-ryote-dori-1.webp",
@@ -9015,7 +9015,7 @@
 {
 "id": "n548_196d7",
 "nom": "Hidari-eri-dori",
-"fr": "",
+"fr": "Saisie du revers gauche",
 "images": [
 "images/ffjda-p-g-hidari-eri-dori-0.webp",
 "images/ffjda-p-g-hidari-eri-dori-1.webp",
@@ -9035,7 +9035,7 @@
 {
 "id": "n549_yxzhl",
 "nom": "Migi-eri-dori",
-"fr": "",
+"fr": "Saisie du revers droit",
 "images": [
 "images/ffjda-p-g-migi-eri-dori-0.webp",
 "images/ffjda-p-g-migi-eri-dori-1.webp",
@@ -9055,7 +9055,7 @@
 {
 "id": "n550_7s6r4",
 "nom": "Kata-ude-dori",
-"fr": "",
+"fr": "Saisie du coude",
 "images": [
 "images/ffjda-p-g-kata-ude-dori-0.webp",
 "images/ffjda-p-g-kata-ude-dori-1.webp",
@@ -9075,7 +9075,7 @@
 {
 "id": "n551_uscyc",
 "nom": "Ushiro-eri-dori",
-"fr": "",
+"fr": "Saisie du col par derrière",
 "images": [
 "images/ffjda-p-g-ushiro-eri-dori-0.webp",
 "images/ffjda-p-g-ushiro-eri-dori-1.webp",
@@ -9095,7 +9095,7 @@
 {
 "id": "n552_jz1sj",
 "nom": "Ushiro-jime",
-"fr": "",
+"fr": "Étranglement par l'arrière",
 "images": [
 "images/ffjda-p-g-ushiro-jime-0.webp",
 "images/ffjda-p-g-ushiro-jime-1.webp",
@@ -9115,7 +9115,7 @@
 {
 "id": "n553_s67a0",
 "nom": "Kakae-dori",
-"fr": "",
+"fr": "Ceinture par l'arrière",
 "images": [
 "images/ffjda-p-g-kakae-dori-0.webp",
 "images/ffjda-p-g-kakae-dori-1.webp",
@@ -9478,7 +9478,7 @@
 {
 "id": "n572_h4eyb",
 "nom": "Hon-gesa-gatame",
-"fr": "",
+"fr": "« Sauteur de haies », contrôle latéro-costal",
 "images": [
 "images/club-fd-64-0.webp",
 "images/club-fd-64-1.webp",
@@ -9495,7 +9495,7 @@
 {
 "id": "n573_sw5eg",
 "nom": "Yoko-shiho-gatame",
-"fr": "",
+"fr": "« La croix »",
 "images": [
 "images/club-fd-264-0.webp",
 "images/club-fd-264-1.webp",
@@ -9512,7 +9512,7 @@
 {
 "id": "n574_z2n33",
 "nom": "Kami-shiho-gatame",
-"fr": "",
+"fr": "« Le casque », contrôle des quatre coins par le dessus",
 "images": [
 "images/club-fd-98-0.webp",
 "images/club-fd-98-1.webp",
@@ -9529,7 +9529,7 @@
 {
 "id": "n575_n1squ",
 "nom": "Kuzure-gesa-gatame",
-"fr": "",
+"fr": "Variante de gesa-gatame",
 "images": [
 "images/club-fd-127-0.webp",
 "images/club-fd-127-1.webp",
@@ -9546,7 +9546,7 @@
 {
 "id": "n576_sipno",
 "nom": "Tate-shiho-gatame",
-"fr": "",
+"fr": "« Le cheval »",
 "images": [
 "images/club-fd-213-0.webp",
 "images/club-fd-213-1.webp",
@@ -9567,7 +9567,7 @@
 {
 "id": "n577_js61l",
 "nom": "Kuzure-kami-shiho-gatame",
-"fr": "",
+"fr": "Variante de kami-shiho-gatame",
 "images": [
 "images/club-fd-129-0.webp",
 "images/club-fd-129-1.webp",
@@ -9586,7 +9586,7 @@
 {
 "id": "n578_o2ko5",
 "nom": "Kata-gatame",
-"fr": "",
+"fr": "Contrôle par l'épaule",
 "images": [
 "images/club-fd-100-0.webp",
 "images/club-fd-100-1.webp",
@@ -9611,7 +9611,7 @@
 {
 "id": "n579_5fv6i",
 "nom": "Makura-gesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal en oreiller",
 "images": [
 "images/club-fd-140-0.webp",
 "images/club-fd-140-1.webp",
@@ -9628,7 +9628,7 @@
 {
 "id": "n580_szujo",
 "nom": "Ushiro-kesa-gatame",
-"fr": "",
+"fr": "Contrôle latéro-costal arrière",
 "images": [
 "images/club-fd-256-0.webp",
 "images/club-fd-256-1.webp",
@@ -9655,7 +9655,7 @@
 {
 "id": "n582_msd3l",
 "nom": "Gyaku-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, doigts à l'intérieur",
 "images": [
 "images/club-fd-48-0.webp",
 "images/club-fd-48-1.webp",
@@ -9676,7 +9676,7 @@
 {
 "id": "n583_kw6kp",
 "nom": "Kata-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, une main dans chaque sens",
 "images": [
 "images/club-fd-106-0.webp",
 "images/club-fd-106-1.webp",
@@ -9697,7 +9697,7 @@
 {
 "id": "n584_u7luc",
 "nom": "Hadaka-jime",
-"fr": "",
+"fr": "Étranglement à mains nues",
 "images": [
 "images/club-fd-52-0.webp",
 "images/club-fd-52-1.webp",
@@ -9716,7 +9716,7 @@
 {
 "id": "n585_yayq4",
 "nom": "Sankaku-jime",
-"fr": "",
+"fr": "Étranglement en triangle avec les jambes",
 "images": [
 "images/club-fd-182-0.webp",
 "images/club-fd-182-1.webp",
@@ -9735,7 +9735,7 @@
 {
 "id": "n586_da9ll",
 "nom": "Kata-ha-jime",
-"fr": "",
+"fr": "Étranglement en contrôlant un bras",
 "images": [
 "images/club-fd-104-0.webp",
 "images/club-fd-104-1.webp",
@@ -9752,7 +9752,7 @@
 {
 "id": "n587_e8nmx",
 "nom": "Okuri-eri-jime",
-"fr": "",
+"fr": "Étranglement en faisant glisser les revers",
 "images": [
 "images/club-fd-171-0.webp",
 "images/club-fd-171-1.webp",
@@ -9771,7 +9771,7 @@
 {
 "id": "n588_cvse7",
 "nom": "Nami-juji-jime",
-"fr": "",
+"fr": "Étranglement croisé, pouces à l'intérieur",
 "images": [
 "images/club-fd-160-0.webp",
 "images/club-fd-160-1.webp",
@@ -9792,7 +9792,7 @@
 {
 "id": "n589_a91u5",
 "nom": "Kata-te-jime",
-"fr": "",
+"fr": "Étranglement d'une main",
 "images": [
 "images/club-fd-108-0.webp",
 "images/club-fd-108-1.webp",
@@ -9819,7 +9819,7 @@
 {
 "id": "n591_8osy6",
 "nom": "Ude-garami",
-"fr": "",
+"fr": "Clé de bras fléchi",
 "images": [
 "images/club-fd-225-0.webp",
 "images/club-fd-225-1.webp",
@@ -9836,7 +9836,7 @@
 {
 "id": "n592_37xun",
 "nom": "Ude-hishigi-juji-gatame",
-"fr": "",
+"fr": "Clé de bras en croix",
 "images": [
 "images/club-fd-232-0.webp",
 "images/club-fd-232-1.webp",
@@ -9855,7 +9855,7 @@
 {
 "id": "n593_20hw0",
 "nom": "Ude-hishigi-hara-gatame",
-"fr": "",
+"fr": "Clé de bras avec le ventre",
 "images": [
 "images/club-fd-228-0.webp",
 "images/club-fd-228-1.webp",
@@ -9874,7 +9874,7 @@
 {
 "id": "n594_deha3",
 "nom": "Ude-hishigi-waki-gatame",
-"fr": "",
+"fr": "Clé de bras avec l'aisselle",
 "images": [
 "images/club-fd-236-0.webp",
 "images/club-fd-236-1.webp",
@@ -9895,7 +9895,7 @@
 {
 "id": "n595_z4woh",
 "nom": "Ude-hishigi-ude-gatame",
-"fr": "",
+"fr": "Clé de bras avec les mains",
 "images": [
 "images/club-fd-234-0.webp",
 "images/club-fd-234-1.webp",
@@ -9914,7 +9914,7 @@
 {
 "id": "n596_86ftp",
 "nom": "Ude-hishigi-hiza-gatame",
-"fr": "",
+"fr": "Clé de bras avec le genou",
 "images": [
 "images/club-fd-230-0.webp",
 "images/club-fd-230-1.webp",

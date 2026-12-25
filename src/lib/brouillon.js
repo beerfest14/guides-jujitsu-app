@@ -42,7 +42,9 @@ export function actualiserBrouillon(brouillon, publiees) {
   const parCle = new Map([...enLigne].map((r) => [cleDessin(r), r]).filter(([c]) => c));
   const nouvelle = (r) => (enLigne.has(r) ? r : parCle.get(cleDessin(r) ?? "") || r);
 
+  const traductions = new Map([...fiches(publiees)].map((f) => [f.id, f.fr]));
   for (const f of fiches(copie)) {
+    if (!f.fr) f.fr = traductions.get(f.id) || f.fr;
     if (f.images) f.images = f.images.map(nouvelle);
     if (f.vignette) f.vignette = nouvelle(f.vignette);
     if (f.legendes) f.legendes = Object.fromEntries(Object.entries(f.legendes).map(([r, l]) => [nouvelle(r), l]));
