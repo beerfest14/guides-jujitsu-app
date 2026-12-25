@@ -10337,7 +10337,7 @@
 "id": "gokyo-judo",
 "nom": "Gokyo judo",
 "jp": "go-kyo no waza",
-"texte": "Les 40 projections du Kodokan, en 5 séries de 8.",
+"texte": "Les 40 projections du Gokyo, classées par famille.",
 "numerotation": "groupe",
 "rubrique": "nage-waza",
 "grandes": [
@@ -10349,8 +10349,69 @@
 ],
 "groupes": [
 {
-"id": "g-gokyo-judo-0",
-"titre": "1re série · Dai-ikkyo",
+"id": "f-gokyo-judo-0",
+"titre": "Tachi-waza · Koshi-waza (hanches)",
+"techniques": [
+{
+"id": "pl-gokyo-ukigoshi",
+"fiche": "n21_9tpdn",
+"nom": "Uki-goshi",
+"fr": "Hanche flottante"
+},
+{
+"id": "pl-gokyo-ogoshi",
+"fiche": "n22_r0y4d",
+"nom": "O-goshi",
+"fr": "Grande bascule de hanche"
+},
+{
+"id": "pl-gokyo-koshiguruma",
+"fiche": "n89_5sgn6",
+"nom": "Koshi-guruma",
+"fr": "Enroulement autour de la hanche"
+},
+{
+"id": "pl-gokyo-tsurikomigoshi",
+"fiche": "n140_w6nwe",
+"nom": "Tsuri-komi-goshi",
+"fr": "Hanche pêchée"
+},
+{
+"id": "pl-gokyo-haraigoshi",
+"fiche": "n361_jyyfe",
+"nom": "Harai-goshi",
+"fr": "Fauchage de hanche"
+},
+{
+"id": "pl-gokyo-tsurigoshi",
+"nom": "Tsuri-goshi",
+"fr": "Hanche soulevée par la ceinture",
+"video": "https://www.youtube.com/watch?v=51Htlp7xEvE",
+"images": []
+},
+{
+"id": "pl-gokyo-hanegoshi",
+"fiche": "n196_6ozn7",
+"nom": "Hane-goshi",
+"fr": "Coup de hanche percuté"
+},
+{
+"id": "pl-gokyo-utsurigoshi",
+"fiche": "n211_8otsy",
+"nom": "Utsuri-goshi",
+"fr": "Hanche changée"
+},
+{
+"id": "pl-gokyo-ushirogoshi",
+"fiche": "n457_vlohm",
+"nom": "Ushiro-goshi",
+"fr": "Hanche arrière"
+}
+]
+},
+{
+"id": "f-gokyo-judo-1",
+"titre": "Tachi-waza · Ashi-waza (jambes)",
 "techniques": [
 {
 "id": "pl-gokyo-deashibarai",
@@ -10371,22 +10432,10 @@
 "fr": "Blocage du pied en pêchant"
 },
 {
-"id": "pl-gokyo-ukigoshi",
-"fiche": "n21_9tpdn",
-"nom": "Uki-goshi",
-"fr": "Hanche flottante"
-},
-{
 "id": "pl-gokyo-osotogari",
 "fiche": "n6_o0req",
 "nom": "O-soto-gari",
 "fr": "Grand fauchage extérieur"
-},
-{
-"id": "pl-gokyo-ogoshi",
-"fiche": "n22_r0y4d",
-"nom": "O-goshi",
-"fr": "Grande bascule de hanche"
 },
 {
 "id": "pl-gokyo-ouchigari",
@@ -10394,18 +10443,6 @@
 "nom": "O-uchi-gari",
 "fr": "Grand fauchage intérieur"
 },
-{
-"id": "pl-gokyo-moroteseoinage",
-"fiche": "n34_unmsr",
-"nom": "Morote-seoi-nage",
-"fr": "Projection par l'épaule (seoi-nage)"
-}
-]
-},
-{
-"id": "g-gokyo-judo-1",
-"titre": "2e série · Dai-nikyo",
-"techniques": [
 {
 "id": "pl-gokyo-kosotogari",
 "fiche": "n7_rq1rj",
@@ -10419,65 +10456,22 @@
 "fr": "Petit fauchage intérieur"
 },
 {
-"id": "pl-gokyo-koshiguruma",
-"fiche": "n89_5sgn6",
-"nom": "Koshi-guruma",
-"fr": "Enroulement autour de la hanche"
-},
-{
-"id": "pl-gokyo-tsurikomigoshi",
-"fiche": "n140_w6nwe",
-"nom": "Tsuri-komi-goshi",
-"fr": "Hanche pêchée"
-},
-{
 "id": "pl-gokyo-okuriashibarai",
 "fiche": "n413_hmgr1",
 "nom": "Okuri-ashi-barai",
 "fr": "Balayage des deux pieds"
 },
 {
-"id": "pl-gokyo-taiotoshi",
-"fiche": "n8_inxyk",
-"nom": "Tai-otoshi",
-"fr": "Renversement du corps par barrage"
-},
-{
-"id": "pl-gokyo-haraigoshi",
-"fiche": "n361_jyyfe",
-"nom": "Harai-goshi",
-"fr": "Fauchage de hanche"
-},
-{
 "id": "pl-gokyo-uchimata",
 "fiche": "n415_7ol0j",
 "nom": "Uchi-mata",
 "fr": "Fauchage par l'intérieur de la cuisse"
-}
-]
 },
-{
-"id": "g-gokyo-judo-2",
-"titre": "3e série · Dai-sankyo",
-"techniques": [
 {
 "id": "pl-gokyo-kosotogake",
 "fiche": "n52_ogu1d",
 "nom": "Ko-soto-gake",
 "fr": "Petit accrochage extérieur"
-},
-{
-"id": "pl-gokyo-tsurigoshi",
-"nom": "Tsuri-goshi",
-"fr": "Hanche soulevée par la ceinture",
-"video": "https://www.youtube.com/watch?v=51Htlp7xEvE",
-"images": []
-},
-{
-"id": "pl-gokyo-yokootoshi",
-"fiche": "n523_gr5if",
-"nom": "Yoko-otoshi",
-"fr": "Chute sur le côté"
 },
 {
 "id": "pl-gokyo-ashiguruma",
@@ -10486,17 +10480,74 @@
 "fr": "Enroulement autour de la jambe"
 },
 {
-"id": "pl-gokyo-hanegoshi",
-"fiche": "n196_6ozn7",
-"nom": "Hane-goshi",
-"fr": "Coup de hanche percuté"
-},
-{
 "id": "pl-gokyo-haraitsurikomiashi",
 "fiche": "n197_2tma7",
 "nom": "Harai-tsurikomi-ashi",
 "fr": "Balayage du pied en pêchant"
 },
+{
+"id": "pl-gokyo-oguruma",
+"nom": "O-guruma",
+"fr": "Grande roue",
+"video": "https://www.youtube.com/watch?v=SnZciTAY9vc",
+"images": []
+},
+{
+"id": "pl-gokyo-osotoguruma",
+"nom": "O-soto-guruma",
+"fr": "Grande roue extérieure",
+"video": "https://www.youtube.com/watch?v=92KbCm6pQeI",
+"images": []
+}
+]
+},
+{
+"id": "f-gokyo-judo-2",
+"titre": "Tachi-waza · Te-waza (bras et épaules)",
+"techniques": [
+{
+"id": "pl-gokyo-moroteseoinage",
+"fiche": "n34_unmsr",
+"nom": "Morote-seoi-nage",
+"fr": "Projection par l'épaule (seoi-nage)"
+},
+{
+"id": "pl-gokyo-taiotoshi",
+"fiche": "n8_inxyk",
+"nom": "Tai-otoshi",
+"fr": "Renversement du corps par barrage"
+},
+{
+"id": "pl-gokyo-kataguruma",
+"fiche": "n208_mpkr9",
+"nom": "Kata-guruma",
+"fr": "Roue autour des épaules"
+},
+{
+"id": "pl-gokyo-sukuinage",
+"fiche": "n514_gy44e",
+"nom": "Sukui-nage",
+"fr": "Projection en cuillère"
+},
+{
+"id": "pl-gokyo-ukiotoshi",
+"fiche": "n411_4pw8i",
+"nom": "Uki-otoshi",
+"fr": "Chute flottante"
+},
+{
+"id": "pl-gokyo-sumiotoshi",
+"nom": "Sumi-otoshi",
+"fr": "Chute dans l'angle",
+"video": "https://www.youtube.com/watch?v=lLU9wv52ni0",
+"images": []
+}
+]
+},
+{
+"id": "f-gokyo-judo-3",
+"titre": "Sutemi-waza · Ma-sutemi-waza (sacrifices dans l'axe)",
+"techniques": [
 {
 "id": "pl-gokyo-tomoenage",
 "fiche": "n467_6igzl",
@@ -10504,22 +10555,28 @@
 "fr": "Projection en cercle"
 },
 {
-"id": "pl-gokyo-kataguruma",
-"fiche": "n208_mpkr9",
-"nom": "Kata-guruma",
-"fr": "Roue autour des épaules"
-}
-]
-},
-{
-"id": "g-gokyo-judo-3",
-"titre": "4e série · Dai-yonkyo",
-"techniques": [
-{
 "id": "pl-gokyo-sumigaeshi",
 "fiche": "n519_l561g",
 "nom": "Sumi-gaeshi",
 "fr": "Renversement dans l'angle"
+},
+{
+"id": "pl-gokyo-uranage",
+"fiche": "n212_ifung",
+"nom": "Ura-nage",
+"fr": "Projection en arrière"
+}
+]
+},
+{
+"id": "f-gokyo-judo-4",
+"titre": "Sutemi-waza · Yoko-sutemi-waza (sacrifices sur le côté)",
+"techniques": [
+{
+"id": "pl-gokyo-yokootoshi",
+"fiche": "n523_gr5if",
+"nom": "Yoko-otoshi",
+"fr": "Chute sur le côté"
 },
 {
 "id": "pl-gokyo-taniotoshi",
@@ -10535,48 +10592,10 @@
 "images": []
 },
 {
-"id": "pl-gokyo-sukuinage",
-"fiche": "n514_gy44e",
-"nom": "Sukui-nage",
-"fr": "Projection en cuillère"
-},
-{
-"id": "pl-gokyo-utsurigoshi",
-"fiche": "n211_8otsy",
-"nom": "Utsuri-goshi",
-"fr": "Hanche changée"
-},
-{
-"id": "pl-gokyo-oguruma",
-"nom": "O-guruma",
-"fr": "Grande roue",
-"video": "https://www.youtube.com/watch?v=SnZciTAY9vc",
-"images": []
-},
-{
 "id": "pl-gokyo-sotomakikomi",
 "fiche": "n195_fk1oj",
 "nom": "Soto-makikomi",
 "fr": "Enroulement extérieur"
-},
-{
-"id": "pl-gokyo-ukiotoshi",
-"fiche": "n411_4pw8i",
-"nom": "Uki-otoshi",
-"fr": "Chute flottante"
-}
-]
-},
-{
-"id": "g-gokyo-judo-4",
-"titre": "5e série · Dai-gokyo",
-"techniques": [
-{
-"id": "pl-gokyo-osotoguruma",
-"nom": "O-soto-guruma",
-"fr": "Grande roue extérieure",
-"video": "https://www.youtube.com/watch?v=92KbCm6pQeI",
-"images": []
 },
 {
 "id": "pl-gokyo-ukiwaza",
@@ -10598,25 +10617,6 @@
 "fr": "Roue sur le côté"
 },
 {
-"id": "pl-gokyo-ushirogoshi",
-"fiche": "n457_vlohm",
-"nom": "Ushiro-goshi",
-"fr": "Hanche arrière"
-},
-{
-"id": "pl-gokyo-uranage",
-"fiche": "n212_ifung",
-"nom": "Ura-nage",
-"fr": "Projection en arrière"
-},
-{
-"id": "pl-gokyo-sumiotoshi",
-"nom": "Sumi-otoshi",
-"fr": "Chute dans l'angle",
-"video": "https://www.youtube.com/watch?v=lLU9wv52ni0",
-"images": []
-},
-{
 "id": "pl-gokyo-yokogake",
 "nom": "Yoko-gake",
 "fr": "Accrochage sur le côté",
@@ -10625,20 +10625,23 @@
 }
 ]
 }
+],
+"empreintes": [
+"1sk7bal"
 ]
 },
 {
 "id": "gokyo-atemi",
 "nom": "Gokyo atemi",
 "jp": "atemi-waza",
-"texte": "Les coups des guides du club, rangés en 5 familles.",
+"texte": "Tous les coups des guides du club, classés par famille.",
 "numerotation": "",
 "rubrique": "atemi",
 "grandes": [],
 "groupes": [
 {
-"id": "g-gokyo-atemi-0",
-"titre": "Coups de poing · tsuki",
+"id": "f-gokyo-atemi-0",
+"titre": "Te-waza · Tsuki (coups de poing)",
 "techniques": [
 {
 "id": "pl-atemi-oitsuki",
@@ -10692,8 +10695,8 @@
 ]
 },
 {
-"id": "g-gokyo-atemi-1",
-"titre": "Main et avant-bras · uchi",
+"id": "f-gokyo-atemi-1",
+"titre": "Te-waza · Uchi (main et avant-bras)",
 "techniques": [
 {
 "id": "pl-atemi-shuto",
@@ -10726,10 +10729,17 @@
 "fr": "Revers du poing"
 },
 {
+"id": "pl-gokyo-atemi-urauchihaishu",
+"fiche": "n117_5vpyu",
+"nom": "Ura-uchi-haishu",
+"fr": "Revers de la main ouverte"
+},
+{
 "id": "pl-atemi-yokouchi",
 "fiche": "n433_e63k0",
 "nom": "Yoko-uchi",
-"fr": "Coup de côté"
+"fr": "Coup de côté",
+"vignette": "images/club-fd-267-0.webp"
 },
 {
 "id": "pl-atemi-uchioroshi",
@@ -10746,8 +10756,8 @@
 ]
 },
 {
-"id": "g-gokyo-atemi-2",
-"titre": "Coude, tête et genou",
+"id": "f-gokyo-atemi-2",
+"titre": "Coude et tête",
 "techniques": [
 {
 "id": "pl-atemi-empiuchi",
@@ -10760,25 +10770,38 @@
 "fiche": "n430_iiuyd",
 "nom": "Atama",
 "fr": "Coup de tête"
+}
+]
 },
+{
+"id": "f-gokyo-atemi-3",
+"titre": "Ashi-waza · Geri (coups de genou et de pied directs)",
+"techniques": [
 {
 "id": "pl-atemi-hizageri",
 "fiche": "n175_2rcpw",
 "nom": "Hiza-geri",
 "fr": "Coup de genou"
-}
-]
 },
-{
-"id": "g-gokyo-atemi-3",
-"titre": "Coups de pied directs · geri",
-"techniques": [
 {
 "id": "pl-atemi-maegeri",
 "fiche": "n350_miy7q",
 "nom": "Mae-geri",
 "fr": "Coup de pied de face",
 "vignette": "images/club-fd-137-0.webp"
+},
+{
+"id": "pl-gokyo-atemi-keage",
+"fiche": "n227_2eatx",
+"nom": "Ke-age",
+"fr": "Coup de pied remontant"
+},
+{
+"id": "pl-gokyo-atemi-keagekekomi",
+"fiche": "n380_yhejg",
+"nom": "Keage-kekomi",
+"fr": "Coups de pied remontants et pénétrants",
+"vignette": "images/club-fd-112-1.webp"
 },
 {
 "id": "pl-atemi-yokogeri",
@@ -10808,8 +10831,8 @@
 ]
 },
 {
-"id": "g-gokyo-atemi-4",
-"titre": "Coups de pied circulaires et balayages",
+"id": "f-gokyo-atemi-4",
+"titre": "Ashi-waza · Geri et barai (circulaires et balayages)",
 "techniques": [
 {
 "id": "pl-atemi-mawashigeri",
@@ -10855,6 +10878,9 @@
 }
 ]
 }
+],
+"empreintes": [
+"1y4po34"
 ]
 },
 {
@@ -10868,7 +10894,7 @@
 "groupes": [
 {
 "id": "g-blocages-0",
-"titre": "Blocages à un bras",
+"titre": "Uke-waza à un bras",
 "techniques": [
 {
 "id": "pl-blocages-jodanageuke",
@@ -10898,7 +10924,7 @@
 },
 {
 "id": "g-blocages-1",
-"titre": "Blocages à deux bras",
+"titre": "Uke-waza à deux bras",
 "techniques": [
 {
 "id": "pl-blocages-jujiuke",
@@ -10916,6 +10942,9 @@
 }
 ]
 }
+],
+"empreintes": [
+"9pnonw"
 ]
 },
 {
@@ -10929,7 +10958,7 @@
 "groupes": [
 {
 "id": "g-cles-0",
-"titre": "Poignet, main et bras, debout",
+"titre": "Tachi-waza · poignet, doigts et bras",
 "techniques": [
 {
 "id": "pl-cles-kotegaeshi",
@@ -10983,7 +11012,7 @@
 },
 {
 "id": "g-cles-1",
-"titre": "Coude",
+"titre": "Coude (ude)",
 "techniques": [
 {
 "id": "pl-cles-udegarami",
@@ -11031,7 +11060,7 @@
 },
 {
 "id": "g-cles-2",
-"titre": "Jambe",
+"titre": "Jambe (ashi)",
 "techniques": [
 {
 "id": "pl-cles-kataashihishigi",
@@ -11047,6 +11076,9 @@
 }
 ]
 }
+],
+"empreintes": [
+"dplien"
 ]
 },
 {
@@ -11060,7 +11092,7 @@
 "groupes": [
 {
 "id": "g-projections-jujitsu-0",
-"titre": "Projections",
+"titre": "Tachi-waza · projections debout",
 "techniques": [
 {
 "id": "pl-proj-iriminage",
@@ -11107,6 +11139,9 @@
 }
 ]
 }
+],
+"empreintes": [
+"t0rnw8"
 ]
 },
 {
@@ -11131,7 +11166,7 @@
 "groupes": [
 {
 "id": "g-goshin-jutsu-0",
-"titre": "Sans arme · au contact",
+"titre": "Toshu no bu, sans arme · au contact",
 "techniques": [
 {
 "id": "pl-goshin-ryotedori",
@@ -11179,7 +11214,7 @@
 },
 {
 "id": "g-goshin-jutsu-1",
-"titre": "Sans arme · à distance",
+"titre": "Toshu no bu, sans arme · à distance",
 "techniques": [
 {
 "id": "pl-goshin-nanameuchi",
@@ -11215,7 +11250,7 @@
 },
 {
 "id": "g-goshin-jutsu-2",
-"titre": "Couteau · tanto",
+"titre": "Buki no bu, avec arme · couteau (tanto)",
 "techniques": [
 {
 "id": "pl-goshin-tsukkake",
@@ -11281,7 +11316,7 @@
 },
 {
 "id": "g-goshin-jutsu-3",
-"titre": "Bâton · jo",
+"titre": "Buki no bu, avec arme · bâton (jo)",
 "techniques": [
 {
 "id": "pl-goshin-furiage",
@@ -11347,7 +11382,7 @@
 },
 {
 "id": "g-goshin-jutsu-4",
-"titre": "Pistolet · kenju",
+"titre": "Buki no bu, avec arme · pistolet (kenju)",
 "techniques": [
 {
 "id": "pl-goshin-shomentsuke",
@@ -11411,6 +11446,9 @@
 }
 ]
 }
+],
+"empreintes": [
+"172pps7"
 ]
 },
 {

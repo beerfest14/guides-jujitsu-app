@@ -21,6 +21,13 @@ const fiches = function* (data) {
   for (const planche of data.planches || []) for (const g of planche.groupes) yield* g.techniques;
 };
 
+// Empreinte d'une planche, pour savoir si l'enseignant l'a modifiée dans son brouillon.
+export function empreintePlanche({ empreintes: _, ...planche }) {
+  let h = 5381;
+  for (const c of JSON.stringify(normaliser(planche))) h = (h * 33 + c.codePointAt(0)) >>> 0;
+  return h.toString(36);
+}
+
 // Remplace dans le brouillon les dessins retirés du site par leur nouvelle version.
 // Les autres modifications de l'enseignant ne changent pas.
 export function actualiserBrouillon(brouillon, publiees) {
@@ -39,6 +46,11 @@ export function actualiserBrouillon(brouillon, publiees) {
     if (f.legendes) f.legendes = Object.fromEntries(Object.entries(f.legendes).map(([r, l]) => [nouvelle(r), l]));
   }
   for (const p of copie.planches || []) for (const g of p.grandes || []) g.image = nouvelle(g.image);
+  // Une planche restée identique à une ancienne version publiée suit la nouvelle version.
+  copie.planches = copie.planches?.map((p) => {
+    const enLigneP = publiees.planches?.find((x) => x.id === p.id);
+    return enLigneP?.empreintes?.includes(empreintePlanche(p)) ? structuredClone(enLigneP) : p;
+  });
   if (copie.adminPasswordHash?.startsWith(ANCIENNE_EMPREINTE)) copie.adminPasswordHash = publiees.adminPasswordHash;
   return copie;
 }
