@@ -719,10 +719,10 @@
 "nom": "Ippon-seoi-nage",
 "fr": "projection par-dessus l'épaule à un bras",
 "images": [
-"images/club-fd-67-0.webp",
-"images/club-fd-67-1.webp",
-"images/club-fd-67-2.webp",
-"images/club-fd-67-3.webp",
+"images/club-gm-67-0.webp",
+"images/club-gm-67-1.webp",
+"images/club-gm-67-2.webp",
+"images/club-gm-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -730,16 +730,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-fd-67-0.webp": "Étape 1",
-"images/club-fd-67-1.webp": "Étape 2",
-"images/club-fd-67-2.webp": "Étape 3",
-"images/club-fd-67-3.webp": "Étape 4",
+"images/club-gm-67-0.webp": "Étape 1",
+"images/club-gm-67-1.webp": "Étape 2",
+"images/club-gm-67-2.webp": "Étape 3",
+"images/club-gm-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-67-2.webp"
+"vignette": "images/club-gm-67-2.webp"
 },
 {
 "id": "n38_u5tpw",
@@ -4389,10 +4389,10 @@
 "nom": "Ippon-seoi-nage",
 "fr": "",
 "images": [
-"images/club-fd-67-0.webp",
-"images/club-fd-67-1.webp",
-"images/club-fd-67-2.webp",
-"images/club-fd-67-3.webp",
+"images/club-gm-67-0.webp",
+"images/club-gm-67-1.webp",
+"images/club-gm-67-2.webp",
+"images/club-gm-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -4400,16 +4400,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-fd-67-0.webp": "Étape 1",
-"images/club-fd-67-1.webp": "Étape 2",
-"images/club-fd-67-2.webp": "Étape 3",
-"images/club-fd-67-3.webp": "Étape 4",
+"images/club-gm-67-0.webp": "Étape 1",
+"images/club-gm-67-1.webp": "Étape 2",
+"images/club-gm-67-2.webp": "Étape 3",
+"images/club-gm-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-67-2.webp"
+"vignette": "images/club-gm-67-2.webp"
 },
 {
 "id": "n258_r4bd9",
@@ -4840,10 +4840,10 @@
 "nom": "Ippon-seoi-nage",
 "fr": "",
 "images": [
-"images/club-fd-67-0.webp",
-"images/club-fd-67-1.webp",
-"images/club-fd-67-2.webp",
-"images/club-fd-67-3.webp",
+"images/club-gm-67-0.webp",
+"images/club-gm-67-1.webp",
+"images/club-gm-67-2.webp",
+"images/club-gm-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -4851,16 +4851,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-fd-67-0.webp": "Étape 1",
-"images/club-fd-67-1.webp": "Étape 2",
-"images/club-fd-67-2.webp": "Étape 3",
-"images/club-fd-67-3.webp": "Étape 4",
+"images/club-gm-67-0.webp": "Étape 1",
+"images/club-gm-67-1.webp": "Étape 2",
+"images/club-gm-67-2.webp": "Étape 3",
+"images/club-gm-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-67-2.webp"
+"vignette": "images/club-gm-67-2.webp"
 },
 {
 "id": "n282_ah22w",
@@ -5686,10 +5686,10 @@
 "nom": "Ippon-seoi-nage",
 "fr": "Projection par une épaule",
 "images": [
-"images/club-fd-67-0.webp",
-"images/club-fd-67-1.webp",
-"images/club-fd-67-2.webp",
-"images/club-fd-67-3.webp",
+"images/club-gm-67-0.webp",
+"images/club-gm-67-1.webp",
+"images/club-gm-67-2.webp",
+"images/club-gm-67-3.webp",
 "images/ffjda-p-ph-ippon-seoi-nage.webp",
 "images/ffjda-k-nk-ippon-0.webp",
 "images/ffjda-k-nk-ippon-1.webp",
@@ -5697,16 +5697,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=FQnOlCxo4oI",
 "legendes": {
-"images/club-fd-67-0.webp": "Étape 1",
-"images/club-fd-67-1.webp": "Étape 2",
-"images/club-fd-67-2.webp": "Étape 3",
-"images/club-fd-67-3.webp": "Étape 4",
+"images/club-gm-67-0.webp": "Étape 1",
+"images/club-gm-67-1.webp": "Étape 2",
+"images/club-gm-67-2.webp": "Étape 3",
+"images/club-gm-67-3.webp": "Étape 4",
 "images/ffjda-p-ph-ippon-seoi-nage.webp": "Photo : position clé",
 "images/ffjda-k-nk-ippon-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-ippon-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-ippon-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-67-2.webp"
+"vignette": "images/club-gm-67-2.webp"
 }
 ]
 },
