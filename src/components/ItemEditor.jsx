@@ -7,6 +7,7 @@ import { NAVY } from "../lib/constants";
 
 // Édition (admin) d'une fiche technique : nom, traduction, vidéo, photos,
 // et emplacement (guide / grade / section) pour pouvoir la déplacer.
+// Sans `location` (technique propre à une planche), l'emplacement est masqué.
 export default function ItemEditor({ initial, guides, location, onSave, onDelete, onClose }) {
   const { resoudreSrc, ajouterImage } = useDonnees();
   const [nom, setNom] = useState(initial?.nom || "");
@@ -18,8 +19,8 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
   const [tampon, setTampon] = useState(false);
   const [dest, setDest] = useState(location);
   const fileRef = useRef(null);
-  const guide = guides.find((g) => g.id === dest.guideId);
-  const grade = guide?.grades.find((gr) => gr.id === dest.gradeId);
+  const guide = guides?.find((g) => g.id === dest?.guideId);
+  const grade = guide?.grades.find((gr) => gr.id === dest?.gradeId);
 
   const ajouterFichiers = async (fichiers) => {
     for (const f of Array.from(fichiers)) {
@@ -87,7 +88,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
           </label>
           <p className="text-xs text-gray-400 mt-1">Les photos sont compressées et converties en WebP automatiquement.</p>
         </div>
-        <div className="border-t pt-3">
+        {location && <div className="border-t pt-3">
           <label className="text-xs font-bold text-gray-500 uppercase">Emplacement (déplacer la technique)</label>
           <div className="mt-1 grid gap-2">
             <select value={dest.guideId} onChange={(e) => { const g = guides.find((x) => x.id === e.target.value); setDest({ guideId: g.id, gradeId: g.grades[0].id, sectionId: g.grades[0].sections.find((s) => s.type === "items")?.id || g.grades[0].sections[0].id }); }} className="border border-gray-300 rounded-lg px-3 py-2 text-sm">
@@ -100,7 +101,7 @@ export default function ItemEditor({ initial, guides, location, onSave, onDelete
               {grade?.sections.filter((s) => s.type === "items").map((s) => <option key={s.id} value={s.id}>{s.titre}</option>)}
             </select>
           </div>
-        </div>
+        </div>}
         <div className="flex gap-2 pt-2">
           <button
             onClick={() => nom.trim() && onSave({ nom: nom.trim(), fr: fr.trim(), video: video.trim(), theme: theme || undefined, images: images.filter((x) => x !== "PENDING") }, dest)}

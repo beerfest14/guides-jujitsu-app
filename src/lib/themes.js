@@ -23,7 +23,7 @@ const typeProjection = (n) => {
   if (/makikomi|maki-komi|ura-nage|tomoe|tani-otoshi|yoko-|sumi-gaeshi|uki-waza/.test(n)) return "sutemi";
   if (/irimi|kaiten|kokyu|koshi-nage|shio-nage|tenshi|ude-kime/.test(n)) return "jujitsu";
   if (/goshi|kubi-nage|koshi/.test(n)) return "koshi";
-  if (/ashi|gake|hiza|uchi-mata|soto|(ko|o)-uchi/.test(n)) return "ashi";
+  if (/^o-guruma|ashi|gake|hiza|uchi-mata|soto|(ko|o)-uchi/.test(n)) return "ashi";
   return "te";
 };
 const typeCle = (n) => (/(ashi|hiza)-hishigi/.test(n) ? "jambe" : /ude-hishigi|garami/.test(n) ? "coude" : "debout");
@@ -83,23 +83,29 @@ const VARIANTES_UTILES = /^(defense|retournement|serie|deux)/;
 // Liste sans doublon : { id, item, theme, type, lieux: [{ guide, grade }] }.
 export function construireIndex(data) {
   const index = new Map();
+  const ajouter = (guide, grade, section, items) => items.forEach((item) => {
+    const classe = classer(item, section);
+    if (!classe) return;
+    let id = `${classe.theme}/${cleNom(item.nom)}`;
+    if (VARIANTES_UTILES.test(sansAccent(item.nom))) id += `/${cleNom(item.fr)}`;
+    const lieu = { guide, grade };
+    const deja = index.get(id);
+    if (!deja) return index.set(id, { id, item, ...classe, noms: `${item.nom} ${item.fr || ""}`, lieux: [lieu] });
+    if (!deja.lieux.some((l) => l.grade === grade)) deja.lieux.push(lieu);
+    deja.noms += ` ${item.nom} ${item.fr || ""}`;
+    // On garde la fiche la plus complète.
+    const poids = (it) => (it.images?.length || 0) * 2 + (it.video ? 2 : 0) + (it.fr ? 1 : 0);
+    if (poids(item) > poids(deja.item)) deja.item = item;
+  });
   data.guides.forEach((guide) => guide.grades.forEach((grade) => grade.sections.forEach((section) => {
-    if (section.type !== "items") return;
-    section.contenu.forEach((item) => {
-      const classe = classer(item, section);
-      if (!classe) return;
-      let id = `${classe.theme}/${cleNom(item.nom)}`;
-      if (VARIANTES_UTILES.test(sansAccent(item.nom))) id += `/${cleNom(item.fr)}`;
-      const lieu = { guide, grade };
-      const deja = index.get(id);
-      if (!deja) return index.set(id, { id, item, ...classe, noms: `${item.nom} ${item.fr || ""}`, lieux: [lieu] });
-      if (!deja.lieux.some((l) => l.grade === grade)) deja.lieux.push(lieu);
-      deja.noms += ` ${item.nom} ${item.fr || ""}`;
-      // On garde la fiche la plus complète.
-      const poids = (it) => (it.images?.length || 0) * 2 + (it.video ? 2 : 0) + (it.fr ? 1 : 0);
-      if (poids(item) > poids(deja.item)) deja.item = item;
-    });
+    if (section.type === "items") ajouter(guide, grade, section, section.contenu);
   })));
+  // Techniques présentes seulement sur une planche. Les attaques imposées sont déjà classées par série.
+  (data.planches || []).forEach((planche) => {
+    if (planche.rubrique === "duo syst") return;
+    const propres = planche.groupes.flatMap((g) => g.techniques).filter((t) => !t.fiche);
+    ajouter({ id: "planche", nom: "Planche" }, planche, { titre: planche.rubrique || planche.nom }, propres);
+  });
   return [...index.values()].sort((a, b) => a.item.nom.localeCompare(b.item.nom, "fr"));
 }
 

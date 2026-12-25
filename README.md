@@ -124,6 +124,17 @@ pour le changer à tout moment.
 > l'appareil : elles restent en mémoire (brouillon local) jusqu'à ce que tu
 > les publies ou que tu cliques sur « Abandonner le brouillon ».
 
+### Les planches complètes
+
+L'accueil propose un menu **Planches complètes**. En mode administrateur :
+
+- **+ Planche** (accueil) crée une nouvelle planche.
+- **+ Planche en image** ajoute une affiche entière (photo, scan ou capture,
+  mais pas un PDF).
+- **+ Série** et **+ Technique** complètent la planche. Une technique peut être
+  reprise des guides (elle suit alors les images de sa fiche) ou créée.
+- **← →** changent l'ordre, **×** retire de la planche sans toucher aux guides.
+
 ---
 
 ## 4 — Publier les modifications sur le site

@@ -3,6 +3,7 @@ import { useDonnees } from "../context/DataContext";
 import Belt from "../components/Belt";
 import Chip from "../components/Chip";
 import RechercheTechniques from "../components/RechercheTechniques";
+import MenuPlanches from "../components/MenuPlanches";
 import { NAVY, RED } from "../lib/constants";
 
 export default function Home() {
@@ -27,6 +28,7 @@ export default function Home() {
           </button>
         ))}
       </div>
+      <MenuPlanches />
       <div className="mt-5 flex flex-wrap gap-2">
         <Chip onClick={() => navigate("/code-moral")}>Code moral</Chip>
         <Chip onClick={() => navigate("/lexique")}>Lexique japonais</Chip>
