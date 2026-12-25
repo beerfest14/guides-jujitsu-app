@@ -442,21 +442,21 @@
 "nom": "Hiza-guruma",
 "fr": "Roue autour du genou",
 "images": [
-"images/club-fd-63-0.webp",
-"images/club-fd-63-1.webp",
-"images/club-fd-63-2.webp",
-"images/club-fd-63-3.webp",
+"images/club-gm-63-0.webp",
+"images/club-gm-63-1.webp",
+"images/club-gm-63-2.webp",
+"images/club-gm-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=JPJx9-oAVns",
 "legendes": {
-"images/club-fd-63-0.webp": "Étape 1",
-"images/club-fd-63-1.webp": "Étape 2",
-"images/club-fd-63-2.webp": "Étape 3",
-"images/club-fd-63-3.webp": "Étape 4",
+"images/club-gm-63-0.webp": "Étape 1",
+"images/club-gm-63-1.webp": "Étape 2",
+"images/club-gm-63-2.webp": "Étape 3",
+"images/club-gm-63-3.webp": "Étape 4",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-63-2.webp"
+"vignette": "images/club-gm-63-2.webp"
 },
 {
 "id": "n21_9tpdn",
@@ -5742,21 +5742,21 @@
 "nom": "Hiza-guruma",
 "fr": "Roue autour du genou",
 "images": [
-"images/club-fd-63-0.webp",
-"images/club-fd-63-1.webp",
-"images/club-fd-63-2.webp",
-"images/club-fd-63-3.webp",
+"images/club-gm-63-0.webp",
+"images/club-gm-63-1.webp",
+"images/club-gm-63-2.webp",
+"images/club-gm-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
 ],
 "video": "https://www.youtube.com/watch?v=JPJx9-oAVns",
 "legendes": {
-"images/club-fd-63-0.webp": "Étape 1",
-"images/club-fd-63-1.webp": "Étape 2",
-"images/club-fd-63-2.webp": "Étape 3",
-"images/club-fd-63-3.webp": "Étape 4",
+"images/club-gm-63-0.webp": "Étape 1",
+"images/club-gm-63-1.webp": "Étape 2",
+"images/club-gm-63-2.webp": "Étape 3",
+"images/club-gm-63-3.webp": "Étape 4",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
-"vignette": "images/club-fd-63-2.webp"
+"vignette": "images/club-gm-63-2.webp"
 },
 {
 "id": "n335_y7jj3",
