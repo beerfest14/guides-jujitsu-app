@@ -114,7 +114,7 @@
 "images/club-gm-165-0.webp",
 "images/club-gm-165-1.webp",
 "images/club-gm-165-2.webp",
-"images/club-gm-165-3.webp",
+"images/club-gm-165-3-b.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
@@ -122,7 +122,7 @@
 "images/club-gm-165-0.webp": "Étape 1",
 "images/club-gm-165-1.webp": "Étape 2",
 "images/club-gm-165-2.webp": "Étape 3",
-"images/club-gm-165-3.webp": "Étape 4",
+"images/club-gm-165-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-165-2.webp"
@@ -156,7 +156,7 @@
 "images/club-gm-211-0.webp",
 "images/club-gm-211-1.webp",
 "images/club-gm-211-2.webp",
-"images/club-gm-211-3.webp",
+"images/club-gm-211-3-b.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
@@ -164,7 +164,7 @@
 "images/club-gm-211-0.webp": "Étape 1",
 "images/club-gm-211-1.webp": "Étape 2",
 "images/club-gm-211-2.webp": "Étape 3",
-"images/club-gm-211-3.webp": "Étape 4",
+"images/club-gm-211-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-211-2.webp"
@@ -444,6 +444,7 @@
 "images": [
 "images/club-gm-63-0.webp",
 "images/club-gm-63-1.webp",
+"images/club-gm-63-1b.webp",
 "images/club-gm-63-2.webp",
 "images/club-gm-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
@@ -452,8 +453,9 @@
 "legendes": {
 "images/club-gm-63-0.webp": "Étape 1",
 "images/club-gm-63-1.webp": "Étape 2",
-"images/club-gm-63-2.webp": "Étape 3",
-"images/club-gm-63-3.webp": "Étape 4",
+"images/club-gm-63-1b.webp": "Étape 3",
+"images/club-gm-63-2.webp": "Étape 4",
+"images/club-gm-63-3.webp": "Étape 5",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-63-2.webp"
@@ -493,7 +495,7 @@
 "images/club-gm-164-0.webp",
 "images/club-gm-164-1.webp",
 "images/club-gm-164-2.webp",
-"images/club-gm-164-3.webp",
+"images/club-gm-164-3-b.webp",
 "images/ffjda-p-ph-o-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yhu1mfy2vJ4",
@@ -501,7 +503,7 @@
 "images/club-gm-164-0.webp": "Étape 1",
 "images/club-gm-164-1.webp": "Étape 2",
 "images/club-gm-164-2.webp": "Étape 3",
-"images/club-gm-164-3.webp": "Étape 4",
+"images/club-gm-164-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-o-goshi.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-164-2.webp"
@@ -5633,7 +5635,7 @@
 "images/club-gm-164-0.webp",
 "images/club-gm-164-1.webp",
 "images/club-gm-164-2.webp",
-"images/club-gm-164-3.webp",
+"images/club-gm-164-3-b.webp",
 "images/ffjda-p-ph-o-goshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=yhu1mfy2vJ4",
@@ -5641,7 +5643,7 @@
 "images/club-gm-164-0.webp": "Étape 1",
 "images/club-gm-164-1.webp": "Étape 2",
 "images/club-gm-164-2.webp": "Étape 3",
-"images/club-gm-164-3.webp": "Étape 4",
+"images/club-gm-164-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-o-goshi.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-164-2.webp"
@@ -5744,6 +5746,7 @@
 "images": [
 "images/club-gm-63-0.webp",
 "images/club-gm-63-1.webp",
+"images/club-gm-63-1b.webp",
 "images/club-gm-63-2.webp",
 "images/club-gm-63-3.webp",
 "images/ffjda-p-ph-hiza-guruma.webp"
@@ -5752,8 +5755,9 @@
 "legendes": {
 "images/club-gm-63-0.webp": "Étape 1",
 "images/club-gm-63-1.webp": "Étape 2",
-"images/club-gm-63-2.webp": "Étape 3",
-"images/club-gm-63-3.webp": "Étape 4",
+"images/club-gm-63-1b.webp": "Étape 3",
+"images/club-gm-63-2.webp": "Étape 4",
+"images/club-gm-63-3.webp": "Étape 5",
 "images/ffjda-p-ph-hiza-guruma.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-63-2.webp"
@@ -5766,7 +5770,7 @@
 "images/club-gm-165-0.webp",
 "images/club-gm-165-1.webp",
 "images/club-gm-165-2.webp",
-"images/club-gm-165-3.webp",
+"images/club-gm-165-3-b.webp",
 "images/ffjda-p-ph-o-soto-gari.webp"
 ],
 "video": "https://www.youtube.com/watch?v=c-A_nP7mKAc",
@@ -5774,7 +5778,7 @@
 "images/club-gm-165-0.webp": "Étape 1",
 "images/club-gm-165-1.webp": "Étape 2",
 "images/club-gm-165-2.webp": "Étape 3",
-"images/club-gm-165-3.webp": "Étape 4",
+"images/club-gm-165-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-o-soto-gari.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-165-2.webp"
@@ -6895,7 +6899,7 @@
 "images/club-gm-211-0.webp",
 "images/club-gm-211-1.webp",
 "images/club-gm-211-2.webp",
-"images/club-gm-211-3.webp",
+"images/club-gm-211-3-b.webp",
 "images/ffjda-p-ph-tai-otoshi.webp"
 ],
 "video": "https://www.youtube.com/watch?v=4x6S3Q-Ktv8",
@@ -6903,7 +6907,7 @@
 "images/club-gm-211-0.webp": "Étape 1",
 "images/club-gm-211-1.webp": "Étape 2",
 "images/club-gm-211-2.webp": "Étape 3",
-"images/club-gm-211-3.webp": "Étape 4",
+"images/club-gm-211-3-b.webp": "Étape 4",
 "images/ffjda-p-ph-tai-otoshi.webp": "Photo : position clé"
 },
 "vignette": "images/club-gm-211-2.webp"
