@@ -767,17 +767,17 @@
 "nom": "Kubi-nage",
 "fr": "Projection par le cou",
 "images": [
-"images/club-fd-125-0.webp",
-"images/club-fd-125-1.webp",
-"images/club-fd-125-2.webp"
+"images/club-gm-125-0.webp",
+"images/club-gm-125-1.webp",
+"images/club-gm-125-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=o1fZH9SZV34",
 "legendes": {
-"images/club-fd-125-0.webp": "Étape 1",
-"images/club-fd-125-1.webp": "Étape 2",
-"images/club-fd-125-2.webp": "Étape 3"
+"images/club-gm-125-0.webp": "Étape 1",
+"images/club-gm-125-1.webp": "Étape 2",
+"images/club-gm-125-2.webp": "Étape 3"
 },
-"vignette": "images/club-fd-125-2.webp"
+"vignette": "images/club-gm-125-2.webp"
 }
 ]
 },
@@ -6848,17 +6848,17 @@
 "nom": "Kubi-nage",
 "fr": "",
 "images": [
-"images/club-fd-125-0.webp",
-"images/club-fd-125-1.webp",
-"images/club-fd-125-2.webp"
+"images/club-gm-125-0.webp",
+"images/club-gm-125-1.webp",
+"images/club-gm-125-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=o1fZH9SZV34",
 "legendes": {
-"images/club-fd-125-0.webp": "Étape 1",
-"images/club-fd-125-1.webp": "Étape 2",
-"images/club-fd-125-2.webp": "Étape 3"
+"images/club-gm-125-0.webp": "Étape 1",
+"images/club-gm-125-1.webp": "Étape 2",
+"images/club-gm-125-2.webp": "Étape 3"
 },
-"vignette": "images/club-fd-125-2.webp"
+"vignette": "images/club-gm-125-2.webp"
 }
 ]
 },
