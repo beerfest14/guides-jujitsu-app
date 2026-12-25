@@ -16,12 +16,15 @@ const fiches = function* (data) {
       for (const section of bloc.sections || []) if (section.type === "items") yield* section.contenu;
     }
   }
+  for (const planche of data.planches || []) for (const g of planche.groupes) yield* g.techniques;
 };
 
 // Remplace dans le brouillon les dessins retirés du site par leur nouvelle version.
 // Les autres modifications de l'enseignant ne changent pas.
 export function actualiserBrouillon(brouillon, publiees) {
   const copie = structuredClone(brouillon);
+  // Brouillon commencé avant l'arrivée du menu « Planches complètes ».
+  if (!copie.planches && publiees.planches) copie.planches = structuredClone(publiees.planches);
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
   const parCle = new Map([...enLigne].map((r) => [cleDessin(r), r]).filter(([c]) => c));

@@ -10331,5 +10331,1418 @@
 "jp": "Ritsurei / Zarei",
 "fr": "Salut debout / à genoux"
 }
+],
+"planches": [
+{
+"id": "gokyo-judo",
+"nom": "Gokyo judo",
+"jp": "go-kyo no waza",
+"texte": "Les 40 projections du Kodokan, en 5 séries de 8.",
+"numerotation": "groupe",
+"rubrique": "nage-waza",
+"grandes": [
+{
+"id": "gr-gokyo-judo-0",
+"nom": "Techniques de projection, programme 1er dan (FFJudo)",
+"image": "images/v-x352.webp"
+}
+],
+"groupes": [
+{
+"id": "g-gokyo-judo-0",
+"titre": "1re série · Dai-ikkyo",
+"techniques": [
+{
+"id": "pl-gokyo-deashibarai",
+"fiche": "n333_9r71f",
+"nom": "De-ashi-barai",
+"fr": "Balayage du pied avancé"
+},
+{
+"id": "pl-gokyo-hizaguruma",
+"fiche": "n20_f4cfj",
+"nom": "Hiza-guruma",
+"fr": "Roue autour du genou"
+},
+{
+"id": "pl-gokyo-sasaetsurikomiashi",
+"fiche": "n19_0g30u",
+"nom": "Sasae-tsurikomi-ashi",
+"fr": "Blocage du pied en pêchant"
+},
+{
+"id": "pl-gokyo-ukigoshi",
+"fiche": "n21_9tpdn",
+"nom": "Uki-goshi",
+"fr": "Hanche flottante"
+},
+{
+"id": "pl-gokyo-osotogari",
+"fiche": "n6_o0req",
+"nom": "O-soto-gari",
+"fr": "Grand fauchage extérieur"
+},
+{
+"id": "pl-gokyo-ogoshi",
+"fiche": "n22_r0y4d",
+"nom": "O-goshi",
+"fr": "Grande bascule de hanche"
+},
+{
+"id": "pl-gokyo-ouchigari",
+"fiche": "n38_u5tpw",
+"nom": "O-uchi-gari",
+"fr": "Grand fauchage intérieur"
+},
+{
+"id": "pl-gokyo-moroteseoinage",
+"fiche": "n34_unmsr",
+"nom": "Morote-seoi-nage",
+"fr": "Projection par l'épaule (seoi-nage)"
+}
+]
+},
+{
+"id": "g-gokyo-judo-1",
+"titre": "2e série · Dai-nikyo",
+"techniques": [
+{
+"id": "pl-gokyo-kosotogari",
+"fiche": "n7_rq1rj",
+"nom": "Ko-soto-gari",
+"fr": "Petit fauchage extérieur"
+},
+{
+"id": "pl-gokyo-kouchigari",
+"fiche": "n37_xhyg2",
+"nom": "Ko-uchi-gari",
+"fr": "Petit fauchage intérieur"
+},
+{
+"id": "pl-gokyo-koshiguruma",
+"fiche": "n89_5sgn6",
+"nom": "Koshi-guruma",
+"fr": "Enroulement autour de la hanche"
+},
+{
+"id": "pl-gokyo-tsurikomigoshi",
+"fiche": "n140_w6nwe",
+"nom": "Tsuri-komi-goshi",
+"fr": "Hanche pêchée"
+},
+{
+"id": "pl-gokyo-okuriashibarai",
+"fiche": "n413_hmgr1",
+"nom": "Okuri-ashi-barai",
+"fr": "Balayage des deux pieds"
+},
+{
+"id": "pl-gokyo-taiotoshi",
+"fiche": "n8_inxyk",
+"nom": "Tai-otoshi",
+"fr": "Renversement du corps par barrage"
+},
+{
+"id": "pl-gokyo-haraigoshi",
+"fiche": "n361_jyyfe",
+"nom": "Harai-goshi",
+"fr": "Fauchage de hanche"
+},
+{
+"id": "pl-gokyo-uchimata",
+"fiche": "n415_7ol0j",
+"nom": "Uchi-mata",
+"fr": "Fauchage par l'intérieur de la cuisse"
+}
+]
+},
+{
+"id": "g-gokyo-judo-2",
+"titre": "3e série · Dai-sankyo",
+"techniques": [
+{
+"id": "pl-gokyo-kosotogake",
+"fiche": "n52_ogu1d",
+"nom": "Ko-soto-gake",
+"fr": "Petit accrochage extérieur"
+},
+{
+"id": "pl-gokyo-tsurigoshi",
+"nom": "Tsuri-goshi",
+"fr": "Hanche soulevée par la ceinture",
+"video": "https://www.youtube.com/watch?v=51Htlp7xEvE",
+"images": []
+},
+{
+"id": "pl-gokyo-yokootoshi",
+"fiche": "n523_gr5if",
+"nom": "Yoko-otoshi",
+"fr": "Chute sur le côté"
+},
+{
+"id": "pl-gokyo-ashiguruma",
+"fiche": "n463_a5vju",
+"nom": "Ashi-guruma",
+"fr": "Enroulement autour de la jambe"
+},
+{
+"id": "pl-gokyo-hanegoshi",
+"fiche": "n196_6ozn7",
+"nom": "Hane-goshi",
+"fr": "Coup de hanche percuté"
+},
+{
+"id": "pl-gokyo-haraitsurikomiashi",
+"fiche": "n197_2tma7",
+"nom": "Harai-tsurikomi-ashi",
+"fr": "Balayage du pied en pêchant"
+},
+{
+"id": "pl-gokyo-tomoenage",
+"fiche": "n467_6igzl",
+"nom": "Tomoe-nage",
+"fr": "Projection en cercle"
+},
+{
+"id": "pl-gokyo-kataguruma",
+"fiche": "n208_mpkr9",
+"nom": "Kata-guruma",
+"fr": "Roue autour des épaules"
+}
+]
+},
+{
+"id": "g-gokyo-judo-3",
+"titre": "4e série · Dai-yonkyo",
+"techniques": [
+{
+"id": "pl-gokyo-sumigaeshi",
+"fiche": "n519_l561g",
+"nom": "Sumi-gaeshi",
+"fr": "Renversement dans l'angle"
+},
+{
+"id": "pl-gokyo-taniotoshi",
+"fiche": "n417_w9ga2",
+"nom": "Tani-otoshi",
+"fr": "Chute dans la vallée"
+},
+{
+"id": "pl-gokyo-hanemakikomi",
+"nom": "Hane-makikomi",
+"fr": "Enroulement avec coup de hanche percuté",
+"video": "https://www.youtube.com/watch?v=6CRBGLGz9j8",
+"images": []
+},
+{
+"id": "pl-gokyo-sukuinage",
+"fiche": "n514_gy44e",
+"nom": "Sukui-nage",
+"fr": "Projection en cuillère"
+},
+{
+"id": "pl-gokyo-utsurigoshi",
+"fiche": "n211_8otsy",
+"nom": "Utsuri-goshi",
+"fr": "Hanche changée"
+},
+{
+"id": "pl-gokyo-oguruma",
+"nom": "O-guruma",
+"fr": "Grande roue",
+"video": "https://www.youtube.com/watch?v=SnZciTAY9vc",
+"images": []
+},
+{
+"id": "pl-gokyo-sotomakikomi",
+"fiche": "n195_fk1oj",
+"nom": "Soto-makikomi",
+"fr": "Enroulement extérieur"
+},
+{
+"id": "pl-gokyo-ukiotoshi",
+"fiche": "n411_4pw8i",
+"nom": "Uki-otoshi",
+"fr": "Chute flottante"
+}
+]
+},
+{
+"id": "g-gokyo-judo-4",
+"titre": "5e série · Dai-gokyo",
+"techniques": [
+{
+"id": "pl-gokyo-osotoguruma",
+"nom": "O-soto-guruma",
+"fr": "Grande roue extérieure",
+"video": "https://www.youtube.com/watch?v=92KbCm6pQeI",
+"images": []
+},
+{
+"id": "pl-gokyo-ukiwaza",
+"fiche": "n521_bzfij",
+"nom": "Uki-waza",
+"fr": "Technique flottante"
+},
+{
+"id": "pl-gokyo-yokowakare",
+"nom": "Yoko-wakare",
+"fr": "Séparation sur le côté",
+"video": "https://www.youtube.com/watch?v=bp1tscHlePI",
+"images": []
+},
+{
+"id": "pl-gokyo-yokoguruma",
+"fiche": "n522_uuifi",
+"nom": "Yoko-guruma",
+"fr": "Roue sur le côté"
+},
+{
+"id": "pl-gokyo-ushirogoshi",
+"fiche": "n457_vlohm",
+"nom": "Ushiro-goshi",
+"fr": "Hanche arrière"
+},
+{
+"id": "pl-gokyo-uranage",
+"fiche": "n212_ifung",
+"nom": "Ura-nage",
+"fr": "Projection en arrière"
+},
+{
+"id": "pl-gokyo-sumiotoshi",
+"nom": "Sumi-otoshi",
+"fr": "Chute dans l'angle",
+"video": "https://www.youtube.com/watch?v=lLU9wv52ni0",
+"images": []
+},
+{
+"id": "pl-gokyo-yokogake",
+"nom": "Yoko-gake",
+"fr": "Accrochage sur le côté",
+"video": "https://www.youtube.com/watch?v=tP1Sj1uDfSo",
+"images": []
+}
+]
+}
+]
+},
+{
+"id": "gokyo-atemi",
+"nom": "Gokyo atemi",
+"jp": "atemi-waza",
+"texte": "Les coups des guides du club, rangés en 5 familles.",
+"numerotation": "",
+"rubrique": "atemi",
+"grandes": [],
+"groupes": [
+{
+"id": "g-gokyo-atemi-0",
+"titre": "Coups de poing · tsuki",
+"techniques": [
+{
+"id": "pl-atemi-oitsuki",
+"fiche": "n65_0mghl",
+"nom": "Oi-tsuki",
+"fr": "Coup de poing direct en avançant"
+},
+{
+"id": "pl-atemi-gyakutsuki",
+"fiche": "n66_q4b1y",
+"nom": "Gyaku-tsuki",
+"fr": "Coup de poing du bras arrière"
+},
+{
+"id": "pl-atemi-maitetsuki",
+"fiche": "n482_urvsl",
+"nom": "Maite-tsuki",
+"fr": "Coup de poing du bras avant",
+"vignette": "images/club-fd-139-1.webp"
+},
+{
+"id": "pl-atemi-tsukake",
+"fiche": "n345_tdis4",
+"nom": "Tsukake",
+"fr": "Coup de poing rebondissant"
+},
+{
+"id": "pl-atemi-agetsuki",
+"fiche": "n431_gdrwq",
+"nom": "Age-tsuki",
+"fr": "Coup de poing remontant"
+},
+{
+"id": "pl-atemi-nanametsuki",
+"fiche": "n174_n2q50",
+"nom": "Naname-tsuki",
+"fr": "Coup de poing oblique"
+},
+{
+"id": "pl-atemi-mawashitsuki",
+"fiche": "n382_i2f8n",
+"nom": "Mawashi-tsuki",
+"fr": "Coup de poing circulaire"
+},
+{
+"id": "pl-atemi-yokotsuki",
+"fiche": "n118_h2zq2",
+"nom": "Yoko-tsuki",
+"fr": "Coup de poing sur le côté"
+}
+]
+},
+{
+"id": "g-gokyo-atemi-1",
+"titre": "Main et avant-bras · uchi",
+"techniques": [
+{
+"id": "pl-atemi-shuto",
+"fiche": "n347_d3g3e",
+"nom": "Shuto",
+"fr": "Tranchant de la main"
+},
+{
+"id": "pl-atemi-haitouchi",
+"fiche": "n533_yx2qh",
+"nom": "Haito-uchi",
+"fr": "Tranchant intérieur de la main"
+},
+{
+"id": "pl-atemi-teishotsuki",
+"fiche": "n67_4nh0b",
+"nom": "Teisho-tsuki",
+"fr": "Paume de la main"
+},
+{
+"id": "pl-atemi-shito",
+"fiche": "n483_wtdym",
+"nom": "Shito",
+"fr": "Pique des doigts (nukite)"
+},
+{
+"id": "pl-atemi-urauchi",
+"fiche": "n432_xukj8",
+"nom": "Ura-uchi",
+"fr": "Revers du poing"
+},
+{
+"id": "pl-atemi-yokouchi",
+"fiche": "n433_e63k0",
+"nom": "Yoko-uchi",
+"fr": "Coup de côté"
+},
+{
+"id": "pl-atemi-uchioroshi",
+"fiche": "n172_x2kxz",
+"nom": "Uchi-oroshi",
+"fr": "Coup descendant"
+},
+{
+"id": "pl-atemi-tettsuioroshi",
+"fiche": "n173_tljdc",
+"nom": "Tettsui-oroshi",
+"fr": "Marteau de poing descendant"
+}
+]
+},
+{
+"id": "g-gokyo-atemi-2",
+"titre": "Coude, tête et genou",
+"techniques": [
+{
+"id": "pl-atemi-empiuchi",
+"fiche": "n534_cm3kb",
+"nom": "Empi-uchi",
+"fr": "Coup de coude (hiji)"
+},
+{
+"id": "pl-atemi-atama",
+"fiche": "n430_iiuyd",
+"nom": "Atama",
+"fr": "Coup de tête"
+},
+{
+"id": "pl-atemi-hizageri",
+"fiche": "n175_2rcpw",
+"nom": "Hiza-geri",
+"fr": "Coup de genou"
+}
+]
+},
+{
+"id": "g-gokyo-atemi-3",
+"titre": "Coups de pied directs · geri",
+"techniques": [
+{
+"id": "pl-atemi-maegeri",
+"fiche": "n350_miy7q",
+"nom": "Mae-geri",
+"fr": "Coup de pied de face",
+"vignette": "images/club-fd-137-0.webp"
+},
+{
+"id": "pl-atemi-yokogeri",
+"fiche": "n70_zhsg0",
+"nom": "Yoko-geri",
+"fr": "Coup de pied de côté"
+},
+{
+"id": "pl-atemi-ushirogeri",
+"fiche": "n69_1f7rg",
+"nom": "Ushiro-geri",
+"fr": "Coup de pied vers l'arrière"
+},
+{
+"id": "pl-atemi-fumikomigeri",
+"fiche": "n484_64qwo",
+"nom": "Fumi-komi-geri",
+"fr": "Coup de pied écrasant"
+},
+{
+"id": "pl-atemi-kakatogeri",
+"fiche": "n176_1ru59",
+"nom": "Kakato-geri",
+"fr": "Coup de talon descendant",
+"vignette": "images/club-fd-97-1.webp"
+}
+]
+},
+{
+"id": "g-gokyo-atemi-4",
+"titre": "Coups de pied circulaires et balayages",
+"techniques": [
+{
+"id": "pl-atemi-mawashigeri",
+"fiche": "n119_ldbr3",
+"nom": "Mawashi-geri",
+"fr": "Coup de pied circulaire"
+},
+{
+"id": "pl-atemi-gedangeri",
+"fiche": "n485_qbgof",
+"nom": "Gedan-geri",
+"fr": "Coup de pied bas"
+},
+{
+"id": "pl-atemi-mikazukigeri",
+"fiche": "n121_xjzxm",
+"nom": "Mikazuki-geri",
+"fr": "Coup de pied en croissant"
+},
+{
+"id": "pl-atemi-uramawashigeri",
+"fiche": "n120_5tl3b",
+"nom": "Ura-mawashi-geri",
+"fr": "Coup de pied circulaire en revers"
+},
+{
+"id": "pl-atemi-ushiromawashigeri",
+"fiche": "n435_caedo",
+"nom": "Ushiro-mawashi-geri",
+"fr": "Coup de pied circulaire retourné"
+},
+{
+"id": "pl-atemi-omawashibarai",
+"fiche": "n536_53z5f",
+"nom": "O-mawashi-barai",
+"fr": "Mawashi-geri en balayage bas"
+},
+{
+"id": "pl-atemi-uramawashibarai",
+"fiche": "n537_fsi8y",
+"nom": "Ura-mawashi-barai",
+"fr": "Ura-mawashi-geri en balayage bas"
+}
+]
+}
+]
+},
+{
+"id": "blocages",
+"nom": "Blocages",
+"jp": "uke-waza",
+"texte": "Les parades et blocages des guides du club.",
+"numerotation": "continue",
+"rubrique": "uke-waza",
+"grandes": [],
+"groupes": [
+{
+"id": "g-blocages-0",
+"titre": "Blocages à un bras",
+"techniques": [
+{
+"id": "pl-blocages-jodanageuke",
+"fiche": "n178_lqtzs",
+"nom": "Jodan-age-uke",
+"fr": "Blocage haut remontant"
+},
+{
+"id": "pl-blocages-sotouke",
+"fiche": "n123_gauln",
+"nom": "Soto-uke",
+"fr": "Blocage de l'extérieur vers l'intérieur"
+},
+{
+"id": "pl-blocages-uchiuke",
+"fiche": "n234_w624z",
+"nom": "Uchi-uke",
+"fr": "Blocage de l'intérieur vers l'extérieur"
+},
+{
+"id": "pl-blocages-gedanbarai",
+"fiche": "n72_082o4",
+"nom": "Gedan-barai",
+"fr": "Balayage bas de l'avant-bras"
+}
+]
+},
+{
+"id": "g-blocages-1",
+"titre": "Blocages à deux bras",
+"techniques": [
+{
+"id": "pl-blocages-jujiuke",
+"fiche": "n428_51x7p",
+"nom": "Juji-uke",
+"fr": "Blocage en croix",
+"vignette": "images/club-fd-93-1.webp"
+},
+{
+"id": "pl-blocages-moroteuke",
+"fiche": "n480_ovjt7",
+"nom": "Morote-uke",
+"fr": "Blocage renforcé à deux mains",
+"vignette": "images/club-fd-157-0.webp"
+}
+]
+}
+]
+},
+{
+"id": "cles",
+"nom": "Clés",
+"jp": "kansetsu-waza",
+"texte": "Toutes les clés des guides du club, debout et au sol.",
+"numerotation": "",
+"rubrique": "kansetsu-waza",
+"grandes": [],
+"groupes": [
+{
+"id": "g-cles-0",
+"titre": "Poignet, main et bras, debout",
+"techniques": [
+{
+"id": "pl-cles-kotegaeshi",
+"fiche": "n231_2yhoq",
+"nom": "Kote-gaeshi",
+"fr": "Retournement du poignet vers l'extérieur"
+},
+{
+"id": "pl-cles-kotehineri",
+"fiche": "n229_ikvrb",
+"nom": "Kote-hineri",
+"fr": "Torsion du poignet"
+},
+{
+"id": "pl-cles-kotemawashi",
+"fiche": "n230_vflgq",
+"nom": "Kote-mawashi",
+"fr": "Rotation du poignet"
+},
+{
+"id": "pl-cles-tekubiosae",
+"fiche": "n307_ln3e2",
+"nom": "Tekubi-osae",
+"fr": "Contrôle du poignet"
+},
+{
+"id": "pl-cles-udeosae",
+"fiche": "n392_t27xi",
+"nom": "Ude-osae",
+"fr": "Contrôle du bras (ikkyo)"
+},
+{
+"id": "pl-cles-udenobashi",
+"fiche": "n393_m7rt5",
+"nom": "Ude-nobashi",
+"fr": "Contrôle en extension du bras"
+},
+{
+"id": "pl-cles-yukichigae",
+"fiche": "n540_ov0sk",
+"nom": "Yuki-chigae",
+"fr": "Clé en Z"
+},
+{
+"id": "pl-cles-yubikansetsu",
+"fiche": "n487_ea60z",
+"nom": "Yubi-kansetsu",
+"fr": "Clé de doigts"
+}
+]
+},
+{
+"id": "g-cles-1",
+"titre": "Coude",
+"techniques": [
+{
+"id": "pl-cles-udegarami",
+"fiche": "n291_ju66k",
+"nom": "Ude-garami",
+"fr": "Clé de bras fléchi"
+},
+{
+"id": "pl-cles-udehishigijujigatame",
+"fiche": "n293_8quo4",
+"nom": "Ude-hishigi-juji-gatame",
+"fr": "Clé de bras en croix"
+},
+{
+"id": "pl-cles-udehishigiudegatame",
+"fiche": "n292_t59zv",
+"nom": "Ude-hishigi-ude-gatame",
+"fr": "Clé de bras avec les mains"
+},
+{
+"id": "pl-cles-udehishigiwakigatame",
+"fiche": "n294_r0wv6",
+"nom": "Ude-hishigi-waki-gatame",
+"fr": "Clé de bras avec l'aisselle"
+},
+{
+"id": "pl-cles-udehishigiharagatame",
+"fiche": "n295_ytrd9",
+"nom": "Ude-hishigi-hara-gatame",
+"fr": "Clé de bras avec le ventre"
+},
+{
+"id": "pl-cles-udehishigihizagatame",
+"fiche": "n296_7chje",
+"nom": "Ude-hishigi-hiza-gatame",
+"fr": "Clé de bras avec le genou"
+},
+{
+"id": "pl-cles-udehishigiashigatame",
+"fiche": "n529_z2drh",
+"nom": "Ude-hishigi-ashi-gatame",
+"fr": "Clé de bras avec la jambe"
+}
+]
+},
+{
+"id": "g-cles-2",
+"titre": "Jambe",
+"techniques": [
+{
+"id": "pl-cles-kataashihishigi",
+"fiche": "n240_tqcea",
+"nom": "Kata-ashi-hishigi",
+"fr": "Clé sur une jambe"
+},
+{
+"id": "pl-cles-hizahishigi",
+"fiche": "n318_2j2xg",
+"nom": "Hiza-hishigi",
+"fr": "Clé de genou"
+}
+]
+}
+]
+},
+{
+"id": "projections-jujitsu",
+"nom": "Projections spécifiques jujitsu",
+"jp": "jujitsu nage-waza",
+"texte": "Les projections propres au jujitsu.",
+"numerotation": "continue",
+"rubrique": "nage-waza",
+"grandes": [],
+"groupes": [
+{
+"id": "g-projections-jujitsu-0",
+"titre": "Projections",
+"techniques": [
+{
+"id": "pl-proj-iriminage",
+"fiche": "n490_vejpj",
+"nom": "Irimi-nage",
+"fr": "Projection en entrant"
+},
+{
+"id": "pl-proj-shihonage",
+"fiche": "n228_ej34m",
+"nom": "Shiho-nage",
+"fr": "Projection dans les quatre directions"
+},
+{
+"id": "pl-proj-kaitennage",
+"fiche": "n542_rzw81",
+"nom": "Kaiten-nage",
+"fr": "Projection en rotation"
+},
+{
+"id": "pl-proj-tenshinage",
+"fiche": "n439_vpubg",
+"nom": "Tenshi-nage",
+"fr": "Projection ciel et terre"
+},
+{
+"id": "pl-proj-udekimenage",
+"fiche": "n440_403so",
+"nom": "Ude-kime-nage",
+"fr": "Projection par contrôle du bras tendu"
+},
+{
+"id": "pl-proj-kokyunage",
+"fiche": "n543_ist1v",
+"nom": "Kokyu-nage",
+"fr": "Projection par le souffle"
+},
+{
+"id": "pl-proj-koshinage",
+"fiche": "n491_2rzrt",
+"nom": "Koshi-nage",
+"fr": "Projection par la hanche",
+"vignette": "images/club-fd-120-1.webp"
+}
+]
+}
+]
+},
+{
+"id": "goshin-jutsu",
+"nom": "Goshin-jutsu no kata",
+"jp": "kodokan goshin-jutsu",
+"texte": "Les 21 techniques du kata, dans l'ordre.",
+"numerotation": "continue",
+"rubrique": "goshin",
+"grandes": [
+{
+"id": "gr-goshin-jutsu-0",
+"nom": "Goshin Jitsu 1/2, attaques sans arme (FFJudo)",
+"image": "images/v-x413.webp"
+},
+{
+"id": "gr-goshin-jutsu-1",
+"nom": "Goshin Jitsu 2/2, attaques avec arme (FFJudo)",
+"image": "images/v-x416.webp"
+}
+],
+"groupes": [
+{
+"id": "g-goshin-jutsu-0",
+"titre": "Sans arme · au contact",
+"techniques": [
+{
+"id": "pl-goshin-ryotedori",
+"fiche": "n397_xie4x",
+"nom": "Ryote-dori",
+"fr": "Saisie des deux poignets"
+},
+{
+"id": "pl-goshin-hidarieridori",
+"fiche": "n398_r8zhn",
+"nom": "Hidari-eri-dori",
+"fr": "Saisie du revers gauche"
+},
+{
+"id": "pl-goshin-migieridori",
+"fiche": "n399_heugj",
+"nom": "Migi-eri-dori",
+"fr": "Saisie du revers droit"
+},
+{
+"id": "pl-goshin-kataudedori",
+"fiche": "n447_5yk0d",
+"nom": "Kata-ude-dori",
+"fr": "Saisie du coude"
+},
+{
+"id": "pl-goshin-ushiroeridori",
+"fiche": "n448_1nab7",
+"nom": "Ushiro-eri-dori",
+"fr": "Saisie du col par derrière"
+},
+{
+"id": "pl-goshin-ushirojime",
+"fiche": "n500_mnib0",
+"nom": "Ushiro-jime",
+"fr": "Étranglement par l'arrière"
+},
+{
+"id": "pl-goshin-kakaedori",
+"fiche": "n501_caqaj",
+"nom": "Kakae-dori",
+"fr": "Ceinture par l'arrière"
+}
+]
+},
+{
+"id": "g-goshin-jutsu-1",
+"titre": "Sans arme · à distance",
+"techniques": [
+{
+"id": "pl-goshin-nanameuchi",
+"fiche": "n554_flwze",
+"nom": "Naname-uchi",
+"fr": "Coup de poing oblique"
+},
+{
+"id": "pl-goshin-agotsuki",
+"fiche": "n555_2nwxc",
+"nom": "Ago-tsuki",
+"fr": "Coup de poing remontant"
+},
+{
+"id": "pl-goshin-ganmentsuki",
+"fiche": "n556_b20om",
+"nom": "Ganmen-tsuki",
+"fr": "Coup de poing direct"
+},
+{
+"id": "pl-goshin-maegeri",
+"fiche": "n557_20yei",
+"nom": "Mae-geri",
+"fr": "Coup de pied frontal direct"
+},
+{
+"id": "pl-goshin-yokogeri",
+"fiche": "n558_7rduv",
+"nom": "Yoko-geri",
+"fr": "Coup de pied latéral"
+}
+]
+},
+{
+"id": "g-goshin-jutsu-2",
+"titre": "Couteau · tanto",
+"techniques": [
+{
+"id": "pl-goshin-tsukkake",
+"nom": "Tsukkake",
+"fr": "Coup de pointe à l'estomac",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-tsukkake-0.webp",
+"images/ffjda-p-g-tsukkake-1.webp",
+"images/ffjda-p-g-tsukkake-2.webp",
+"images/ffjda-p-g-tsukkake-3.webp",
+"images/ffjda-p-g-tsukkake-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-tsukkake-0.webp": "Étape 1",
+"images/ffjda-p-g-tsukkake-1.webp": "Étape 2",
+"images/ffjda-p-g-tsukkake-2.webp": "Étape 3",
+"images/ffjda-p-g-tsukkake-3.webp": "Étape 4",
+"images/ffjda-p-g-tsukkake-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-chokutsuki",
+"nom": "Choku-tsuki",
+"fr": "Pique à l'estomac en avançant",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-choku-tsuki-0.webp",
+"images/ffjda-p-g-choku-tsuki-1.webp",
+"images/ffjda-p-g-choku-tsuki-2.webp",
+"images/ffjda-p-g-choku-tsuki-3.webp",
+"images/ffjda-p-g-choku-tsuki-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-choku-tsuki-0.webp": "Étape 1",
+"images/ffjda-p-g-choku-tsuki-1.webp": "Étape 2",
+"images/ffjda-p-g-choku-tsuki-2.webp": "Étape 3",
+"images/ffjda-p-g-choku-tsuki-3.webp": "Étape 4",
+"images/ffjda-p-g-choku-tsuki-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-nanametsuki",
+"nom": "Naname-tsuki",
+"fr": "Coup de pointe en diagonale",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-naname-tsuki-0.webp",
+"images/ffjda-p-g-naname-tsuki-1.webp",
+"images/ffjda-p-g-naname-tsuki-2.webp",
+"images/ffjda-p-g-naname-tsuki-3.webp",
+"images/ffjda-p-g-naname-tsuki-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-naname-tsuki-0.webp": "Étape 1",
+"images/ffjda-p-g-naname-tsuki-1.webp": "Étape 2",
+"images/ffjda-p-g-naname-tsuki-2.webp": "Étape 3",
+"images/ffjda-p-g-naname-tsuki-3.webp": "Étape 4",
+"images/ffjda-p-g-naname-tsuki-4.webp": "Étape 5"
+}
+}
+]
+},
+{
+"id": "g-goshin-jutsu-3",
+"titre": "Bâton · jo",
+"techniques": [
+{
+"id": "pl-goshin-furiage",
+"nom": "Furi-age",
+"fr": "Menace de coup vertical",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-furi-age-0.webp",
+"images/ffjda-p-g-furi-age-1.webp",
+"images/ffjda-p-g-furi-age-2.webp",
+"images/ffjda-p-g-furi-age-3.webp",
+"images/ffjda-p-g-furi-age-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-furi-age-0.webp": "Étape 1",
+"images/ffjda-p-g-furi-age-1.webp": "Étape 2",
+"images/ffjda-p-g-furi-age-2.webp": "Étape 3",
+"images/ffjda-p-g-furi-age-3.webp": "Étape 4",
+"images/ffjda-p-g-furi-age-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-furioroshi",
+"nom": "Furi-oroshi",
+"fr": "Coup vertical à deux mains",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-furi-oroshi-0.webp",
+"images/ffjda-p-g-furi-oroshi-1.webp",
+"images/ffjda-p-g-furi-oroshi-2.webp",
+"images/ffjda-p-g-furi-oroshi-3.webp",
+"images/ffjda-p-g-furi-oroshi-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-furi-oroshi-0.webp": "Étape 1",
+"images/ffjda-p-g-furi-oroshi-1.webp": "Étape 2",
+"images/ffjda-p-g-furi-oroshi-2.webp": "Étape 3",
+"images/ffjda-p-g-furi-oroshi-3.webp": "Étape 4",
+"images/ffjda-p-g-furi-oroshi-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-morotetsuki",
+"nom": "Morote-tsuki",
+"fr": "Coup direct à deux mains en avançant",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-morote-tsuki-0.webp",
+"images/ffjda-p-g-morote-tsuki-1.webp",
+"images/ffjda-p-g-morote-tsuki-2.webp",
+"images/ffjda-p-g-morote-tsuki-3.webp",
+"images/ffjda-p-g-morote-tsuki-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-morote-tsuki-0.webp": "Étape 1",
+"images/ffjda-p-g-morote-tsuki-1.webp": "Étape 2",
+"images/ffjda-p-g-morote-tsuki-2.webp": "Étape 3",
+"images/ffjda-p-g-morote-tsuki-3.webp": "Étape 4",
+"images/ffjda-p-g-morote-tsuki-4.webp": "Étape 5"
+}
+}
+]
+},
+{
+"id": "g-goshin-jutsu-4",
+"titre": "Pistolet · kenju",
+"techniques": [
+{
+"id": "pl-goshin-shomentsuke",
+"nom": "Shomen-tsuke",
+"fr": "Menace de face",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-shomen-tsuke-0.webp",
+"images/ffjda-p-g-shomen-tsuke-1.webp",
+"images/ffjda-p-g-shomen-tsuke-2.webp",
+"images/ffjda-p-g-shomen-tsuke-3.webp",
+"images/ffjda-p-g-shomen-tsuke-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-shomen-tsuke-0.webp": "Étape 1",
+"images/ffjda-p-g-shomen-tsuke-1.webp": "Étape 2",
+"images/ffjda-p-g-shomen-tsuke-2.webp": "Étape 3",
+"images/ffjda-p-g-shomen-tsuke-3.webp": "Étape 4",
+"images/ffjda-p-g-shomen-tsuke-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-koshigamae",
+"nom": "Koshi-gamae",
+"fr": "Menace à partir de la hanche",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-koshi-gamae-0.webp",
+"images/ffjda-p-g-koshi-gamae-1.webp",
+"images/ffjda-p-g-koshi-gamae-2.webp",
+"images/ffjda-p-g-koshi-gamae-3.webp",
+"images/ffjda-p-g-koshi-gamae-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-koshi-gamae-0.webp": "Étape 1",
+"images/ffjda-p-g-koshi-gamae-1.webp": "Étape 2",
+"images/ffjda-p-g-koshi-gamae-2.webp": "Étape 3",
+"images/ffjda-p-g-koshi-gamae-3.webp": "Étape 4",
+"images/ffjda-p-g-koshi-gamae-4.webp": "Étape 5"
+}
+},
+{
+"id": "pl-goshin-haimentsuke",
+"nom": "Haimen-tsuke",
+"fr": "Menace dans le dos",
+"video": "https://www.youtube.com/watch?v=o8MlGidQY-4",
+"images": [
+"images/ffjda-p-g-haimen-tsuke-0.webp",
+"images/ffjda-p-g-haimen-tsuke-1.webp",
+"images/ffjda-p-g-haimen-tsuke-2.webp",
+"images/ffjda-p-g-haimen-tsuke-3.webp",
+"images/ffjda-p-g-haimen-tsuke-4.webp"
+],
+"legendes": {
+"images/ffjda-p-g-haimen-tsuke-0.webp": "Étape 1",
+"images/ffjda-p-g-haimen-tsuke-1.webp": "Étape 2",
+"images/ffjda-p-g-haimen-tsuke-2.webp": "Étape 3",
+"images/ffjda-p-g-haimen-tsuke-3.webp": "Étape 4",
+"images/ffjda-p-g-haimen-tsuke-4.webp": "Étape 5"
+}
+}
+]
+}
+]
+},
+{
+"id": "attaques-imposees",
+"nom": "Attaques imposées",
+"jp": "duo système",
+"texte": "Les 20 attaques, séries A, B, C et D.",
+"numerotation": "lettre",
+"rubrique": "duo syst",
+"grandes": [
+{
+"id": "gr-attaques-imposees-0",
+"nom": "Les 20 attaques imposées (FFJudo)",
+"image": "images/v-x407.webp"
+}
+],
+"groupes": [
+{
+"id": "g-attaques-imposees-0",
+"titre": "Série A · saisies avec les mains",
+"techniques": [
+{
+"id": "pl-duo-A1",
+"nom": "Katate-dori",
+"fr": "Saisie du poignet à deux mains",
+"video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
+"images": [
+"images/ffjda-p-duoa-0.webp"
+],
+"legendes": {
+"images/ffjda-p-duoa-0.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-A2",
+"nom": "Eri-dori",
+"fr": "Saisie croisée du revers",
+"video": "https://www.youtube.com/watch?v=hW-xyT4UiY8",
+"images": [
+"images/ffjda-p-duoa-1.webp",
+"images/ffjda-p-g-hidari-eri-dori-0.webp",
+"images/ffjda-p-g-hidari-eri-dori-1.webp",
+"images/ffjda-p-g-hidari-eri-dori-2.webp",
+"images/ffjda-p-g-hidari-eri-dori-3.webp",
+"images/ffjda-p-g-hidari-eri-dori-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoa-1.webp": "Attaque",
+"images/ffjda-p-g-hidari-eri-dori-0.webp": "Exemple de défense (Hidari-eri-dori) 1",
+"images/ffjda-p-g-hidari-eri-dori-1.webp": "Exemple de défense (Hidari-eri-dori) 2",
+"images/ffjda-p-g-hidari-eri-dori-2.webp": "Exemple de défense (Hidari-eri-dori) 3",
+"images/ffjda-p-g-hidari-eri-dori-3.webp": "Exemple de défense (Hidari-eri-dori) 4",
+"images/ffjda-p-g-hidari-eri-dori-4.webp": "Exemple de défense (Hidari-eri-dori) 5"
+}
+},
+{
+"id": "pl-duo-A3",
+"nom": "Mae-kubi-dori",
+"fr": "Saisie à deux mains au cou",
+"video": "https://www.youtube.com/watch?v=LYRGJI0Oi9M",
+"images": [
+"images/ffjda-p-duoa-2.webp"
+],
+"legendes": {
+"images/ffjda-p-duoa-2.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-A4",
+"nom": "Yoko-kubi-dori",
+"fr": "Saisie à deux mains de côté au cou",
+"video": "https://www.youtube.com/watch?v=cioIwC-sYnM",
+"images": [
+"images/ffjda-p-duoa-3.webp"
+],
+"legendes": {
+"images/ffjda-p-duoa-3.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-A5",
+"nom": "Yoko-sode-dori",
+"fr": "Saisie de la manche de côté",
+"video": "https://www.youtube.com/watch?v=6Fh18fCH1bY",
+"images": [
+"images/ffjda-p-duoa-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoa-4.webp": "Attaque"
+}
+}
+]
+},
+{
+"id": "g-attaques-imposees-1",
+"titre": "Série B · saisies avec les bras",
+"techniques": [
+{
+"id": "pl-duo-B1",
+"nom": "Mae-dori",
+"fr": "Saisie de face en ceinturant sous les bras",
+"video": "https://www.youtube.com/watch?v=W8tFaPq8ryQ",
+"images": [
+"images/ffjda-p-duob-0.webp"
+],
+"legendes": {
+"images/ffjda-p-duob-0.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-B2",
+"nom": "Yoko-dori",
+"fr": "Saisie de côté en ceinturant les bras",
+"video": "https://www.youtube.com/watch?v=icw-yvfw5Fs",
+"images": [
+"images/ffjda-p-duob-1.webp"
+],
+"legendes": {
+"images/ffjda-p-duob-1.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-B3",
+"nom": "Yoko-kubi-dori",
+"fr": "Saisie du cou de côté",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duob-2.webp"
+],
+"legendes": {
+"images/ffjda-p-duob-2.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-B4",
+"nom": "Mae-kubi-dori",
+"fr": "Saisie du cou de face",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duob-3.webp"
+],
+"legendes": {
+"images/ffjda-p-duob-3.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-B5",
+"nom": "Hadaka-jime",
+"fr": "Étranglement par l'arrière",
+"video": "https://www.youtube.com/watch?v=qJMsx5J8K5Y",
+"images": [
+"images/ffjda-p-duob-4.webp",
+"images/ffjda-p-g-ushiro-jime-0.webp",
+"images/ffjda-p-g-ushiro-jime-1.webp",
+"images/ffjda-p-g-ushiro-jime-2.webp",
+"images/ffjda-p-g-ushiro-jime-3.webp",
+"images/ffjda-p-g-ushiro-jime-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duob-4.webp": "Attaque",
+"images/ffjda-p-g-ushiro-jime-0.webp": "Exemple de défense (Ushiro-jime) 1",
+"images/ffjda-p-g-ushiro-jime-1.webp": "Exemple de défense (Ushiro-jime) 2",
+"images/ffjda-p-g-ushiro-jime-2.webp": "Exemple de défense (Ushiro-jime) 3",
+"images/ffjda-p-g-ushiro-jime-3.webp": "Exemple de défense (Ushiro-jime) 4",
+"images/ffjda-p-g-ushiro-jime-4.webp": "Exemple de défense (Ushiro-jime) 5"
+}
+}
+]
+},
+{
+"id": "g-attaques-imposees-2",
+"titre": "Série C · coups (atemi)",
+"techniques": [
+{
+"id": "pl-duo-C1",
+"nom": "Jodan-oi-tsuki",
+"fr": "Coup de poing direct haut",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duoc-0.webp",
+"images/ffjda-p-g-ganmen-tsuki-0.webp",
+"images/ffjda-p-g-ganmen-tsuki-1.webp",
+"images/ffjda-p-g-ganmen-tsuki-2.webp",
+"images/ffjda-p-g-ganmen-tsuki-3.webp",
+"images/ffjda-p-g-ganmen-tsuki-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoc-0.webp": "Attaque",
+"images/ffjda-p-g-ganmen-tsuki-0.webp": "Exemple de défense (Ganmen-tsuki) 1",
+"images/ffjda-p-g-ganmen-tsuki-1.webp": "Exemple de défense (Ganmen-tsuki) 2",
+"images/ffjda-p-g-ganmen-tsuki-2.webp": "Exemple de défense (Ganmen-tsuki) 3",
+"images/ffjda-p-g-ganmen-tsuki-3.webp": "Exemple de défense (Ganmen-tsuki) 4",
+"images/ffjda-p-g-ganmen-tsuki-4.webp": "Exemple de défense (Ganmen-tsuki) 5"
+}
+},
+{
+"id": "pl-duo-C2",
+"nom": "Chudan-gyaku-tsuki",
+"fr": "Coup de poing direct au plexus",
+"video": "https://www.youtube.com/watch?v=T1lFQA92jYo",
+"images": [
+"images/ffjda-p-duoc-1.webp"
+],
+"legendes": {
+"images/ffjda-p-duoc-1.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-C3",
+"nom": "Jodan-naname-shuto",
+"fr": "Attaque oblique avec le tranchant de la main",
+"video": "https://www.youtube.com/watch?v=rrIaF9mXpiQ",
+"images": [
+"images/ffjda-p-duoc-2.webp",
+"images/ffjda-p-g-naname-uchi-0.webp",
+"images/ffjda-p-g-naname-uchi-1.webp",
+"images/ffjda-p-g-naname-uchi-2.webp",
+"images/ffjda-p-g-naname-uchi-3.webp",
+"images/ffjda-p-g-naname-uchi-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoc-2.webp": "Attaque",
+"images/ffjda-p-g-naname-uchi-0.webp": "Exemple de défense (Naname-uchi) 1",
+"images/ffjda-p-g-naname-uchi-1.webp": "Exemple de défense (Naname-uchi) 2",
+"images/ffjda-p-g-naname-uchi-2.webp": "Exemple de défense (Naname-uchi) 3",
+"images/ffjda-p-g-naname-uchi-3.webp": "Exemple de défense (Naname-uchi) 4",
+"images/ffjda-p-g-naname-uchi-4.webp": "Exemple de défense (Naname-uchi) 5"
+}
+},
+{
+"id": "pl-duo-C4",
+"nom": "Chudan-mae-geri-kekomi",
+"fr": "Coup de pied direct de face",
+"video": "https://www.youtube.com/watch?v=Z1hf3CPlwRk",
+"images": [
+"images/ffjda-p-duoc-3.webp",
+"images/ffjda-p-g-mae-geri-0.webp",
+"images/ffjda-p-g-mae-geri-1.webp",
+"images/ffjda-p-g-mae-geri-2.webp",
+"images/ffjda-p-g-mae-geri-3.webp",
+"images/ffjda-p-g-mae-geri-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoc-3.webp": "Attaque",
+"images/ffjda-p-g-mae-geri-0.webp": "Exemple de défense (Mae-geri) 1",
+"images/ffjda-p-g-mae-geri-1.webp": "Exemple de défense (Mae-geri) 2",
+"images/ffjda-p-g-mae-geri-2.webp": "Exemple de défense (Mae-geri) 3",
+"images/ffjda-p-g-mae-geri-3.webp": "Exemple de défense (Mae-geri) 4",
+"images/ffjda-p-g-mae-geri-4.webp": "Exemple de défense (Mae-geri) 5"
+}
+},
+{
+"id": "pl-duo-C5",
+"nom": "Chudan-mawashi-geri",
+"fr": "Coup de pied circulaire",
+"video": "https://www.youtube.com/watch?v=aCVXZZYAWlw",
+"images": [
+"images/ffjda-p-duoc-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duoc-4.webp": "Attaque"
+}
+}
+]
+},
+{
+"id": "g-attaques-imposees-3",
+"titre": "Série D · coups avec armes",
+"techniques": [
+{
+"id": "pl-duo-D1",
+"nom": "Naname-tsuki",
+"fr": "Piqué de haut en bas",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duod-0.webp"
+],
+"legendes": {
+"images/ffjda-p-duod-0.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-D2",
+"nom": "Chudan-tsukkomi",
+"fr": "Piqué de face",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duod-1.webp"
+],
+"legendes": {
+"images/ffjda-p-duod-1.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-D3",
+"nom": "Naname-uchi",
+"fr": "Piqué de biais en revers",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duod-2.webp"
+],
+"legendes": {
+"images/ffjda-p-duod-2.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-D4",
+"nom": "Kiri-komi",
+"fr": "Attaque de haut en bas",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duod-3.webp"
+],
+"legendes": {
+"images/ffjda-p-duod-3.webp": "Attaque"
+}
+},
+{
+"id": "pl-duo-D5",
+"nom": "Yoko-uchi",
+"fr": "Attaque oblique à la tête",
+"video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
+"images": [
+"images/ffjda-p-duod-4.webp"
+],
+"legendes": {
+"images/ffjda-p-duod-4.webp": "Attaque"
+}
+}
+]
+}
+]
+}
 ]
 }

@@ -9,6 +9,7 @@ import GuidePage from "./pages/GuidePage";
 import GradePage from "./pages/GradePage";
 import Lexique from "./pages/Lexique";
 import CodeMoral from "./pages/CodeMoral";
+import PlanchePage from "./pages/PlanchePage";
 
 export default function App() {
   const [etatMaj, setEtatMaj] = useState("");
@@ -68,6 +69,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/guide/:guideId" element={<GuidePage />} />
           <Route path="/guide/:guideId/grade/:gradeId" element={<GradePage />} />
+          <Route path="/planche/:plancheId" element={<PlanchePage />} />
           <Route path="/lexique" element={<Lexique />} />
           <Route path="/code-moral" element={<CodeMoral />} />
         </Routes>
