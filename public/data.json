@@ -10035,35 +10035,67 @@
 "codeMoral": [
 {
 "t": "L'amitié",
-"d": "C'est le plus pur des sentiments humains"
+"d": "C'est le plus pur des sentiments humains",
+"image": "images/club-moral-amitie.webp",
+"explication": "Au judo-jujitsu, on ne progresse jamais seul. À force de s'entraîner, de chuter et de se relever ensemble, des liens solides se créent, sans regarder l'âge, le grade ou l'origine de chacun.",
+"dojo": "J'accueille les nouveaux, je change de partenaire et j'aide celui qui a du mal.",
+"vie": "Je suis présent pour mes amis, dans les bons moments comme dans les difficiles."
 },
 {
 "t": "Le courage",
-"d": "C'est faire ce qui est juste"
+"d": "C'est faire ce qui est juste",
+"image": "images/club-moral-courage.webp",
+"explication": "Le courage, ce n'est pas l'absence de peur : c'est agir correctement malgré elle. Ce n'est pas non plus chercher la bagarre. Il faut parfois plus de courage pour dire non, ou pour aller chercher de l'aide.",
+"dojo": "J'ose essayer une technique difficile, je me relève après une chute et je n'abandonne pas.",
+"vie": "Je ne laisse pas quelqu'un se faire embêter : je m'interpose si je suis en sécurité, ou je préviens un adulte."
 },
 {
 "t": "La sincérité",
-"d": "C'est s'exprimer sans déguiser sa pensée"
+"d": "C'est s'exprimer sans déguiser sa pensée",
+"image": "images/club-moral-sincerite.webp",
+"explication": "Être sincère, c'est dire ce que l'on pense vraiment, avec tact et sans chercher à tromper. On peut dire une vérité difficile sans blesser.",
+"dojo": "J'attaque et je défends pour de vrai, sans tricher, et je dis quand je n'ai pas compris ou quand j'ai mal.",
+"vie": "Je reconnais mes erreurs et je ne mens pas pour éviter une remarque."
 },
 {
 "t": "L'honneur",
-"d": "C'est être fidèle à la parole donnée"
+"d": "C'est être fidèle à la parole donnée",
+"image": "images/club-moral-honneur.webp",
+"explication": "Une parole donnée est un engagement. Tenir ses promesses, même quand personne ne regarde, c'est ce qui permet aux autres de compter sur nous et d'être fier de soi.",
+"dojo": "Je respecte les règles, l'arbitre et les engagements pris envers mon club et mon professeur.",
+"vie": "Je fais ce que j'ai dit. Si je ne peux pas, je préviens."
 },
 {
 "t": "La modestie",
-"d": "C'est parler de soi-même sans orgueil"
+"d": "C'est parler de soi-même sans orgueil",
+"image": "images/club-moral-modestie.webp",
+"explication": "Être modeste, ce n'est pas se rabaisser : c'est connaître sa valeur sans se croire supérieur. Une victoire se doit aussi aux partenaires et aux professeurs, et il reste toujours à apprendre.",
+"dojo": "Je salue mon adversaire de la même façon, que j'aie gagné ou perdu, et je ne me moque pas des moins gradés.",
+"vie": "Je partage mes réussites sans me vanter et j'écoute les conseils."
 },
 {
 "t": "Le respect",
-"d": "Sans respect aucune confiance ne peut naître"
+"d": "Sans respect aucune confiance ne peut naître",
+"image": "images/club-moral-respect.webp",
+"explication": "Respecter quelqu'un, c'est reconnaître qu'il compte autant que soi. Mon partenaire me confie son corps à chaque technique : sans respect, il n'y a ni confiance, ni progrès.",
+"dojo": "Je contrôle la chute de mon partenaire, je relâche dès qu'il abandonne et je prends soin du matériel.",
+"vie": "J'écoute les autres, même quand je ne suis pas d'accord, et je respecte les différences."
 },
 {
 "t": "Le contrôle de soi",
-"d": "C'est savoir se taire lorsque monte la colère"
+"d": "C'est savoir se taire lorsque monte la colère",
+"image": "images/club-moral-controle.webp",
+"explication": "La colère peut arriver à tout le monde. La maîtriser, c'est prendre le temps de respirer avant de parler ou d'agir. Celui qui connaît des techniques dangereuses doit d'abord savoir se retenir.",
+"dojo": "Je dose ma force, surtout sur les clés et les étranglements, et je reste calme après une défaite.",
+"vie": "Quand je m'énerve, je respire, je m'éloigne et j'en reparle une fois calmé."
 },
 {
 "t": "La politesse",
-"d": "C'est le respect d'autrui"
+"d": "C'est le respect d'autrui",
+"image": "images/club-moral-politesse.webp",
+"explication": "La politesse est la première marque de respect. Le salut n'est pas une simple habitude : il dit à l'autre « merci de travailler avec moi » et « je ferai attention à toi ».",
+"dojo": "Je salue en entrant sur le tatami, au début et à la fin du cours, et avec chaque partenaire.",
+"vie": "Je dis bonjour, merci et pardon, et je laisse les autres finir de parler."
 }
 ],
 "lexique": [
