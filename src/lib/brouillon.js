@@ -7,7 +7,9 @@ const ANCIENNE_EMPREINTE = "32ce545c88241948aadccb0a71ed9b477a7f";
 // images/club-fd-164-0.webp et images/club-gm-164-0.webp sont deux versions du même dessin.
 const cleDessin = (ref) => {
   const m = /^images\/club-(?:(?:d|bb|hd|fd|gm|t|v2|judogi)-)*(.+?)(?:-b)?\.webp$/.exec(ref);
-  return m && m[1];
+  if (m) return m[1];
+  // Affiches fédérales : v-x352.webp puis v-x352-hd.webp.
+  return /^images\/(v-x\d+)(?:-hd)?\.webp$/.exec(ref)?.[1];
 };
 
 const fiches = function* (data) {
@@ -27,6 +29,7 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (!copie.planches && publiees.planches) copie.planches = structuredClone(publiees.planches);
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
+  for (const p of publiees.planches || []) (p.grandes || []).forEach((g) => enLigne.add(g.image));
   const parCle = new Map([...enLigne].map((r) => [cleDessin(r), r]).filter(([c]) => c));
   const nouvelle = (r) => (enLigne.has(r) ? r : parCle.get(cleDessin(r) ?? "") || r);
 
@@ -35,6 +38,7 @@ export function actualiserBrouillon(brouillon, publiees) {
     if (f.vignette) f.vignette = nouvelle(f.vignette);
     if (f.legendes) f.legendes = Object.fromEntries(Object.entries(f.legendes).map(([r, l]) => [nouvelle(r), l]));
   }
+  for (const p of copie.planches || []) for (const g of p.grandes || []) g.image = nouvelle(g.image);
   if (copie.adminPasswordHash?.startsWith(ANCIENNE_EMPREINTE)) copie.adminPasswordHash = publiees.adminPasswordHash;
   return copie;
 }

@@ -9372,11 +9372,11 @@
 "nom": "Nage-waza 1er Dan",
 "fr": "Planche FFJudo — techniques de projection",
 "images": [
-"images/v-x352.webp"
+"images/v-x352-hd.webp"
 ],
 "video": "https://www.youtube.com/watch?v=5BQGEP1tmWk",
 "legendes": {
-"images/v-x352.webp": "Planche FFJudo"
+"images/v-x352-hd.webp": "Planche FFJudo"
 }
 },
 {
@@ -9420,7 +9420,7 @@
 "nom": "Séries A, B, C, D",
 "fr": "Planche FFJudo — 20 attaques imposées",
 "images": [
-"images/v-x407.webp",
+"images/v-x407-hd.webp",
 "images/ffjda-p-duoa-0.webp",
 "images/ffjda-p-duoa-1.webp",
 "images/ffjda-p-duoa-2.webp",
@@ -9444,7 +9444,7 @@
 ],
 "video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
 "legendes": {
-"images/v-x407.webp": "Planche FFJudo",
+"images/v-x407-hd.webp": "Planche FFJudo",
 "images/ffjda-p-duoa-0.webp": "A1 · Katate-dori",
 "images/ffjda-p-duoa-1.webp": "A2 · Eri-dori",
 "images/ffjda-p-duoa-2.webp": "A3 · Mae-kubi-dori",
@@ -10344,7 +10344,7 @@
 {
 "id": "gr-gokyo-judo-0",
 "nom": "Techniques de projection, programme 1er dan (FFJudo)",
-"image": "images/v-x352.webp"
+"image": "images/v-x352-hd.webp"
 }
 ],
 "groupes": [
@@ -11424,7 +11424,7 @@
 {
 "id": "gr-attaques-imposees-0",
 "nom": "Les 20 attaques imposées (FFJudo)",
-"image": "images/v-x407.webp"
+"image": "images/v-x407-hd.webp"
 }
 ],
 "groupes": [
