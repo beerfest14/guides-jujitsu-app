@@ -463,10 +463,10 @@
 "nom": "Uki-goshi",
 "fr": "Hanche flottante",
 "images": [
-"images/club-fd-243-0.webp",
-"images/club-fd-243-1.webp",
-"images/club-fd-243-2.webp",
-"images/club-fd-243-3.webp",
+"images/club-gm-243-0.webp",
+"images/club-gm-243-1.webp",
+"images/club-gm-243-2.webp",
+"images/club-gm-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -474,16 +474,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-fd-243-0.webp": "Étape 1",
-"images/club-fd-243-1.webp": "Étape 2",
-"images/club-fd-243-2.webp": "Étape 3",
-"images/club-fd-243-3.webp": "Étape 4",
+"images/club-gm-243-0.webp": "Étape 1",
+"images/club-gm-243-1.webp": "Étape 2",
+"images/club-gm-243-2.webp": "Étape 3",
+"images/club-gm-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-243-2.webp"
+"vignette": "images/club-gm-243-2.webp"
 },
 {
 "id": "n22_r0y4d",
@@ -4902,10 +4902,10 @@
 "nom": "Uki-goshi",
 "fr": "",
 "images": [
-"images/club-fd-243-0.webp",
-"images/club-fd-243-1.webp",
-"images/club-fd-243-2.webp",
-"images/club-fd-243-3.webp",
+"images/club-gm-243-0.webp",
+"images/club-gm-243-1.webp",
+"images/club-gm-243-2.webp",
+"images/club-gm-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -4913,16 +4913,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-fd-243-0.webp": "Étape 1",
-"images/club-fd-243-1.webp": "Étape 2",
-"images/club-fd-243-2.webp": "Étape 3",
-"images/club-fd-243-3.webp": "Étape 4",
+"images/club-gm-243-0.webp": "Étape 1",
+"images/club-gm-243-1.webp": "Étape 2",
+"images/club-gm-243-2.webp": "Étape 3",
+"images/club-gm-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-243-2.webp"
+"vignette": "images/club-gm-243-2.webp"
 },
 {
 "id": "n285_okvdf",
@@ -5651,10 +5651,10 @@
 "nom": "Uki-goshi",
 "fr": "Tour de hanche simple",
 "images": [
-"images/club-fd-243-0.webp",
-"images/club-fd-243-1.webp",
-"images/club-fd-243-2.webp",
-"images/club-fd-243-3.webp",
+"images/club-gm-243-0.webp",
+"images/club-gm-243-1.webp",
+"images/club-gm-243-2.webp",
+"images/club-gm-243-3.webp",
 "images/ffjda-p-ph-uki-goshi.webp",
 "images/ffjda-k-nk-uki-goshi-0.webp",
 "images/ffjda-k-nk-uki-goshi-1.webp",
@@ -5662,16 +5662,16 @@
 ],
 "video": "https://www.youtube.com/watch?v=bPKwtB4lyOQ",
 "legendes": {
-"images/club-fd-243-0.webp": "Étape 1",
-"images/club-fd-243-1.webp": "Étape 2",
-"images/club-fd-243-2.webp": "Étape 3",
-"images/club-fd-243-3.webp": "Étape 4",
+"images/club-gm-243-0.webp": "Étape 1",
+"images/club-gm-243-1.webp": "Étape 2",
+"images/club-gm-243-2.webp": "Étape 3",
+"images/club-gm-243-3.webp": "Étape 4",
 "images/ffjda-p-ph-uki-goshi.webp": "Photo : position clé",
 "images/ffjda-k-nk-uki-goshi-0.webp": "Nage-no-kata 1",
 "images/ffjda-k-nk-uki-goshi-1.webp": "Nage-no-kata 2",
 "images/ffjda-k-nk-uki-goshi-2.webp": "Nage-no-kata 3"
 },
-"vignette": "images/club-fd-243-2.webp"
+"vignette": "images/club-gm-243-2.webp"
 }
 ]
 },
