@@ -19,6 +19,12 @@ export const SECURITE = {
   coup: "Contrôle tes coups : à l'entraînement, arrête-toi avant le contact, sauf consigne de ton professeur.",
 };
 
+// Règlement France Judo : les clés et les étranglements sont interdits en U14.
+export const INTERDIT_U14 = {
+  cle: "Les clés sont interdites en compétition U14 (règlement France Judo).",
+  etranglement: "Les étranglements sont interdits en compétition U14 (règlement France Judo).",
+};
+
 const GENRES = { cles: "cle", etranglements: "etranglement", atemi: "coup", blocages: "blocage" };
 
 // Dans le Goshin-jutsu et les attaques imposées, la fiche montre une défense :
