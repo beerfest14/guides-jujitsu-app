@@ -3,9 +3,9 @@ import Modal from "./Modal";
 import ImageZoom from "./ImageZoom";
 import LecteurVideo from "./LecteurVideo";
 import GeminiModal from "./GeminiModal";
-import Principes from "./Principes";
+import Explication from "./Explication";
 import { useDonnees } from "../context/DataContext";
-import { clePrincipes } from "../lib/principes";
+import { trouverExplication } from "../lib/explications";
 import { estDessin } from "../lib/gemini";
 import { NAVY } from "../lib/constants";
 
@@ -31,7 +31,7 @@ export default function ItemModal({ item, onClose }) {
           </div>
           <button onClick={onClose} className="text-gray-400 hover:text-gray-700 text-2xl leading-none px-2" aria-label="Fermer">×</button>
         </div>
-        {data.principes?.[clePrincipes(item.nom)] && images.length > 0 && (
+        {trouverExplication(data, item) && images.length > 0 && (
           <button onClick={() => document.getElementById("comment-faire")?.scrollIntoView({ behavior: "smooth" })} className="mt-3 mr-2 min-h-11 px-4 rounded-full text-sm font-bold text-white" style={{ background: NAVY }}>Comment faire ↓</button>
         )}
         {admin && item.images?.some(estDessin) && (
@@ -54,7 +54,7 @@ export default function ItemModal({ item, onClose }) {
         ) : (
           <p className="mt-4 text-sm text-gray-500 italic">Pas encore de photo pour cette technique.</p>
         )}
-        <Principes nom={item.nom} id="comment-faire" />
+        <Explication item={item} id="comment-faire" />
         {item.video && <LecteurVideo url={item.video} titre={item.nom} apercu={images.length < 3} />}
       </div>
       {indexZoom !== null && (
