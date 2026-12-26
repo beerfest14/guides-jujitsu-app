@@ -36,6 +36,8 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (!copie.planches && publiees.planches) copie.planches = structuredClone(publiees.planches);
   // Le code moral n'était pas modifiable avant l'ajout des explications.
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
+  // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
+  if (publiees.principes) copie.principes = { ...structuredClone(publiees.principes), ...copie.principes };
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
   for (const p of publiees.planches || []) (p.grandes || []).forEach((g) => enLigne.add(g.image));

@@ -11814,5 +11814,543 @@
 }
 ]
 }
-]
+],
+"principes": {
+"deashibarai": {
+"kuzushi": "Uke avance le pied droit. Tire sa manche vers le bas et vers toi au moment où son poids arrive sur ce pied, sans l'avoir encore posé.",
+"tsukuri": "Reste droit, la hanche engagée. Place la plante de ton pied gauche contre le bas de sa cheville, côté extérieur, petit orteil près du tapis.",
+"kake": "Balaie dans le sens où son pied avançait, pendant que ta main de manche tire vers le bas, comme un volant qu'on tourne. Uke tombe sur le côté.",
+"conseil": "Tout est dans le bon moment : trop tôt, le pied n'est pas chargé ; trop tard, il est planté au sol. Balaie, ne donne pas un coup de pied."
+},
+"hizaguruma": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, pour amener son poids sur cette jambe.",
+"tsukuri": "Recule le pied droit en tournant le corps. Pose la plante de ton pied gauche sur le côté de son genou droit, jambe tendue.",
+"kake": "Tourne les épaules et tire avec les deux bras comme sur un grand volant. Uke passe par-dessus ton pied, qui sert d'axe.",
+"conseil": "Le pied bloque, il ne frappe pas et n'appuie jamais de face sur le genou. Garde le ventre en avant, ne te plie pas en deux."
+},
+"sasaetsurikomiashi": {
+"kuzushi": "Soulève et tire uke vers l'avant, dans le coin de son pied droit, pour qu'il monte sur la pointe des pieds.",
+"tsukuri": "Pose ton pied droit légèrement tourné devant lui. Place la plante de ton pied gauche sur le bas de son tibia droit, juste au-dessus de la cheville.",
+"kake": "Bascule le buste en arrière en tournant les épaules et continue la traction. Son pied bloqué ne peut plus avancer : il tombe devant toi.",
+"conseil": "C'est la traction des bras qui projette. Si tu tires avec le pied, tu perds ton propre équilibre."
+},
+"osotogari": {
+"kuzushi": "Tire la manche vers toi et vers le bas, pousse avec la main du revers. Le poids d'uke part sur son talon droit, en arrière.",
+"tsukuri": "Avance le pied gauche à côté de son pied droit, buste contre buste. Lance ta jambe droite devant toi, sans t'éloigner de lui.",
+"kake": "Fauche l'arrière de sa jambe droite avec l'arrière de la tienne, pendant que ton buste s'incline vers l'avant. Uke tombe sur le dos.",
+"conseil": "Garde le contact du buste : si uke n'est pas déséquilibré vers l'arrière, il peut te contrer. Retiens sa manche pour protéger sa tête."
+},
+"osotootoshi": {
+"kuzushi": "Pousse et tire uke vers l'arrière, dans le coin de son talon droit, comme pour O-soto-gari.",
+"tsukuri": "Avance le pied gauche près de son pied droit, puis passe ta jambe droite derrière sa jambe et pose le pied au sol.",
+"kake": "Ta jambe reste posée et sert de barrage. Fléchis et tire les bras vers le bas : uke bascule en arrière par-dessus ta jambe.",
+"conseil": "Ici on ne fauche pas : on bloque et on fait tomber. Plie le genou d'appui pour descendre avec uke."
+},
+"ouchigari": {
+"kuzushi": "Pousse uke vers l'arrière, dans le coin de son talon gauche, pour charger sa jambe gauche.",
+"tsukuri": "Avance entre ses jambes, buste contre buste. Glisse ta jambe droite à l'intérieur de sa jambe gauche, derrière le genou.",
+"kake": "Fauche en dessinant un arc de cercle au ras du tapis, tout en poussant avec le buste et les mains. Uke tombe en arrière.",
+"conseil": "Les orteils restent près du sol. Tourne la tête vers le côté fauché et avance avec tout le corps."
+},
+"kosotogari": {
+"kuzushi": "Tire la manche vers le bas et pousse le revers vers l'arrière pour amener le poids d'uke sur son talon droit.",
+"tsukuri": "Place-toi légèrement sur son côté droit. Pose la plante de ton pied gauche derrière son talon, par l'extérieur.",
+"kake": "Fauche son talon dans la direction de ses orteils, en tirant la manche vers le bas. Uke s'assoit en arrière.",
+"conseil": "Garde le ventre en avant et fauche au ras du tapis. Le bon moment est quand uke pose son poids sur le talon."
+},
+"kouchigari": {
+"kuzushi": "Pousse uke vers l'arrière, dans le coin de son talon droit, quand il avance ou écarte le pied droit.",
+"tsukuri": "Avance entre ses jambes. Place la plante de ton pied droit derrière son talon droit, par l'intérieur.",
+"kake": "Fauche son pied dans la direction de ses orteils pendant que tes mains et ton buste le poussent vers l'arrière.",
+"conseil": "Fauche avec la plante du pied, petit orteil au sol. Avance le corps en même temps, sinon uke retire son pied."
+},
+"kosotogake": {
+"kuzushi": "Serre uke contre toi et pousse-le vers l'arrière, tout son poids sur un seul talon.",
+"tsukuri": "Colle ton buste au sien. Passe ta jambe gauche à l'extérieur et accroche l'arrière de sa jambe droite avec le mollet ou le talon.",
+"kake": "Bloque cette jambe et avance le buste. Son pied ne peut plus reculer, il tombe en arrière.",
+"conseil": "On accroche une jambe déjà chargée, alors que Ko-soto-gari fauche au moment de l'appui. Contrôle ta chute pour ne pas écraser uke."
+},
+"okuriashibarai": {
+"kuzushi": "Déplace-toi de côté avec uke. Soulève-le légèrement avec les deux mains au moment où ses pieds se rapprochent.",
+"tsukuri": "Suis son rythme, corps droit. Place la plante de ton pied contre l'extérieur de sa cheville, celle qui rejoint l'autre.",
+"kake": "Balaie ce pied vers l'autre, dans le sens du déplacement, pendant que tes mains décrivent un arc de cercle. Ses deux pieds partent ensemble.",
+"conseil": "Accompagne le mouvement d'uke au lieu de t'y opposer. Balaie du bassin, jambe tendue."
+},
+"uchimata": {
+"kuzushi": "Tire uke vers l'avant et vers le haut pour qu'il monte sur la pointe des pieds.",
+"tsukuri": "Pivote devant lui, le dos contre son buste. Fléchis la jambe d'appui et place-la entre ses pieds.",
+"kake": "Lance l'autre jambe vers l'arrière et vers le haut, entre ses cuisses, et tourne les épaules. Uke passe par-dessus ta hanche.",
+"conseil": "Soulève avec l'arrière de la cuisse, à l'intérieur de la sienne. Regarde du côté de la projection et ne plonge jamais la tête vers le sol."
+},
+"ashiguruma": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, son poids sur cette jambe.",
+"tsukuri": "Pivote devant lui en gardant un peu d'espace. Tends ta jambe droite en travers de sa jambe droite, à hauteur du genou ou juste en dessous.",
+"kake": "Tourne les épaules et tire en grand cercle. Uke roule par-dessus ta jambe tendue, qui reste fixe.",
+"conseil": "Ta jambe est un axe : elle ne balaie pas. Ce sont les bras et la rotation du buste qui projettent."
+},
+"oguruma": {
+"kuzushi": "Soulève et tire uke vers l'avant, dans le coin de son pied droit, jusqu'à ce qu'il soit sur la pointe des pieds.",
+"tsukuri": "Pivote devant lui et tends ta jambe droite en travers de ses deux cuisses, plus haut que pour Ashi-guruma.",
+"kake": "Relève légèrement la jambe et tourne fortement les épaules. Uke fait une grande roue par-dessus ta cuisse.",
+"conseil": "Garde la jambe d'appui solide et souple. La jambe tendue se place haut, sous la ceinture d'uke."
+},
+"osotoguruma": {
+"kuzushi": "Tire et pousse uke fortement vers l'arrière, tout son poids sur les talons.",
+"tsukuri": "Avance le pied gauche près de son pied droit, comme pour O-soto-gari. Tends ta jambe droite derrière ses deux jambes.",
+"kake": "Incline le buste vers l'avant et tourne. Uke bascule en arrière par-dessus ta jambe, les deux pieds en l'air.",
+"conseil": "La jambe passe derrière les deux jambes d'uke, pas une seule. La chute est haute : retiens sa manche."
+},
+"haraitsurikomiashi": {
+"kuzushi": "Uke recule un pied. Tire-le et soulève-le vers l'avant avant que ce pied ne prenne le poids.",
+"tsukuri": "Avance ta jambe d'appui et engage le bassin. Place la plante de l'autre pied sur le bas de son tibia, au-dessus de la cheville.",
+"kake": "Balaie sa jambe vers l'arrière pendant que tes bras tirent en cercle vers l'avant. Uke tombe devant toi.",
+"conseil": "Sasae-tsurikomi-ashi bloque un pied qui avance ; ici, on balaie un pied qui recule."
+},
+"ukigoshi": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, et rapproche-le de toi.",
+"tsukuri": "Passe ton bras droit autour de sa taille. Place ta hanche contre son ventre, sans entrer à fond et sans te plier.",
+"kake": "Tourne vivement le buste en gardant uke collé à toi. Il est entraîné autour de ta hanche.",
+"conseil": "C'est la rotation qui projette, pas le soulèvement. Garde le buste droit : c'est ce qui la distingue d'O-goshi."
+},
+"ogoshi": {
+"kuzushi": "Tire la manche vers l'avant et rapproche uke de toi pour qu'il monte sur la pointe des pieds.",
+"tsukuri": "Pivote devant lui et passe le bras droit autour de sa taille. Fléchis les genoux, ta ceinture plus basse que la sienne, le dos collé à lui.",
+"kake": "Tends les jambes pour le soulever, tire la manche et tourne les épaules. Uke bascule par-dessus tes hanches.",
+"conseil": "Entre assez profond : tes hanches doivent dépasser du côté de la projection. La force vient des jambes, pas du dos."
+},
+"tsurigoshi": {
+"kuzushi": "Attrape la ceinture d'uke dans son dos et soulève-le vers l'avant, contre toi.",
+"tsukuri": "Pivote devant lui, genoux fléchis, hanches plus basses que les siennes, sans lâcher la ceinture.",
+"kake": "Tends les jambes, tire sur la ceinture et sur la manche, puis tourne. Uke bascule par-dessus tes hanches.",
+"conseil": "Même entrée qu'O-goshi, mais la main tient la ceinture. Elle peut passer sous le bras d'uke (petite forme) ou par-dessus (grande forme)."
+},
+"koshiguruma": {
+"kuzushi": "Tire uke vers l'avant pour amener son poids sur la pointe des pieds.",
+"tsukuri": "Passe ton bras droit autour de sa nuque. Pivote et entre les hanches profondément, en travers de son corps.",
+"kake": "Tire la manche et tourne le buste. Uke roule par-dessus tes hanches comme autour d'un axe.",
+"conseil": "Tiens la nuque sans l'étrangler ni la tordre. Les hanches dépassent largement du côté de la projection."
+},
+"kubinage": {
+"kuzushi": "Tire la manche d'uke vers l'avant pour lui faire charger sa jambe avant.",
+"tsukuri": "Entoure son cou avec le bras, pivote et colle ta hanche contre lui, genoux fléchis.",
+"kake": "Tire la manche vers le bas, incline le buste et tourne. Uke passe devant toi et tombe sur le dos.",
+"conseil": "Le bras guide, il ne serre pas : ne tire jamais sur la nuque. Accompagne la chute jusqu'au sol."
+},
+"tsurikomigoshi": {
+"kuzushi": "Soulève uke vers l'avant : la main du revers monte, comme pour le hisser, et la main de manche tire à l'horizontale.",
+"tsukuri": "Pivote et fléchis beaucoup les genoux. Tes hanches se placent très bas, à hauteur de ses cuisses.",
+"kake": "Tends les jambes en gardant la main du revers haute, puis tire vers le bas en tournant. Uke bascule par-dessus tes reins.",
+"conseil": "Descends plus bas que pour O-goshi et garde le buste droit. Si le coude s'écrase, uke ne monte pas."
+},
+"sodetsurikomigoshi": {
+"kuzushi": "Tiens les deux manches d'uke. Lève un de ses bras bien haut et tire l'autre vers l'avant.",
+"tsukuri": "Pivote sous le bras levé, genoux fléchis, hanches basses contre ses cuisses.",
+"kake": "Tends les jambes et tire les deux manches en cercle vers le bas. Uke passe par-dessus tes hanches.",
+"conseil": "Uke a les deux bras pris et chute plus difficilement : garde une manche et accompagne-le jusqu'au sol."
+},
+"haraigoshi": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, son buste contre le tien.",
+"tsukuri": "Pivote sur la jambe gauche et place ta hanche contre son ventre. Ta jambe droite se tend devant les siennes.",
+"kake": "Balaie ses jambes vers l'arrière avec ta cuisse, pendant que tes bras et tes épaules tournent. Uke passe par-dessus ta hanche.",
+"conseil": "Le contact du buste passe avant le balayage. Garde la jambe d'appui légèrement fléchie."
+},
+"hanegoshi": {
+"kuzushi": "Tire uke vers l'avant et vers le haut, bien serré contre ton buste.",
+"tsukuri": "Pivote, hanche contre son ventre. Plie ta jambe droite et place-la contre l'intérieur de ses jambes, genou vers l'extérieur.",
+"kake": "Pousse sur ta jambe d'appui et fais remonter hanche et jambe pliée d'un seul coup. Uke est percuté vers le haut, puis tourne.",
+"conseil": "La jambe pliée et la hanche montent ensemble, comme un ressort. Sans contact du buste, l'effet disparaît."
+},
+"utsurigoshi": {
+"kuzushi": "Uke attaque avec la hanche. Bloque en fléchissant les genoux, serre-le par la taille et soulève-le.",
+"tsukuri": "Pendant qu'il est en l'air, balance ses jambes sur le côté et glisse ta hanche devant lui.",
+"kake": "Récupère-le sur ta hanche et projette-le vers l'avant, comme avec O-goshi.",
+"conseil": "C'est un contre. La force vient des jambes et du bassin ; garde le dos droit pour le protéger."
+},
+"ushirogoshi": {
+"kuzushi": "Uke attaque avec la hanche. Bloque en abaissant ton bassin et serre-le par la taille, contre toi.",
+"tsukuri": "Fléchis les genoux, le ventre collé à son dos ou à sa hanche.",
+"kake": "Tends les jambes et pousse le bassin pour le soulever. Recule ensuite et laisse-le tomber sur le dos devant toi.",
+"conseil": "C'est un contre. Soulève avec les jambes et tiens uke pendant la descente pour qu'il chute bien à plat."
+},
+"moroteseoinage": {
+"kuzushi": "Tire uke vers l'avant et vers le haut avec les deux mains, pour le mettre sur la pointe des pieds.",
+"tsukuri": "Pivote devant lui, genoux fléchis. Garde la prise du revers et plie ton coude droit sous son aisselle droite.",
+"kake": "Tends les jambes, incline le buste et tire vers le bas. Uke passe par-dessus ton épaule.",
+"conseil": "Le coude doit bien rentrer sous l'aisselle, sinon il se tord. Garde le dos collé à uke."
+},
+"ipponseoinage": {
+"kuzushi": "Tire la manche d'uke vers l'avant et vers le haut, pour charger ses orteils.",
+"tsukuri": "Lâche le revers, pivote et passe ton bras droit sous son bras droit. Bloque-le dans le creux de ton coude, genoux fléchis.",
+"kake": "Tends les jambes, tire son bras contre ta poitrine et incline le buste. Uke passe par-dessus ton épaule.",
+"conseil": "Tes hanches sont plus basses que les siennes. Son aisselle est collée à ton épaule, sans espace."
+},
+"eriseoinage": {
+"kuzushi": "Tire uke vers l'avant avec les deux mains, dont une tient le revers du côté opposé.",
+"tsukuri": "Pivote devant lui, genoux fléchis. Garde ce revers croisé et place ton coude sous son bras.",
+"kake": "Tends les jambes et tire les deux mains vers le bas. Uke est chargé sur ton dos, puis passe par-dessus ton épaule.",
+"conseil": "Le revers croisé forme une boucle serrée : contrôle bien la descente pour ne pas serrer le cou."
+},
+"seoiotoshi": {
+"kuzushi": "Tire uke vers l'avant, bien sur la pointe des pieds, comme pour Seoi-nage.",
+"tsukuri": "Pivote et place ton épaule sous son aisselle, puis descends vivement un genou au sol devant ses pieds.",
+"kake": "Tire les bras vers le bas et vers l'avant. Uke, qui n'a plus d'appui, passe par-dessus ton épaule.",
+"conseil": "Pose le genou en douceur, sans te laisser tomber dessus. Garde la tête droite et retiens la manche."
+},
+"eriotoshi": {
+"kuzushi": "Tire uke vers l'avant par le revers pour rompre sa posture et charger ses orteils.",
+"tsukuri": "Tourne-toi devant lui et descends sur un genou, en gardant la prise du revers bien serrée contre toi.",
+"kake": "Tire le revers en cercle vers le bas. Uke bascule par-dessus ton corps et tombe devant toi.",
+"conseil": "La main du revers reste près de ta poitrine. Tire le tissu, pas le cou."
+},
+"taiotoshi": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, en tournant.",
+"tsukuri": "Pivote devant lui sans coller la hanche. Pose ton pied droit devant son pied droit, jambe en barrage, genou légèrement fléchi.",
+"kake": "Tourne les bras comme un volant : la manche tire, la main du revers pousse. Uke trébuche par-dessus ta jambe.",
+"conseil": "Ce sont les bras qui projettent. Garde ton genou souple et tourné vers le sol, et ne le place pas contre celui d'uke."
+},
+"ukiotoshi": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, au moment où il avance.",
+"tsukuri": "Recule un grand pas et pose le genou gauche au sol, l'autre pied devant, sans toucher uke avec la hanche ni la jambe.",
+"kake": "Tire avec les deux mains en cercle vers le bas et sur ton côté. Uke, lancé dans son propre élan, fait une roue.",
+"conseil": "Seuls les bras et le déplacement agissent : tout dépend de l'avancée d'uke et du bon moment."
+},
+"sumiotoshi": {
+"kuzushi": "Pousse uke vers l'arrière, dans le coin de son talon droit, au moment où son poids arrive sur ce pied.",
+"tsukuri": "Avance le pied gauche à l'extérieur de son pied droit, buste droit, sans contact de jambe ni de hanche.",
+"kake": "Tire la manche vers le bas et pousse le revers dans la même direction, avec tout le corps. Uke tombe en arrière sur le côté.",
+"conseil": "C'est l'opposé d'Uki-otoshi : même idée, mais vers l'arrière. Avance ton corps, ne pousse pas qu'avec les bras."
+},
+"kataguruma": {
+"kuzushi": "Tire la manche d'uke vers l'avant et vers le haut, dans le coin de son pied droit.",
+"tsukuri": "Fléchis les genoux et glisse la tête sous son bras. Passe ton bras droit entre ses jambes et charge-le sur tes épaules.",
+"kake": "Redresse-toi avec les jambes, puis tire la manche vers le bas : uke roule par-dessus tes épaules et tombe devant toi.",
+"conseil": "Dos droit, soulève avec les jambes. Technique haute, à travailler seulement avec un uke qui sait bien chuter."
+},
+"sukuinage": {
+"kuzushi": "Casse l'équilibre d'uke vers l'arrière en te rapprochant de lui.",
+"tsukuri": "Place une jambe derrière lui et fléchis les genoux. Passe tes bras autour de ses jambes, à hauteur des cuisses.",
+"kake": "Tends les jambes et soulève-le comme avec une grande cuillère, puis fais-le basculer sur le dos.",
+"conseil": "Soulève avec les jambes et garde uke contre toi. Contrôle la descente : uke tombe droit vers l'arrière."
+},
+"teguruma": {
+"kuzushi": "Uke attaque ou se rapproche. Absorbe son mouvement en fléchissant et ramène-le contre toi.",
+"tsukuri": "Passe un bras entre ses jambes et saisis l'arrière de sa cuisse, l'autre main tient le haut du corps.",
+"kake": "Soulève-le avec les jambes et fais-le tourner devant toi comme une roue : les jambes montent, les épaules descendent.",
+"conseil": "Souvent utilisée en contre. Tire le haut du corps vers le bas pour qu'uke tourne et tombe sur le dos, jamais sur la tête."
+},
+"morotegari": {
+"kuzushi": "Attire l'attention d'uke vers le haut ou profite de son avancée, puis pousse son buste vers l'arrière.",
+"tsukuri": "Abaisse-toi en pliant les genoux, l'épaule contre son ventre, le dos droit. Entoure ses deux jambes derrière les genoux.",
+"kake": "Tire ses jambes vers toi et avance avec l'épaule. Uke tombe sur le dos.",
+"conseil": "Place la tête sur le côté, jamais baissée devant. Uke doit rentrer le menton."
+},
+"kuchikitaoshi": {
+"kuzushi": "Pousse le haut du corps d'uke vers l'arrière, dans le coin d'un de ses talons.",
+"tsukuri": "Fléchis les genoux et attrape cette jambe avec une main, derrière le genou ou plus bas.",
+"kake": "Tire la jambe vers toi et pousse avec l'autre main. Uke tombe en arrière, comme un arbre mort qu'on renverse.",
+"conseil": "Avance pendant la poussée. Garde le dos droit et la tête relevée."
+},
+"kibisugaeshi": {
+"kuzushi": "Pousse uke vers l'arrière pour que tout son poids passe sur un talon.",
+"tsukuri": "Accroupis-toi près de lui et attrape ce talon avec la main, par l'arrière.",
+"kake": "Tire ou soulève le talon pendant que l'autre main ou l'épaule pousse. Uke tombe sur le dos.",
+"conseil": "La main fait le travail du pied dans Ko-uchi-gari ou Ko-soto-gari. Agis quand le talon est chargé."
+},
+"tomoenage": {
+"kuzushi": "Pousse uke, attends qu'il résiste, puis tire-le vers l'avant et vers le haut.",
+"tsukuri": "Glisse un pied entre les siens et assieds-toi tout près de tes talons. Pose l'autre pied sur le bas de son ventre, jambe pliée.",
+"kake": "Roule sur le dos, tends la jambe et tire les bras au-dessus de ta tête. Uke passe par-dessus toi.",
+"conseil": "Assieds-toi sous uke, pas loin de lui. Pose le pied à plat, sans frapper, à hauteur de la ceinture."
+},
+"yokotomoenage": {
+"kuzushi": "Tire uke vers l'avant et sur le côté, pour charger ses orteils.",
+"tsukuri": "Laisse-toi glisser sur le côté, presque en travers devant lui. Pose un pied sur le bas de son ventre ou à la hanche.",
+"kake": "Tends la jambe et tire les bras en tournant. Uke passe par-dessus toi, en diagonale.",
+"conseil": "Descends de côté et bien sous lui. Garde les deux prises pour guider sa chute."
+},
+"sumigaeshi": {
+"kuzushi": "Amène uke à se pencher vers l'avant, son poids dans un coin avant.",
+"tsukuri": "Glisse un pied entre les siens et assieds-toi près de ton talon. Place le dessus de l'autre pied sous sa cuisse, par l'intérieur.",
+"kake": "Roule sur le dos, soulève sa cuisse avec le pied et tire les bras. Uke passe par-dessus ton épaule.",
+"conseil": "Efficace quand uke est penché ou en garde basse. Reste collé à lui jusqu'à la fin."
+},
+"uranage": {
+"kuzushi": "Uke attaque ou avance. Serre-le fort par la taille, une main dans le dos, l'autre sur le ventre.",
+"tsukuri": "Fléchis les genoux, bassin plus bas que le sien, buste collé.",
+"kake": "Tends les jambes, pousse le bassin et cambre-toi vers l'arrière. Uke passe par-dessus toi pendant que tu tombes sur le dos.",
+"conseil": "Technique puissante : tourne légèrement à la fin pour ne pas tomber sur la tête. Réservée aux pratiquants qui chutent bien."
+},
+"taniotoshi": {
+"kuzushi": "Tire uke vers l'arrière, dans le coin de son talon droit, en le gardant contre toi.",
+"tsukuri": "Place-toi sur son côté. Allonge ta jambe gauche au sol derrière ses deux talons.",
+"kake": "Laisse-toi tomber en arrière et sur le côté en tirant. Uke bascule par-dessus ta jambe et tombe sur le dos.",
+"conseil": "Glisse la jambe derrière les talons, au ras du sol. Ne t'assieds jamais sur le côté de son genou : risque de blessure grave."
+},
+"yokootoshi": {
+"kuzushi": "Tire uke sur son côté droit pour amener son poids sur le bord extérieur de ce pied.",
+"tsukuri": "Allonge ta jambe gauche au sol, à l'extérieur de son pied droit, comme un barrage.",
+"kake": "Laisse-toi tomber sur le côté gauche en tirant les bras en cercle. Uke bascule par-dessus ta jambe.",
+"conseil": "Tombe à côté d'uke et non devant lui. Ta jambe reste basse et tendue."
+},
+"ukiwaza": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, au moment où il avance.",
+"tsukuri": "Allonge ta jambe gauche sur le côté, devant l'extérieur de son pied droit, pour lui barrer la route.",
+"kake": "Laisse-toi tomber sur le côté en tirant les bras en grand cercle. Uke fait une roue par-dessus ton épaule gauche.",
+"conseil": "Utilise l'élan d'uke : la projection part vers l'avant, alors qu'elle part sur le côté dans Yoko-otoshi."
+},
+"yokowakare": {
+"kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, quand il pousse ou avance.",
+"tsukuri": "Laisse-toi tomber sur le dos ou le côté, en travers devant ses pieds, les jambes allongées.",
+"kake": "Tire les bras en cercle par-dessus toi. Uke bute sur ton corps et roule devant.",
+"conseil": "Tombe près de ses pieds. C'est ton corps allongé qui fait obstacle, pas une jambe seule."
+},
+"yokoguruma": {
+"kuzushi": "Uke attaque ou se penche. Suis son mouvement et serre-le par la taille.",
+"tsukuri": "Glisse une jambe entre les siennes en tournant, ton buste collé au sien.",
+"kake": "Laisse-toi tomber sur le côté en tirant uke avec toi. Il roule par-dessus ton corps comme une roue.",
+"conseil": "Souvent utilisée en contre, à la suite d'un Ura-nage bloqué. Garde la rotation continue."
+},
+"yokogake": {
+"kuzushi": "Tire uke sur son côté droit, vers l'avant, pour charger le petit orteil de ce pied.",
+"tsukuri": "Rapproche-toi et place la plante de ton pied gauche contre l'extérieur de sa cheville droite.",
+"kake": "Pousse son pied vers l'intérieur et laisse-toi tomber sur le côté en tirant la manche. Uke tombe à côté de toi.",
+"conseil": "Vous tombez ensemble : lâche assez tôt la pression pour qu'il chute bien sur le côté."
+},
+"sotomakikomi": {
+"kuzushi": "Tire la manche d'uke vers l'avant, dans le coin de son pied droit, bras bien tendu.",
+"tsukuri": "Lâche le revers et pivote. Passe ton bras droit par-dessus son bras droit et serre-le sous ton aisselle.",
+"kake": "Continue à tourner et enroule uke autour de toi en te laissant tomber. Il passe par-dessus ton dos.",
+"conseil": "Tombe à côté de lui, sans lui écraser les côtes avec tout ton poids. Tire sa manche jusqu'au bout."
+},
+"hanemakikomi": {
+"kuzushi": "Tire uke vers l'avant et vers le haut, comme pour Hane-goshi.",
+"tsukuri": "Place ta hanche et ta jambe pliée contre lui. Lâche le revers et passe ton bras droit par-dessus son bras droit.",
+"kake": "Fais remonter la jambe et la hanche, puis enroule-toi en te laissant tomber. Uke est entraîné dans la rotation.",
+"conseil": "C'est la suite d'un Hane-goshi qui manque de force. Contrôle ta chute pour ne pas tomber sur uke."
+},
+"iriminage": {
+"kuzushi": "Sors de l'axe de l'attaque et entre derrière uke. Guide sa tête ou son col vers ton épaule pour rompre sa posture.",
+"tsukuri": "Place-toi dans son dos, tout près, hanches basses, et accompagne sa rotation.",
+"kake": "Quand il se redresse, avance et enroule ton bras devant son buste, vers le haut puis vers le bas. Uke tombe en arrière.",
+"conseil": "Avance tout le corps sous son centre de gravité. Ne frappe pas la gorge et n'appuie pas dessus : guide."
+},
+"shihonage": {
+"kuzushi": "Prends le poignet d'uke avec les deux mains et étends son bras devant toi pour l'amener sur la pointe des pieds.",
+"tsukuri": "Avance, lève son bras comme un sabre et pivote dessous. Sa main arrive derrière son épaule, coude plié.",
+"kake": "Coupe vers le bas, près de son épaule. Uke tombe en arrière.",
+"conseil": "Garde sa main près de son épaule et ne l'écarte pas : le coude et l'épaule sont fragiles. Laisse-lui le temps de chuter."
+},
+"kaitennage": {
+"kuzushi": "Dévie l'attaque et fais baisser le buste d'uke vers l'avant.",
+"tsukuri": "Contrôle sa nuque d'une main pour garder sa tête basse. De l'autre, lève son bras tendu vers l'arrière et vers le haut.",
+"kake": "Avance d'un pas en poussant son bras vers l'avant, au-dessus de son dos. Uke part en roulade.",
+"conseil": "Pousse dans la direction de la roulade, pas vers le bas. L'épaule ne doit jamais être forcée."
+},
+"kokyunage": {
+"kuzushi": "Utilise l'élan d'uke : accompagne son attaque et prolonge-la jusqu'à ce qu'il soit penché.",
+"tsukuri": "Entre près de lui et place un bras en travers de son buste, ton corps en appui stable.",
+"kake": "Tourne et étends les bras dans un grand cercle, en soufflant. Uke est entraîné et tombe.",
+"conseil": "Pas de force ni de saisie dure : tout vient du déplacement, de la respiration et du bon moment."
+},
+"koshinage": {
+"kuzushi": "Lève le bras d'uke et tire-le vers l'avant pour l'amener sur la pointe des pieds.",
+"tsukuri": "Entre sous lui en fléchissant les genoux, tes hanches en travers des siennes, plus basses que sa ceinture.",
+"kake": "Tends légèrement les jambes et tire son bras vers le bas. Uke bascule par-dessus tes hanches.",
+"conseil": "Charge uke sur les hanches, pas sur le dos. Garde une prise pour l'aider à chuter."
+},
+"tenshinage": {
+"kuzushi": "Avance sur le côté d'uke. Une main monte vers le ciel, l'autre descend vers la terre : ses bras s'écartent et il perd sa posture.",
+"tsukuri": "Fais un pas derrière lui, la main haute près de son épaule, la main basse vers son coin arrière.",
+"kake": "Avance encore et fais descendre la main haute. Uke tombe en arrière.",
+"conseil": "Les deux mains travaillent ensemble. C'est ton avancée qui projette, pas la poussée des bras."
+},
+"udekimenage": {
+"kuzushi": "Prends le poignet d'uke et tire son bras vers l'avant, bien tendu, pour l'amener sur ses orteils.",
+"tsukuri": "Entre à côté de lui et passe ton autre bras sous le sien, au-dessus du coude, paume tournée vers l'avant.",
+"kake": "Avance en étendant ton bras. Uke est projeté vers l'avant pour protéger son coude.",
+"conseil": "Son coude est en danger : avance progressivement et lâche assez tôt pour qu'il puisse rouler."
+},
+"kotegaeshi": {
+"kuzushi": "Esquive et tire le bras d'uke vers l'avant, en tournant, pour le mettre en déséquilibre.",
+"tsukuri": "Garde son poignet près de toi. Pose le pouce au dos de sa main et replie-la vers l'extérieur, vers lui.",
+"kake": "Tourne les hanches et retourne le poignet vers le bas, à l'extérieur. Uke tombe sur le dos, puis tu le contrôles au sol.",
+"conseil": "Utilise la rotation du corps, pas la force des mains. Va lentement : uke doit pouvoir chuter avant d'avoir mal.",
+"controle": true
+},
+"kotehineri": {
+"kuzushi": "Dévie le bras d'uke et amène-le hors d'équilibre, l'épaule levée.",
+"tsukuri": "Prends sa main, doigts vers le haut, coude plié. Tords-la vers l'intérieur, dans son propre axe.",
+"kake": "Continue la torsion en avançant. Uke monte sur la pointe des pieds, puis tu le guides vers le sol.",
+"conseil": "Garde son coude plié et levé. La douleur arrive d'un coup : augmente la torsion très progressivement.",
+"controle": true
+},
+"kotemawashi": {
+"kuzushi": "Tire le bras d'uke vers l'avant et sur le côté pour rompre sa posture.",
+"tsukuri": "Prends sa main et plie son poignet, coude légèrement fléchi, petit doigt tourné vers le haut.",
+"kake": "Fais tourner la main vers son visage en descendant ton corps. Uke s'agenouille ou se penche.",
+"conseil": "Garde sa main contre toi ou bien serrée. Une petite rotation suffit : arrête dès qu'uke tape.",
+"controle": true
+},
+"tekubiosae": {
+"kuzushi": "Amène uke à plat ventre, son bras contrôlé, pour qu'il n'ait plus d'appui.",
+"tsukuri": "Garde son bras vertical, coude bloqué contre toi, et tiens sa main avec les deux tiennes.",
+"kake": "Plie son poignet en appuyant doucement vers le bas. Uke ne peut plus se relever.",
+"conseil": "Appuie avec le poids du corps, lentement. Relâche dès qu'il tape.",
+"controle": true
+},
+"udeosae": {
+"kuzushi": "Dévie le bras d'uke et tire-le vers l'avant pour lui faire baisser l'épaule.",
+"tsukuri": "Une main tient le poignet, l'autre se pose juste au-dessus du coude. Son bras reste tendu, coude vers le haut.",
+"kake": "Appuie vers le bas et avance. Uke descend jusqu'au sol, où tu bloques son bras, l'épaule plus basse que la main.",
+"conseil": "Appuie sur le bras juste au-dessus de l'articulation, pas dessus. Avance avec les hanches.",
+"controle": true
+},
+"udenobashi": {
+"kuzushi": "Amène uke au sol en gardant son bras, pour qu'il ne puisse plus s'appuyer.",
+"tsukuri": "Allonge son bras. Une main tient le poignet, l'autre contrôle au-dessus du coude.",
+"kake": "Appuie doucement pour garder le bras en extension complète.",
+"conseil": "Le coude est tendu au maximum : quelques centimètres suffisent. Relâche au premier signal.",
+"controle": true
+},
+"yubikansetsu": {
+"kuzushi": "Surprends uke et détourne son attention, puis décolle sa main de sa saisie.",
+"tsukuri": "Prends un ou plusieurs doigts, toujours au moins deux si possible, et bloque sa paume ou son poignet.",
+"kake": "Plie les doigts vers le dos de la main. Uke recule ou descend, et lâche sa prise.",
+"conseil": "Les doigts sont très fragiles : mouvement lent, jamais d'à-coup. Technique de self-défense, interdite en randori.",
+"controle": true
+},
+"yukichigae": {
+"kuzushi": "Garde la main d'uke contre ta poitrine ou ton épaule et tourne pour rompre sa posture.",
+"tsukuri": "Son bras forme un Z : poignet plié, coude fléchi. Contrôle le poignet d'une main et l'avant-bras de l'autre.",
+"kake": "Incline le buste vers lui et abaisse son coude. Uke descend sur les genoux.",
+"conseil": "Le mouvement vient du buste, pas des mains. Il est très court : arrête dès qu'uke tape.",
+"controle": true
+},
+"udegarami": {
+"kuzushi": "Contrôle uke avec le poids du corps pour qu'il ne puisse plus tourner ni ponter.",
+"tsukuri": "Plaque son poignet au sol, coude plié. Passe ton autre bras sous le sien et attrape ton propre poignet : les bras sont verrouillés.",
+"kake": "Glisse son poignet vers le bas et lève son coude. La torsion agit sur le coude et l'épaule.",
+"conseil": "Garde son poignet collé au tapis. L'épaule ne prévient pas toujours : tourne très lentement.",
+"controle": true
+},
+"udehishigijujigatame": {
+"kuzushi": "Isole un bras d'uke et contrôle son buste pour qu'il ne puisse plus se retourner.",
+"tsukuri": "Assieds-toi tout près de son épaule, une jambe sur le buste, l'autre au niveau de la tête. Serre les genoux, son pouce vers le haut.",
+"kake": "Allonge-toi, garde le poignet contre ta poitrine et lève doucement le bassin. Le coude est en extension.",
+"conseil": "Tes fesses sont collées à son épaule, sans espace. Lève le bassin lentement.",
+"controle": true
+},
+"udehishigiudegatame": {
+"kuzushi": "Attire uke vers toi ou sur le côté, son bras tendu, pour l'empêcher de le retirer.",
+"tsukuri": "Bloque son poignet contre ton épaule ou ton cou. Pose tes deux mains sur son coude, l'une sur l'autre.",
+"kake": "Ramène les mains vers toi en tournant légèrement le buste. Le coude est en extension.",
+"conseil": "Son poignet doit rester bloqué, sinon il plie le bras. Presse sans à-coup.",
+"controle": true
+},
+"udehishigiwakigatame": {
+"kuzushi": "Tire le bras d'uke vers l'avant et le bas pour lui faire perdre sa posture.",
+"tsukuri": "Tiens son poignet avec les deux mains et place ton aisselle au-dessus de son coude, bras tendu.",
+"kake": "Relève doucement le poignet pendant que ton aisselle contrôle le bras. Uke descend au sol.",
+"conseil": "Ne te laisse jamais tomber sur son bras : c'est interdit et très dangereux pour le coude.",
+"controle": true
+},
+"udehishigiharagatame": {
+"kuzushi": "Amène uke à plat ventre ou à quatre pattes et étire son bras sur le côté.",
+"tsukuri": "Tiens son poignet et place son coude contre ton ventre. Contrôle son épaule ou son cou de l'autre bras.",
+"kake": "Avance le ventre en gardant le poignet relevé. Le coude est en extension.",
+"conseil": "Avance le bassin doucement. L'épaule d'uke doit rester bloquée au sol.",
+"controle": true
+},
+"udehishigihizagatame": {
+"kuzushi": "Uke est entre tes jambes. Pousse sa hanche avec un pied et tire son bras pour l'allonger.",
+"tsukuri": "Bloque son poignet sous ton bras. Tourne-toi de côté et place ton genou sur l'arrière de son coude.",
+"kake": "Presse avec le genou vers le bas en gardant le poignet fixé. Le coude est en extension.",
+"conseil": "La jambe est puissante : appuie très progressivement.",
+"controle": true
+},
+"udehishigiashigatame": {
+"kuzushi": "Contrôle uke au sol et étends un de ses bras loin de son corps.",
+"tsukuri": "Passe ta jambe par-dessus son bras et bloque-le entre tes jambes, coude en appui sur ta cuisse.",
+"kake": "Avance le bassin ou allonge la jambe. Le bras est en extension.",
+"conseil": "Tu ne sens pas bien la pression avec la jambe : regarde uke et va lentement.",
+"controle": true
+},
+"kataashihishigi": {
+"kuzushi": "Fais tomber uke ou contrôle-le sur le dos, puis isole une de ses jambes.",
+"tsukuri": "Serre son pied sous ton aisselle, avant-bras derrière la cheville. Bloque sa jambe entre tes genoux.",
+"kake": "Cambre légèrement le buste vers l'arrière. La pression s'exerce sur la cheville.",
+"conseil": "Technique interdite en judo et réservée aux pratiquants expérimentés. Ne tords jamais le pied et relâche au premier signal.",
+"controle": true
+},
+"hizahishigi": {
+"kuzushi": "Contrôle uke au sol et isole une jambe pour qu'il ne puisse plus tourner.",
+"tsukuri": "Serre sa jambe contre toi et place ton bassin juste au-dessus de son genou.",
+"kake": "Avance doucement le bassin, jambe d'uke dans l'axe.",
+"conseil": "Technique réservée aux gradés, avec un professeur. Le genou se blesse avant de faire mal : va très lentement et ne tourne jamais.",
+"controle": true
+},
+"katajujijime": {
+"kuzushi": "Contrôle uke avec les jambes ou le poids du corps pour casser sa posture.",
+"tsukuri": "Croise les mains haut dans son col : une paume tournée vers toi, l'autre vers lui.",
+"kake": "Tire les coudes vers l'extérieur et rapproche la poitrine. Les revers serrent les côtés du cou.",
+"conseil": "Les mains doivent être hautes dans le col. Serre avec le dos et non avec les poignets.",
+"controle": true
+},
+"namijujijime": {
+"kuzushi": "Contrôle uke pour qu'il ne puisse ni se redresser, ni tourner.",
+"tsukuri": "Croise les mains haut dans son col, les deux pouces à l'intérieur, paumes tournées vers lui.",
+"kake": "Écarte les coudes et penche-toi vers lui. Les avant-bras serrent les côtés du cou.",
+"conseil": "Entre une main après l'autre, le plus loin possible. Serre progressivement.",
+"controle": true
+},
+"gyakujujijime": {
+"kuzushi": "Contrôle uke avec les jambes ou en étant à cheval, pour casser sa posture.",
+"tsukuri": "Croise les mains haut dans son col, les quatre doigts à l'intérieur, paumes tournées vers toi.",
+"kake": "Tire les coudes contre toi en approchant la poitrine. Les poignets serrent les côtés du cou.",
+"conseil": "Rapproche les coudes de ton corps au lieu de les écarter.",
+"controle": true
+},
+"hadakajime": {
+"kuzushi": "Passe dans le dos d'uke et tire-le légèrement en arrière pour qu'il perde ses appuis.",
+"tsukuri": "Passe un avant-bras autour de son cou. Joins les mains, ou bloque avec l'autre bras derrière sa tête.",
+"kake": "Rapproche ta tête de la sienne et ramène les bras vers toi, en gonflant la poitrine.",
+"conseil": "Serre les côtés du cou, sans écraser la gorge ni tordre la nuque.",
+"controle": true
+},
+"okurierijime": {
+"kuzushi": "Dans le dos d'uke, tire-le contre toi pour casser son équilibre vers l'arrière.",
+"tsukuri": "Passe une main sous son aisselle pour tendre un revers. L'autre main contourne le cou et attrape ce revers, bien haut.",
+"kake": "Tire ce revers autour du cou et l'autre vers le bas. Le col glisse et serre les côtés du cou.",
+"conseil": "Tends bien le tissu avant de serrer. Reste collé à son dos.",
+"controle": true
+},
+"katahajime": {
+"kuzushi": "Dans le dos d'uke, tire-le contre toi vers l'arrière.",
+"tsukuri": "Une main attrape le revers opposé, autour du cou. L'autre passe sous son bras, le lève et se glisse derrière sa nuque.",
+"kake": "Tire le revers et pousse la main derrière la nuque. Le bras levé empêche uke de se défendre.",
+"conseil": "Pousse la main dans la nuque sans la plier de force vers l'avant.",
+"controle": true
+},
+"katatejime": {
+"kuzushi": "Contrôle uke, à quatre pattes ou au sol, pour l'empêcher de se relever ou de tourner.",
+"tsukuri": "Une main entre haut dans le col et tient le revers. L'autre main contrôle le bras ou le corps.",
+"kake": "Déplace ton corps autour de sa tête en tirant le revers. C'est ce déplacement qui serre.",
+"conseil": "Une seule main étrangle, l'autre contrôle. Avance doucement.",
+"controle": true
+},
+"sankakujime": {
+"kuzushi": "Uke est entre tes jambes. Tire un de ses bras et sa tête vers toi pour casser sa posture.",
+"tsukuri": "Passe une jambe sur sa nuque, un bras d'uke à l'intérieur. Bloque ta cheville sous l'autre genou : tes jambes forment un triangle.",
+"kake": "Serre les genoux, tire la tête vers toi et lève le bassin. Le triangle serre le cou et l'épaule.",
+"conseil": "Pivote légèrement sur le côté pour bien fermer le triangle. Ne serre jamais sans qu'un bras d'uke soit pris dedans.",
+"controle": true
+},
+"ashigatamejime": {
+"kuzushi": "Uke est entre tes jambes. Tire sa tête et ses bras vers toi pour l'empêcher de se redresser.",
+"tsukuri": "Passe une jambe par-dessus son épaule ou sa nuque et attrape ton pied ou ton tibia, le revers bien tendu.",
+"kake": "Tire la jambe vers toi. Elle serre le col contre le cou.",
+"conseil": "La jambe est très forte : serre lentement et relâche au premier signal.",
+"controle": true
+}
+}
 }
