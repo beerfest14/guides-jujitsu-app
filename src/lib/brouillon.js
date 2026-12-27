@@ -28,6 +28,9 @@ export function empreintePlanche({ empreintes: _, ...planche }) {
   return h.toString(36);
 }
 
+// Nom sans dossier ni extension : les anciens noms gardés dans data.json ne doivent pas être téléchargés.
+const nomImage = (r) => (r || "").replace(/^images\//, "").replace(/\.webp$/, "");
+
 // Remplace dans le brouillon les dessins retirés du site par leur nouvelle version.
 // Les autres modifications de l'enseignant ne changent pas.
 export function actualiserBrouillon(brouillon, publiees) {
@@ -38,7 +41,7 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
   // Dessins du code moral remplacés sur le site : le brouillon les suit s'il avait encore l'ancien.
   for (const v of copie.codeMoral || []) {
-    const p = publiees.codeMoral?.find((x) => x.imageAvant && x.imageAvant === v.image);
+    const p = publiees.codeMoral?.find((x) => x.imageAvant && x.imageAvant === nomImage(v.image));
     if (p) Object.assign(v, { image: p.image, imageAvant: p.imageAvant });
   }
   // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
