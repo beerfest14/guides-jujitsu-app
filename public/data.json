@@ -12169,14 +12169,14 @@
 "attaque": "Aucune jambe n'attaque : uke est chargé sur le dos, par-dessus l'épaule droite."
 },
 "eriseoinage": {
-"kuzushi": "Tiens la manche et le revers du même côté d'uke. Tire-le vers l'avant avec les deux mains, sur la pointe des pieds.",
-"tsukuri": "Pivote devant lui, genoux fléchis. Garde le revers et place ton coude sous le bras dont tu tiens la manche.",
-"kake": "Tends les jambes et tire les deux mains vers le bas. Uke est chargé sur ton dos, puis passe par-dessus ton épaule.",
-"conseil": "Le revers peut serrer le cou pendant la rotation : contrôle bien la descente.",
+"kuzushi": "Pars de la saisie normale : main droite au revers gauche d'uke, main gauche à sa manche droite. Tire la manche vers l'avant et vers le haut pour le mettre sur la pointe des pieds.",
+"tsukuri": "Change ta main droite : lâche le revers gauche et saisis le revers croisé, son revers droit. Pivote devant lui, genoux fléchis, et place ton coude droit sous son aisselle droite.",
+"kake": "Tends les jambes, incline le buste et tire la manche et le revers croisé vers le bas. Uke est chargé sur ton dos, puis passe par-dessus ton épaule droite.",
+"conseil": "« Eri » veut dire revers : ici, la main droite passe du revers direct au revers croisé pendant l'entrée. Ce revers peut serrer le cou, contrôle bien la descente.",
 "position": "Dos à uke, bien collé, hanches plus basses que les siennes.",
 "deplacement": "Avance le pied droit à l'intérieur de son pied droit. Pivote et recule le pied gauche à l'intérieur de son pied gauche.",
 "appui": "Les deux jambes : fléchies à l'entrée, tendues à la projection.",
-"attaque": "Aucune jambe n'attaque : uke est chargé sur le dos, par-dessus l'épaule."
+"attaque": "Aucune jambe n'attaque : uke est chargé sur le dos, par-dessus l'épaule droite."
 },
 "seoiotoshi": {
 "kuzushi": "Tire uke vers l'avant, bien sur la pointe des pieds, comme pour Seoi-nage.",
@@ -12189,14 +12189,14 @@
 "attaque": "Aucune jambe n'attaque : c'est la descente du corps et la traction des bras."
 },
 "eriotoshi": {
-"kuzushi": "Tire uke vers l'avant par le revers pour rompre sa posture et charger ses orteils.",
-"tsukuri": "Tourne-toi devant lui et descends sur un genou, en gardant la prise du revers bien serrée contre toi.",
-"kake": "Tire le revers en cercle vers le bas. Uke bascule par-dessus ton corps et tombe devant toi.",
-"conseil": "La main du revers reste près de ta poitrine. Tire le tissu, pas le cou.",
+"kuzushi": "Pars de la saisie normale : main droite au revers gauche d'uke, main gauche à sa manche droite. Tire la manche vers l'avant pour charger ses orteils.",
+"tsukuri": "Change ta main droite : lâche le revers gauche et saisis le revers croisé, son revers droit. Pivote devant lui et descends sur le genou droit, la main droite serrée contre ta poitrine.",
+"kake": "Tire le revers croisé et la manche en cercle vers le bas. Uke bascule par-dessus ton corps et tombe devant toi.",
+"conseil": "« Eri » veut dire revers : la main droite passe du revers direct au revers croisé pendant l'entrée. Tire le tissu, pas le cou.",
 "position": "Dos à uke, tout près, buste droit.",
-"deplacement": "Avance le pied droit à l'intérieur de son pied droit. Pivote, ramène le pied gauche, puis descends sur un genou.",
-"appui": "Un genou au sol, l'autre pied à plat.",
-"attaque": "Aucune jambe n'attaque : c'est la traction du revers et la descente du corps."
+"deplacement": "Avance le pied droit à l'intérieur de son pied droit. Pivote, ramène le pied gauche à l'intérieur de son pied gauche, puis descends sur le genou droit.",
+"appui": "Le genou droit au sol, le pied gauche à plat devant.",
+"attaque": "Aucune jambe n'attaque : c'est la traction du revers croisé et la descente du corps."
 },
 "taiotoshi": {
 "kuzushi": "Tire uke vers l'avant, dans le coin de son pied droit, en tournant.",
@@ -13201,6 +13201,18 @@
 "utsurigoshi": {
 "tsukuri": "Pendant qu'il est en l'air, balance ses jambes sur le côté et glisse ta hanche devant lui.",
 "kake": "Récupère-le sur ta hanche et projette-le vers l'avant, comme avec O-goshi."
+},
+"eriseoinage": {
+"kuzushi": "Tiens la manche et le revers du même côté d'uke. Tire-le vers l'avant avec les deux mains, sur la pointe des pieds.",
+"tsukuri": "Pivote devant lui, genoux fléchis. Garde le revers et place ton coude sous le bras dont tu tiens la manche.",
+"kake": "Tends les jambes et tire les deux mains vers le bas. Uke est chargé sur ton dos, puis passe par-dessus ton épaule.",
+"conseil": "Le revers peut serrer le cou pendant la rotation : contrôle bien la descente."
+},
+"eriotoshi": {
+"kuzushi": "Tire uke vers l'avant par le revers pour rompre sa posture et charger ses orteils.",
+"tsukuri": "Tourne-toi devant lui et descends sur un genou, en gardant la prise du revers bien serrée contre toi.",
+"kake": "Tire le revers en cercle vers le bas. Uke bascule par-dessus ton corps et tombe devant toi.",
+"conseil": "La main du revers reste près de ta poitrine. Tire le tissu, pas le cou."
 },
 "sukuinage": {
 "tsukuri": "Place une jambe derrière lui et fléchis les genoux. Passe tes bras autour de ses jambes, à hauteur des cuisses."

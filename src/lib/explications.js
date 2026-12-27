@@ -32,7 +32,7 @@ const SUTEMI = [
   "tomoenage", "yokotomoenage", "sumigaeshi", "uranage", "taniotoshi", "yokootoshi", "ukiwaza",
   "yokowakare", "yokoguruma", "yokogake", "sotomakikomi", "hanemakikomi",
 ];
-const GENOU_AU_SOL = ["seoiotoshi", "ukiotoshi"];
+const GENOU_AU_SOL = ["seoiotoshi", "eriotoshi", "ukiotoshi"];
 // Coups qui visent toujours les jambes : la règle sur la tête ne les concerne pas.
 const COUPS_BAS = ["fumikomigeri", "gedangeri", "omawashibarai", "uramawashibarai"];
 
