@@ -1440,7 +1440,8 @@
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "legendes": {
 "images/ffjda-p-duoa-0.webp": "L'attaque"
-}
+},
+"defense": "duo-A1"
 },
 {
 "id": "n80_0wwba",
@@ -1462,7 +1463,8 @@
 "images/ffjda-p-g-hidari-eri-dori-2.webp": "Exemple de défense (Hidari-eri-dori) 3",
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Exemple de défense (Hidari-eri-dori) 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Exemple de défense (Hidari-eri-dori) 5"
-}
+},
+"defense": "duo-A2"
 },
 {
 "id": "n81_0cdhh",
@@ -1474,7 +1476,8 @@
 "video": "https://www.youtube.com/watch?v=LYRGJI0Oi9M",
 "legendes": {
 "images/ffjda-p-duoa-2.webp": "L'attaque"
-}
+},
+"defense": "duo-A3"
 }
 ]
 }
@@ -2283,7 +2286,8 @@
 "video": "https://www.youtube.com/watch?v=cioIwC-sYnM",
 "legendes": {
 "images/ffjda-p-duoa-3.webp": "L'attaque"
-}
+},
+"defense": "duo-A4"
 },
 {
 "id": "n131_mv1ns",
@@ -2295,7 +2299,8 @@
 "video": "https://www.youtube.com/watch?v=6Fh18fCH1bY",
 "legendes": {
 "images/ffjda-p-duoa-4.webp": "L'attaque"
-}
+},
+"defense": "duo-A5"
 },
 {
 "id": "n132_34gzj",
@@ -2307,7 +2312,8 @@
 "video": "https://www.youtube.com/watch?v=W8tFaPq8ryQ",
 "legendes": {
 "images/ffjda-p-duob-0.webp": "L'attaque"
-}
+},
+"defense": "duo-B1"
 }
 ]
 }
@@ -3186,7 +3192,8 @@
 "video": "https://www.youtube.com/watch?v=icw-yvfw5Fs",
 "legendes": {
 "images/ffjda-p-duob-1.webp": "L'attaque"
-}
+},
+"defense": "duo-B2"
 },
 {
 "id": "n186_q39vj",
@@ -3198,7 +3205,8 @@
 "video": "https://www.youtube.com/watch?v=-lCkfc-mSEk",
 "legendes": {
 "images/ffjda-p-duob-2.webp": "L'attaque"
-}
+},
+"defense": "duo-B3"
 },
 {
 "id": "n187_ijlih",
@@ -3210,7 +3218,8 @@
 "video": "https://www.youtube.com/watch?v=b7vg80ByuNk",
 "legendes": {
 "images/ffjda-p-duob-3.webp": "L'attaque"
-}
+},
+"defense": "duo-B4"
 }
 ]
 }
@@ -4144,7 +4153,8 @@
 "images/ffjda-p-g-ushiro-jime-2.webp": "Exemple de défense (Ushiro-jime) 3",
 "images/ffjda-p-g-ushiro-jime-3.webp": "Exemple de défense (Ushiro-jime) 4",
 "images/ffjda-p-g-ushiro-jime-4.webp": "Exemple de défense (Ushiro-jime) 5"
-}
+},
+"defense": "duo-B5"
 },
 {
 "id": "n243_1lpmy",
@@ -4166,7 +4176,8 @@
 "images/ffjda-p-g-ganmen-tsuki-2.webp": "Exemple de défense (Ganmen-tsuki) 3",
 "images/ffjda-p-g-ganmen-tsuki-3.webp": "Exemple de défense (Ganmen-tsuki) 4",
 "images/ffjda-p-g-ganmen-tsuki-4.webp": "Exemple de défense (Ganmen-tsuki) 5"
-}
+},
+"defense": "duo-C1"
 },
 {
 "id": "n244_dlx4n",
@@ -4178,7 +4189,8 @@
 "video": "https://www.youtube.com/watch?v=T1lFQA92jYo",
 "legendes": {
 "images/ffjda-p-duoc-1.webp": "L'attaque"
-}
+},
+"defense": "duo-C2"
 }
 ]
 }
@@ -5540,7 +5552,8 @@
 "images/ffjda-p-g-naname-uchi-2.webp": "Exemple de défense (Naname-uchi) 3",
 "images/ffjda-p-g-naname-uchi-3.webp": "Exemple de défense (Naname-uchi) 4",
 "images/ffjda-p-g-naname-uchi-4.webp": "Exemple de défense (Naname-uchi) 5"
-}
+},
+"defense": "duo-C3"
 },
 {
 "id": "n321_1b74t",
@@ -5562,7 +5575,8 @@
 "images/ffjda-p-g-mae-geri-2.webp": "Exemple de défense (Mae-geri) 3",
 "images/ffjda-p-g-mae-geri-3.webp": "Exemple de défense (Mae-geri) 4",
 "images/ffjda-p-g-mae-geri-4.webp": "Exemple de défense (Mae-geri) 5"
-}
+},
+"defense": "duo-C4"
 },
 {
 "id": "n322_gzpmg",
@@ -5574,7 +5588,8 @@
 "video": "https://www.youtube.com/watch?v=aCVXZZYAWlw",
 "legendes": {
 "images/ffjda-p-duoc-4.webp": "L'attaque"
-}
+},
+"defense": "duo-C5"
 }
 ]
 }
@@ -6733,7 +6748,8 @@
 "images/ffjda-p-g-ryote-dori-2.webp": "Étape 3",
 "images/ffjda-p-g-ryote-dori-3.webp": "Étape 4"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ryotedori"
 },
 {
 "id": "n398_r8zhn",
@@ -6754,7 +6770,8 @@
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-hidarieridori"
 },
 {
 "id": "n399_heugj",
@@ -6775,7 +6792,8 @@
 "images/ffjda-p-g-migi-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-migi-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-migieridori"
 }
 ]
 },
@@ -7422,7 +7440,8 @@
 "images/ffjda-p-g-ryote-dori-2.webp": "Étape 3",
 "images/ffjda-p-g-ryote-dori-3.webp": "Étape 4"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ryotedori"
 },
 {
 "id": "n445_0rbqe",
@@ -7443,7 +7462,8 @@
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-hidarieridori"
 },
 {
 "id": "n446_kwz8d",
@@ -7464,7 +7484,8 @@
 "images/ffjda-p-g-migi-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-migi-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-migieridori"
 },
 {
 "id": "n447_5yk0d",
@@ -7485,7 +7506,8 @@
 "images/ffjda-p-g-kata-ude-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-kata-ude-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kataudedori"
 },
 {
 "id": "n448_1nab7",
@@ -7506,7 +7528,8 @@
 "images/ffjda-p-g-ushiro-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-ushiro-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushiroeridori"
 }
 ]
 },
@@ -8210,7 +8233,8 @@
 "images/ffjda-p-g-ryote-dori-2.webp": "Étape 3",
 "images/ffjda-p-g-ryote-dori-3.webp": "Étape 4"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ryotedori"
 },
 {
 "id": "n496_t9s5f",
@@ -8231,7 +8255,8 @@
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-hidarieridori"
 },
 {
 "id": "n497_uyg0p",
@@ -8252,7 +8277,8 @@
 "images/ffjda-p-g-migi-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-migi-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-migieridori"
 },
 {
 "id": "n498_dmm38",
@@ -8273,7 +8299,8 @@
 "images/ffjda-p-g-kata-ude-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-kata-ude-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kataudedori"
 },
 {
 "id": "n499_0ctho",
@@ -8294,7 +8321,8 @@
 "images/ffjda-p-g-ushiro-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-ushiro-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushiroeridori"
 },
 {
 "id": "n500_mnib0",
@@ -8315,7 +8343,8 @@
 "images/ffjda-p-g-ushiro-jime-3.webp": "Étape 4",
 "images/ffjda-p-g-ushiro-jime-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushirojime"
 },
 {
 "id": "n501_caqaj",
@@ -8336,7 +8365,8 @@
 "images/ffjda-p-g-kakae-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-kakae-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kakaedori"
 }
 ]
 },
@@ -9026,7 +9056,8 @@
 "images/ffjda-p-g-ryote-dori-2.webp": "Étape 3",
 "images/ffjda-p-g-ryote-dori-3.webp": "Étape 4"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ryotedori"
 },
 {
 "id": "n548_196d7",
@@ -9047,7 +9078,8 @@
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-hidarieridori"
 },
 {
 "id": "n549_yxzhl",
@@ -9068,7 +9100,8 @@
 "images/ffjda-p-g-migi-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-migi-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-migieridori"
 },
 {
 "id": "n550_7s6r4",
@@ -9089,7 +9122,8 @@
 "images/ffjda-p-g-kata-ude-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-kata-ude-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kataudedori"
 },
 {
 "id": "n551_uscyc",
@@ -9110,7 +9144,8 @@
 "images/ffjda-p-g-ushiro-eri-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-ushiro-eri-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushiroeridori"
 },
 {
 "id": "n552_jz1sj",
@@ -9131,7 +9166,8 @@
 "images/ffjda-p-g-ushiro-jime-3.webp": "Étape 4",
 "images/ffjda-p-g-ushiro-jime-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushirojime"
 },
 {
 "id": "n553_s67a0",
@@ -9152,7 +9188,8 @@
 "images/ffjda-p-g-kakae-dori-3.webp": "Étape 4",
 "images/ffjda-p-g-kakae-dori-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kakaedori"
 },
 {
 "id": "n554_flwze",
@@ -9173,7 +9210,8 @@
 "images/ffjda-p-g-naname-uchi-3.webp": "Étape 4",
 "images/ffjda-p-g-naname-uchi-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-nanameuchi"
 },
 {
 "id": "n555_2nwxc",
@@ -9194,7 +9232,8 @@
 "images/ffjda-p-g-ago-tsuki-3.webp": "Étape 4",
 "images/ffjda-p-g-ago-tsuki-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-agotsuki"
 },
 {
 "id": "n556_b20om",
@@ -9215,7 +9254,8 @@
 "images/ffjda-p-g-ganmen-tsuki-3.webp": "Étape 4",
 "images/ffjda-p-g-ganmen-tsuki-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ganmentsuki"
 },
 {
 "id": "n557_20yei",
@@ -9236,7 +9276,8 @@
 "images/ffjda-p-g-mae-geri-3.webp": "Étape 4",
 "images/ffjda-p-g-mae-geri-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-maegeri"
 },
 {
 "id": "n558_7rduv",
@@ -9257,7 +9298,8 @@
 "images/ffjda-p-g-yoko-geri-3.webp": "Étape 4",
 "images/ffjda-p-g-yoko-geri-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-yokogeri"
 }
 ]
 },
@@ -11232,49 +11274,56 @@
 "fiche": "n397_xie4x",
 "nom": "Ryote-dori",
 "fr": "Saisie des deux poignets",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ryotedori"
 },
 {
 "id": "pl-goshin-hidarieridori",
 "fiche": "n398_r8zhn",
 "nom": "Hidari-eri-dori",
 "fr": "Saisie du revers gauche",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-hidarieridori"
 },
 {
 "id": "pl-goshin-migieridori",
 "fiche": "n399_heugj",
 "nom": "Migi-eri-dori",
 "fr": "Saisie du revers droit",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-migieridori"
 },
 {
 "id": "pl-goshin-kataudedori",
 "fiche": "n447_5yk0d",
 "nom": "Kata-ude-dori",
 "fr": "Saisie du coude",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kataudedori"
 },
 {
 "id": "pl-goshin-ushiroeridori",
 "fiche": "n448_1nab7",
 "nom": "Ushiro-eri-dori",
 "fr": "Saisie du col par derrière",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushiroeridori"
 },
 {
 "id": "pl-goshin-ushirojime",
 "fiche": "n500_mnib0",
 "nom": "Ushiro-jime",
 "fr": "Étranglement par l'arrière",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ushirojime"
 },
 {
 "id": "pl-goshin-kakaedori",
 "fiche": "n501_caqaj",
 "nom": "Kakae-dori",
 "fr": "Ceinture par l'arrière",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-kakaedori"
 }
 ]
 },
@@ -11287,35 +11336,40 @@
 "fiche": "n554_flwze",
 "nom": "Naname-uchi",
 "fr": "Coup de poing oblique",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-nanameuchi"
 },
 {
 "id": "pl-goshin-agotsuki",
 "fiche": "n555_2nwxc",
 "nom": "Ago-tsuki",
 "fr": "Coup de poing remontant",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-agotsuki"
 },
 {
 "id": "pl-goshin-ganmentsuki",
 "fiche": "n556_b20om",
 "nom": "Ganmen-tsuki",
 "fr": "Coup de poing direct",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-ganmentsuki"
 },
 {
 "id": "pl-goshin-maegeri",
 "fiche": "n557_20yei",
 "nom": "Mae-geri",
 "fr": "Coup de pied frontal direct",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-maegeri"
 },
 {
 "id": "pl-goshin-yokogeri",
 "fiche": "n558_7rduv",
 "nom": "Yoko-geri",
 "fr": "Coup de pied latéral",
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-yokogeri"
 }
 ]
 },
@@ -11342,7 +11396,8 @@
 "images/ffjda-p-g-tsukkake-3.webp": "Étape 4",
 "images/ffjda-p-g-tsukkake-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-tsukkake"
 },
 {
 "id": "pl-goshin-chokutsuki",
@@ -11363,7 +11418,8 @@
 "images/ffjda-p-g-choku-tsuki-3.webp": "Étape 4",
 "images/ffjda-p-g-choku-tsuki-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-chokutsuki"
 },
 {
 "id": "pl-goshin-nanametsuki",
@@ -11384,7 +11440,8 @@
 "images/ffjda-p-g-naname-tsuki-3.webp": "Étape 4",
 "images/ffjda-p-g-naname-tsuki-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-nanametsuki"
 }
 ]
 },
@@ -11411,7 +11468,8 @@
 "images/ffjda-p-g-furi-age-3.webp": "Étape 4",
 "images/ffjda-p-g-furi-age-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-furiage"
 },
 {
 "id": "pl-goshin-furioroshi",
@@ -11432,7 +11490,8 @@
 "images/ffjda-p-g-furi-oroshi-3.webp": "Étape 4",
 "images/ffjda-p-g-furi-oroshi-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-furioroshi"
 },
 {
 "id": "pl-goshin-morotetsuki",
@@ -11453,7 +11512,8 @@
 "images/ffjda-p-g-morote-tsuki-3.webp": "Étape 4",
 "images/ffjda-p-g-morote-tsuki-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-morotetsuki"
 }
 ]
 },
@@ -11480,7 +11540,8 @@
 "images/ffjda-p-g-shomen-tsuke-3.webp": "Étape 4",
 "images/ffjda-p-g-shomen-tsuke-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-shomentsuke"
 },
 {
 "id": "pl-goshin-koshigamae",
@@ -11501,7 +11562,8 @@
 "images/ffjda-p-g-koshi-gamae-3.webp": "Étape 4",
 "images/ffjda-p-g-koshi-gamae-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-koshigamae"
 },
 {
 "id": "pl-goshin-haimentsuke",
@@ -11522,7 +11584,8 @@
 "images/ffjda-p-g-haimen-tsuke-3.webp": "Étape 4",
 "images/ffjda-p-g-haimen-tsuke-4.webp": "Étape 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "goshin-haimentsuke"
 }
 ]
 }
@@ -11562,7 +11625,8 @@
 "legendes": {
 "images/ffjda-p-duoa-0.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-A1"
 },
 {
 "id": "pl-duo-A2",
@@ -11585,7 +11649,8 @@
 "images/ffjda-p-g-hidari-eri-dori-3.webp": "Exemple de défense (Hidari-eri-dori) 4",
 "images/ffjda-p-g-hidari-eri-dori-4.webp": "Exemple de défense (Hidari-eri-dori) 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-A2"
 },
 {
 "id": "pl-duo-A3",
@@ -11598,7 +11663,8 @@
 "legendes": {
 "images/ffjda-p-duoa-2.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-A3"
 },
 {
 "id": "pl-duo-A4",
@@ -11611,7 +11677,8 @@
 "legendes": {
 "images/ffjda-p-duoa-3.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-A4"
 },
 {
 "id": "pl-duo-A5",
@@ -11624,7 +11691,8 @@
 "legendes": {
 "images/ffjda-p-duoa-4.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-A5"
 }
 ]
 },
@@ -11643,7 +11711,8 @@
 "legendes": {
 "images/ffjda-p-duob-0.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-B1"
 },
 {
 "id": "pl-duo-B2",
@@ -11656,7 +11725,8 @@
 "legendes": {
 "images/ffjda-p-duob-1.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-B2"
 },
 {
 "id": "pl-duo-B3",
@@ -11669,7 +11739,8 @@
 "legendes": {
 "images/ffjda-p-duob-2.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-B3"
 },
 {
 "id": "pl-duo-B4",
@@ -11682,7 +11753,8 @@
 "legendes": {
 "images/ffjda-p-duob-3.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-B4"
 },
 {
 "id": "pl-duo-B5",
@@ -11705,7 +11777,8 @@
 "images/ffjda-p-g-ushiro-jime-3.webp": "Exemple de défense (Ushiro-jime) 4",
 "images/ffjda-p-g-ushiro-jime-4.webp": "Exemple de défense (Ushiro-jime) 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-B5"
 }
 ]
 },
@@ -11734,7 +11807,8 @@
 "images/ffjda-p-g-ganmen-tsuki-3.webp": "Exemple de défense (Ganmen-tsuki) 4",
 "images/ffjda-p-g-ganmen-tsuki-4.webp": "Exemple de défense (Ganmen-tsuki) 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-C1"
 },
 {
 "id": "pl-duo-C2",
@@ -11747,7 +11821,8 @@
 "legendes": {
 "images/ffjda-p-duoc-1.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-C2"
 },
 {
 "id": "pl-duo-C3",
@@ -11770,7 +11845,8 @@
 "images/ffjda-p-g-naname-uchi-3.webp": "Exemple de défense (Naname-uchi) 4",
 "images/ffjda-p-g-naname-uchi-4.webp": "Exemple de défense (Naname-uchi) 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-C3"
 },
 {
 "id": "pl-duo-C4",
@@ -11793,7 +11869,8 @@
 "images/ffjda-p-g-mae-geri-3.webp": "Exemple de défense (Mae-geri) 4",
 "images/ffjda-p-g-mae-geri-4.webp": "Exemple de défense (Mae-geri) 5"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-C4"
 },
 {
 "id": "pl-duo-C5",
@@ -11806,7 +11883,8 @@
 "legendes": {
 "images/ffjda-p-duoc-4.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-C5"
 }
 ]
 },
@@ -11825,7 +11903,8 @@
 "legendes": {
 "images/ffjda-p-duod-0.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-D1"
 },
 {
 "id": "pl-duo-D2",
@@ -11838,7 +11917,8 @@
 "legendes": {
 "images/ffjda-p-duod-1.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-D2"
 },
 {
 "id": "pl-duo-D3",
@@ -11851,7 +11931,8 @@
 "legendes": {
 "images/ffjda-p-duod-2.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-D3"
 },
 {
 "id": "pl-duo-D4",
@@ -11864,7 +11945,8 @@
 "legendes": {
 "images/ffjda-p-duod-3.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-D4"
 },
 {
 "id": "pl-duo-D5",
@@ -11877,7 +11959,8 @@
 "legendes": {
 "images/ffjda-p-duod-4.webp": "Attaque"
 },
-"sansExplication": true
+"sansExplication": true,
+"defense": "duo-D5"
 }
 ]
 }
@@ -13245,6 +13328,2658 @@
 },
 "yokogake": {
 "tsukuri": "Rapproche-toi et place la plante de ton pied gauche sous sa cheville droite, par l'avant et l'extérieur."
+}
+},
+"facettes": {
+"deashibarai": {
+"moment": [
+"Uke avance le pied droit : balaie juste avant que son poids se pose dessus.",
+"Uke recule : devance le moment où son poids passe sur le pied gauche.",
+"Uke marche en diagonale : c'est le déplacement le plus facile pour commencer."
+],
+"avant": [
+"Ko-soto-gari : uke retire le pied, puis le ramène vers l'avant."
+],
+"apres": [
+"O-soto-gari : uke repose le pied droit et avance le gauche. Passe sur son côté droit.",
+"Hiza-guruma : uke retire le pied droit vers l'arrière. Bloque le genou de la même jambe.",
+"Tani-otoshi : uke plie les genoux pour résister."
+],
+"contres": [
+"Tsubame-gaeshi : uke lève le pied pour laisser passer le balayage, puis balaie à son tour.",
+"O-uchi-gari : uke avance et fauche la jambe d'appui de tori.",
+"Tai-otoshi : uke laisse partir son pied et pivote vers la gauche."
+]
+},
+"hizaguruma": {
+"moment": [
+"Uke avance ou recule la jambe droite : bloque le genou quand son poids y arrive.",
+"Uke tourne autour de toi vers ta gauche : suis le cercle et ouvre les épaules."
+],
+"avant": [
+"O-soto-gari : uke se penche en avant pour résister. Bloque alors son genou.",
+"O-uchi-gari : uke esquive et met tout son poids sur la jambe droite."
+],
+"apres": [
+"O-soto-gari : uke tire vers l'arrière pour ne pas tomber.",
+"Sasae-tsurikomi-ashi : uke résiste. Baisse ton pied du genou à la cheville.",
+"Harai-goshi : uke revient contre toi. Pivote et engage la hanche."
+],
+"contres": [
+"O-uchi-gari : uke avance la jambe droite et attaque la jambe d'appui de tori.",
+"Hiza-guruma : uke passe par-dessus le pied et rend la même technique.",
+"Ko-uchi-gari : uke fauche la jambe d'appui en poussant vers l'avant."
+]
+},
+"sasaetsurikomiashi": {
+"moment": [
+"Uke avance le pied droit : bloque la cheville au moment où son poids arrive dessus, pas avant.",
+"Uke se déplace de côté : bloque pendant le changement d'appui."
+],
+"avant": [
+"Hiza-guruma : uke résiste au blocage du genou.",
+"Ko-uchi-gari : uke dégage son pied et revient vers l'avant."
+],
+"apres": [
+"O-uchi-gari : uke recule en pliant les jambes.",
+"Tai-otoshi : uke pousse avec le ventre. Ramène ton pied gauche et pivote.",
+"Uchi-mata : uke avance et se redresse contre toi.",
+"Ko-uchi-gari : uke recule le pied gauche."
+],
+"contres": [
+"Sasae-tsurikomi-ashi : uke résiste, tourne et rend la même technique.",
+"O-uchi-gari : uke pousse vers l'avant et fauche la jambe d'appui."
+]
+},
+"osotogari": {
+"moment": [
+"Uke avance le pied droit et met son poids dessus : place ton pied gauche en même temps que lui.",
+"Uke commence à reculer : fais un grand pas du pied gauche pour rester à sa hauteur."
+],
+"avant": [
+"Hiza-guruma : uke tire vers l'arrière pour se défendre.",
+"Harai-goshi : uke se baisse et recule son poids.",
+"De-ashi-barai : uke repose son pied droit."
+],
+"apres": [
+"O-soto-otoshi : uke résiste sans tomber. Descends avec lui.",
+"Hiza-guruma : uke se penche vers l'avant.",
+"Ippon-seoi-nage : uke dégage sa jambe droite et revient vers toi.",
+"O-uchi-gari : uke dégage sa jambe droite et met son poids sur la gauche.",
+"Kesa-gatame ou Juji-gatame : au sol, garde la manche et contrôle."
+],
+"contres": [
+"O-soto-gaeshi : uke reste droit, replace sa jambe et fauche le premier.",
+"Ura-nage : uke plie les genoux et ceinture tori."
+],
+"variantes": [
+"En déplacement : sautille sur la jambe d'appui pour te rapprocher sans perdre le contact."
+]
+},
+"osotootoshi": {
+"moment": [
+"Uke recule le pied droit : accroche avant qu'il ramène l'autre jambe.",
+"Uke est très penché en avant ou très fort : cette forme l'écrase au lieu de le soulever."
+],
+"avant": [
+"O-soto-gari : uke résiste au fauchage. Appuie vers le bas.",
+"O-uchi-gari : uke passe son poids sur la jambe droite.",
+"Morote-seoi-nage : uke esquive en passant sur ta droite."
+],
+"apres": [
+"Kesa-gatame : tu descends avec lui, reste collé et immobilise."
+],
+"contres": [
+"O-soto-gaeshi : uke avance sa hanche et renverse l'action.",
+"Tani-otoshi : uke recule, glisse sa jambe derrière tori et s'assied."
+]
+},
+"ouchigari": {
+"moment": [
+"Uke avance le pied gauche : fauche avant qu'il soit stable.",
+"Uke écarte les jambes ou se met en position basse : l'espace pour entrer est ouvert."
+],
+"avant": [
+"Tai-otoshi : uke se défend en reculant son poids.",
+"Uchi-mata : uke tire vers l'arrière pour ne pas basculer.",
+"Ippon-seoi-nage : uke bloque ton entrée avec le ventre."
+],
+"apres": [
+"Ko-uchi-gari : uke dégage la jambe gauche et passe son poids sur la droite.",
+"Tai-otoshi : uke recule le pied gauche, puis le droit.",
+"Uchi-mata : uke se met en position basse.",
+"Harai-goshi : uke pousse vers l'avant pour revenir.",
+"Okuri-ashi-barai : uke recule et rassemble ses pieds."
+],
+"contres": [
+"O-uchi-gaeshi : uke tourne et retourne l'attaque contre tori.",
+"Tomoe-nage : uke lève la jambe attaquée et passe dessous.",
+"Tai-otoshi : uke pivote sur le pied droit pendant l'attaque."
+]
+},
+"kosotogari": {
+"moment": [
+"Uke fait un grand pas du pied droit : fauche quand son poids est sur le talon.",
+"Uke est en position basse : tire vers toi, puis fauche quand il se redresse vers l'arrière."
+],
+"avant": [
+"Harai-goshi : uke bloque ta hanche et recule son poids.",
+"Seoi-nage : uke tire vers l'arrière pour ne pas être chargé."
+],
+"apres": [
+"O-soto-gari : uke retire son pied et recule.",
+"Tani-otoshi : uke résiste, son poids sur les talons.",
+"Tai-otoshi : uke repart vers l'avant."
+],
+"contres": [
+"Uchi-mata : uke pivote et passe sa jambe droite entre celles de tori.",
+"Hiza-guruma : uke tourne avant que son talon parte."
+],
+"variantes": [
+"Forme circulaire : tire d'abord vers l'avant, puis inverse la direction des mains au moment de faucher."
+]
+},
+"kouchigari": {
+"moment": [
+"Uke avance le pied droit : fauche quand le poids arrive, avant que le pied soit fixé.",
+"Uke recule le pied gauche : fixe son pied droit au sol avec la manche.",
+"Uke écarte les jambes sur le côté : attaque pendant le grand pas."
+],
+"avant": [
+"Ippon-seoi-nage : uke tire en arrière pour résister.",
+"O-uchi-gari : uke dégage la jambe gauche, son poids passe à droite.",
+"Tai-otoshi : uke recule le pied gauche et résiste sur le droit."
+],
+"apres": [
+"O-uchi-gari : uke dégage le pied droit. Attaque l'autre jambe.",
+"Ippon-seoi-nage : uke repart vers l'avant.",
+"Hane-goshi : uke revient contre toi pour garder l'équilibre."
+],
+"contres": [
+"Sasae-tsurikomi-ashi : uke dégage son pied et bloque la cheville de tori.",
+"Hiza-guruma : uke suit la direction de l'attaque et tourne.",
+"Tomoe-nage : uke lève le pied droit et le pose sur le ventre de tori."
+],
+"variantes": [
+"Ko-uchi-makikomi : enroule sa cuisse droite et tombe avec lui."
+]
+},
+"kosotogake": {
+"moment": [
+"Uke avance le pied droit : tire d'abord vers le haut, puis pousse sur sa manche vers le bas.",
+"Uke a tout son poids sur le pied droit : il ne peut plus le retirer."
+],
+"avant": [
+"O-soto-gari : uke recule la jambe gauche et résiste sur ses deux pieds.",
+"De-ashi-barai : uke pose fortement le pied."
+],
+"apres": [
+"O-soto-gari : uke dégage sa cheville et recule.",
+"Tani-otoshi : uke s'assied vers l'arrière pour résister."
+],
+"contres": [
+"Uchi-mata : uke pivote et passe sa jambe entre celles de tori.",
+"Tai-otoshi : uke tourne vers la gauche et tire tori vers l'avant."
+]
+},
+"okuriashibarai": {
+"moment": [
+"Uke se déplace de côté : balaie quand son pied droit rejoint le gauche.",
+"Uke recule le pied droit vers le gauche : ses pieds se rapprochent, c'est le moment."
+],
+"avant": [
+"O-uchi-gari : uke recule et rassemble ses pieds.",
+"Tai-otoshi : uke passe par-dessus ta jambe."
+],
+"apres": [
+"Harai-goshi : uke résiste et revient vers toi.",
+"O-uchi-gari : uke écarte les jambes pour rester debout.",
+"Ko-uchi-gari : uke fait un grand pas pour se rattraper."
+],
+"contres": [
+"Tsubame-gaeshi : uke lève le pied, laisse passer et balaie à son tour.",
+"Tai-otoshi : uke profite du passage dans le vide pour pivoter."
+]
+},
+"uchimata": {
+"moment": [
+"Uke avance le pied gauche en tournant autour de toi : entre quand son poids est dessus.",
+"Uke est en position basse, jambes écartées : tu as la place de passer ta jambe."
+],
+"avant": [
+"O-uchi-gari : uke retire la jambe ou se baisse.",
+"Sasae-tsurikomi-ashi : uke revient vers l'avant.",
+"Tai-otoshi : uke essaie de contourner ta jambe."
+],
+"apres": [
+"O-uchi-gari : uke tire vers l'arrière. Repose ta jambe et fauche.",
+"Ko-uchi-gari : uke tire vers l'arrière, son poids sur la jambe droite.",
+"Tai-otoshi : uke referme les jambes. Repose le pied et barre."
+],
+"contres": [
+"Uchi-mata-sukashi : uke retire sa jambe et tori passe dans le vide.",
+"Te-guruma : uke se baisse et soulève tori entre les jambes.",
+"Ko-soto-gake : uke crochète la jambe d'appui."
+],
+"variantes": [
+"En cercle : attire uke autour de toi avant d'entrer. En sautillant : avance sur la jambe d'appui quand il résiste."
+]
+},
+"ashiguruma": {
+"moment": [
+"Uke avance le pied droit : pivote et place ta jambe devant son genou.",
+"Uke tourne autour de toi : garde la distance, le cercle fait le travail."
+],
+"avant": [
+"O-uchi-gari : uke retire sa jambe et repart vers l'avant.",
+"Hiza-guruma : uke résiste sur la jambe droite."
+],
+"apres": [
+"O-guruma : uke se rapproche. Monte ta jambe vers ses cuisses.",
+"Harai-goshi : uke arrive contre toi. Engage la hanche.",
+"O-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Ko-soto-gari : uke avance et fauche la jambe d'appui.",
+"Ura-nage : uke se baisse et ceinture tori."
+]
+},
+"oguruma": {
+"moment": [
+"Uke avance le pied droit sur le côté : tire en cercle et place ton pied gauche en pivot.",
+"Uke se tient droit : ta jambe trouve facilement le haut de ses cuisses."
+],
+"avant": [
+"Ashi-guruma : uke se rapproche pendant ton entrée.",
+"O-uchi-gari : uke revient vers l'avant."
+],
+"apres": [
+"Harai-goshi : uke est contre ta hanche. Balaie au lieu de barrer.",
+"O-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Te-guruma : uke se baisse et passe la main entre les jambes de tori.",
+"Ko-soto-gake : uke crochète la jambe d'appui."
+]
+},
+"osotoguruma": {
+"moment": [
+"Uke recule la jambe gauche : ses deux jambes sont sur la ligne de la tienne.",
+"Uke met son poids sur ses deux talons : pousse haut et passe derrière ses jambes."
+],
+"avant": [
+"O-soto-gari : uke place sa jambe gauche en arrière pour résister.",
+"O-uchi-gari : uke passe son poids à droite."
+],
+"apres": [
+"O-soto-otoshi : tu n'atteins qu'une jambe. Descends dessus.",
+"Kesa-gatame : au sol, garde la manche et immobilise."
+],
+"contres": [
+"O-soto-gaeshi : uke avance sa hanche et tourne contre tori.",
+"Ura-nage : uke se baisse et ceinture tori."
+]
+},
+"haraitsurikomiashi": {
+"moment": [
+"Uke recule le pied droit : accompagne son pied avant qu'il se pose.",
+"Uke avance le pied droit : balaie pendant qu'il le pose."
+],
+"avant": [
+"Sasae-tsurikomi-ashi : uke retire la cheville bloquée.",
+"O-uchi-gari : uke recule sa jambe."
+],
+"apres": [
+"O-soto-gari : uke repose le pied et tire vers l'arrière.",
+"Tai-otoshi : uke revient vers l'avant.",
+"Uchi-mata : uke avance en écartant les jambes."
+],
+"contres": [
+"Tsubame-gaeshi : uke lève le pied et rend le balayage.",
+"O-uchi-gari : uke avance sur la jambe d'appui de tori."
+]
+},
+"ukigoshi": {
+"moment": [
+"Uke avance le pied gauche : ta hanche vient à sa rencontre.",
+"Uke recule le pied droit : pousse un peu, attends sa réaction vers l'avant et entre."
+],
+"avant": [
+"O-goshi : uke contourne ta hanche par la droite.",
+"Ko-uchi-gari : uke revient vers l'avant."
+],
+"apres": [
+"Harai-goshi : uke essaie de contourner ta hanche. Balaie sa jambe droite.",
+"O-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse, colle son ventre et soulève.",
+"Hiza-guruma : uke avance un pied devant tori et bloque le genou.",
+"Harai-goshi à gauche : uke dépasse la hanche et attaque de l'autre côté."
+]
+},
+"ogoshi": {
+"moment": [
+"Uke avance le pied droit ou gauche : prolonge son pas avec la manche et entre sous lui.",
+"Uke pousse droit devant : utilise sa poussée pour te placer."
+],
+"avant": [
+"De-ashi-barai : uke contourne ton pied.",
+"O-uchi-gari : uke repart vers l'avant."
+],
+"apres": [
+"Ko-uchi-gari : uke se met en position basse.",
+"O-uchi-gari : uke avance le pied gauche pour bloquer.",
+"Koshi-guruma : uke bloque ton bras dans son dos. Passe-le autour de son cou.",
+"Uki-goshi : uke passe sur ton côté droit."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse, ceinture et soulève.",
+"Utsuri-goshi : uke soulève, puis glisse sa hanche gauche devant tori.",
+"Tani-otoshi : uke recule et s'assied derrière tori."
+]
+},
+"tsurigoshi": {
+"moment": [
+"Uke avance le pied gauche : passe la main à sa ceinture pendant qu'il se rapproche.",
+"Uke se penche en avant : sa ceinture est plus facile à saisir."
+],
+"avant": [
+"O-goshi : uke passe un peu sur ton côté droit.",
+"Tai-otoshi : uke franchit ta jambe et revient contre toi."
+],
+"apres": [
+"Uchi-mata : uke résiste jambes écartées.",
+"O-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Ura-nage : uke ceinture et bascule vers l'arrière."
+],
+"variantes": [
+"O-tsuri-goshi : la main passe par-dessus son bras. Ko-tsuri-goshi : la main passe sous son aisselle."
+]
+},
+"koshiguruma": {
+"moment": [
+"Uke se penche en avant : sa tête est facile à enrouler.",
+"Uke avance le pied gauche : lâche le revers et enroule pendant ton pas.",
+"Uke recule le pied droit : prends sa place avec ton pied gauche et pivote."
+],
+"avant": [
+"O-soto-gari : uke repousse et avance le pied gauche.",
+"Harai-goshi : uke déplace le pied gauche pour se rééquilibrer.",
+"O-goshi : uke bloque ton bras dans le dos."
+],
+"apres": [
+"Harai-goshi : uke essaie de contourner ta hanche.",
+"Kesa-gatame : tu gardes la tête et le bras au sol, sans serrer la nuque."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève par-derrière.",
+"Yoko-guruma : uke laisse entrer, puis tourne autour de tori.",
+"Tani-otoshi : uke recule et s'assied derrière tori."
+]
+},
+"kubinage": {
+"moment": [
+"Uke se penche en avant : enroule son cou au moment où sa tête baisse.",
+"Uke pousse vers toi : pivote et prolonge sa poussée."
+],
+"avant": [
+"Un atemi contrôlé : uke réagit et baisse la tête.",
+"Koshi-guruma : uke résiste. Écarte ta jambe droite pour agrandir le barrage."
+],
+"apres": [
+"Kesa-gatame : tu tiens déjà la tête et le bras. Ne serre pas la nuque pendant la chute."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Tani-otoshi : uke recule et s'assied derrière tori.",
+"Dégagement : uke rentre le menton et repousse la hanche de tori."
+]
+},
+"tsurikomigoshi": {
+"moment": [
+"Uke avance le pied droit : tire vers le haut et pivote sur place.",
+"Uke avance le pied gauche : recule un peu pour l'attirer, puis entre.",
+"Uke est plus grand que toi : entre très bas."
+],
+"avant": [
+"O-uchi-gari : uke réagit vers l'avant.",
+"Ko-uchi-gari : uke se redresse et revient vers toi."
+],
+"apres": [
+"Sode-tsuri-komi-goshi : uke bloque ton bras droit. Lève sa manche.",
+"O-uchi-gari : uke tire vers l'arrière.",
+"Tsuri-komi-goshi : uke relâche après une première attaque. Recommence tout de suite."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Tani-otoshi : uke recule et s'assied derrière tori."
+]
+},
+"sodetsurikomigoshi": {
+"moment": [
+"Uke tient ton revers bras tendu : sa manche est facile à lever.",
+"Uke avance le pied vers toi : lève la manche pendant son pas."
+],
+"avant": [
+"O-uchi-gari : uke repart vers l'avant.",
+"Tsuri-komi-goshi : uke bloque ton bras du revers."
+],
+"apres": [
+"Ko-uchi-gari : uke tire vers l'arrière.",
+"Seoi-otoshi : uke résiste avec le ventre. Descends plus bas."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Dégagement : uke ramène son coude au corps avant que la manche monte."
+],
+"variantes": [
+"Cette technique sort très bien à gauche avec une garde à droite, sans changer les mains."
+]
+},
+"haraigoshi": {
+"moment": [
+"Uke avance le pied droit : recule ton pied gauche en cercle pour le faire suivre.",
+"Uke se déplace de côté : balaie la jambe qui reçoit son poids.",
+"Uke recule le pied droit : croise ton pied gauche devant et pivote."
+],
+"avant": [
+"O-uchi-gari : uke repart vers l'avant.",
+"Hiza-guruma : uke résiste et revient contre toi.",
+"Uki-goshi : uke contourne ta hanche."
+],
+"apres": [
+"O-soto-gari : uke se baisse et recule son poids.",
+"O-uchi-gari : uke retire sa jambe droite.",
+"Tai-otoshi : uke bloque ta hanche. Repose la jambe en barrage.",
+"Uchi-mata : uke passe sa jambe droite. Attaque l'autre à l'intérieur."
+],
+"contres": [
+"Ushiro-goshi ou Ura-nage : uke se baisse et ceinture.",
+"Te-guruma : uke passe la main entre les jambes de tori et soulève.",
+"Ko-soto-gake : uke crochète la jambe d'appui."
+],
+"variantes": [
+"Harai-makikomi : passe le bras droit par-dessus celui d'uke et enroule-toi."
+]
+},
+"hanegoshi": {
+"moment": [
+"Uke avance le pied droit : lance ta jambe quand il ramène l'autre pied.",
+"Uke recule le pied droit : suis-le en pas glissés et tire vers toi."
+],
+"avant": [
+"Ko-uchi-gari : uke revient vers l'avant.",
+"Sasae-tsurikomi-ashi : uke pousse avec le ventre.",
+"Seoi-nage : uke résiste en position basse."
+],
+"apres": [
+"O-uchi-gari : uke tire vers l'arrière.",
+"Hane-makikomi : uke bloque. Enroule son bras et tombe avec lui.",
+"Uchi-mata : ta jambe passe entre les siennes. Continue vers le haut."
+],
+"contres": [
+"Harai-tsurikomi-ashi : uke dégage sa jambe et balaie la jambe d'appui.",
+"Ushiro-goshi : uke se baisse et soulève.",
+"Ko-soto-gake : uke crochète la jambe d'appui."
+]
+},
+"utsurigoshi": {
+"moment": [
+"Uke attaque avec la hanche : baisse-toi et colle ton ventre avant qu'il tire.",
+"Uke est soulevé : ses jambes partent vers ta gauche, glisse ta hanche dessous."
+],
+"avant": [
+"Blocage d'une attaque de hanche : plie les genoux et ceinture sa taille.",
+"Ushiro-goshi : uke se débat en l'air. Change de hanche."
+],
+"apres": [
+"Kesa-gatame : garde la manche et immobilise."
+],
+"contres": [
+"Uke s'accroche avec la jambe à celle de tori pour ne pas être soulevé.",
+"O-uchi-gari : uke repose les pieds et fauche vers l'arrière."
+]
+},
+"ushirogoshi": {
+"moment": [
+"Uke attaque avec la hanche, par exemple O-goshi ou Koshi-guruma : baisse-toi tout de suite.",
+"Uke perd le contact pendant son entrée : c'est le moment de le soulever."
+],
+"avant": [
+"Blocage bas : plie les genoux et place tes hanches sous les siennes."
+],
+"apres": [
+"Utsuri-goshi : ses jambes montent. Glisse ta hanche devant lui.",
+"Ura-nage : tu ne peux pas reculer. Bascule vers l'arrière."
+],
+"contres": [
+"Uke crochète la jambe de tori pour rester au sol.",
+"Ko-uchi-gari : uke repose les pieds et fauche vers l'arrière.",
+"Uke se penche en avant et alourdit ses hanches."
+]
+},
+"moroteseoinage": {
+"moment": [
+"Uke avance le pied droit : pivote quand il ramène le gauche pour se rattraper.",
+"Uke pousse vers toi : sers-toi de sa poussée pour entrer dessous."
+],
+"avant": [
+"Ko-uchi-gari : uke repart vers l'avant.",
+"O-uchi-gari : uke recule, puis revient.",
+"Tai-otoshi : uke passe sur le côté."
+],
+"apres": [
+"Seoi-otoshi : uke résiste avec le ventre. Descends plus bas.",
+"Ko-uchi-gari ou O-uchi-gari : uke se penche en arrière pour résister.",
+"Tai-otoshi : uke avance le pied droit pour s'échapper.",
+"O-soto-otoshi : uke contourne ta droite."
+],
+"contres": [
+"Ushiro-goshi ou Te-guruma : uke se baisse et soulève.",
+"Ko-soto-gari : uke recule et tire tori vers l'arrière.",
+"Tani-otoshi : uke contourne et s'assied derrière tori."
+]
+},
+"ipponseoinage": {
+"moment": [
+"Uke avance le pied droit : pivote dès que l'autre pied le rejoint.",
+"Uke pousse avec le bras droit : passe dessous."
+],
+"avant": [
+"Ko-uchi-gari : uke repart vers l'avant pour ne pas tomber.",
+"O-soto-gari : uke dégage sa jambe et revient vers toi.",
+"O-uchi-gari : uke recule, puis revient."
+],
+"apres": [
+"Seoi-otoshi : uke bloque. Descends et continue à tirer.",
+"Ko-uchi-gari : uke tire vers l'arrière. Garde son bras et fauche.",
+"O-uchi-gari : uke tire vers l'arrière sur ses deux jambes."
+],
+"contres": [
+"Hadaka-jime : uke bloque et étrangle par-derrière.",
+"Ura-nage : uke se baisse et ceinture.",
+"Tani-otoshi : uke s'assied derrière tori."
+]
+},
+"eriseoinage": {
+"moment": [
+"Uke avance le pied droit : change ta main de revers pendant ton premier pas.",
+"Uke bloque ta main droite au revers gauche : lâche et prends le revers croisé."
+],
+"avant": [
+"Ko-uchi-gari : uke repart vers l'avant.",
+"O-uchi-gari : uke recule, puis revient."
+],
+"apres": [
+"Eri-otoshi : uke résiste. Descends sur le genou droit en gardant le revers croisé.",
+"Ko-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Uke bloque le coude droit de tori avant qu'il passe sous son aisselle.",
+"Tani-otoshi : uke s'assied derrière tori."
+]
+},
+"seoiotoshi": {
+"moment": [
+"Uke résiste à une entrée debout avec le ventre : descends sous lui.",
+"Uke pousse vers l'avant : son poids passe au-dessus de toi."
+],
+"avant": [
+"Ippon-seoi-nage : uke bloque tes hanches.",
+"Harai-goshi : uke bloque en force.",
+"Ko-uchi-gari : uke repart vers l'avant."
+],
+"apres": [
+"Ko-uchi-gari : uke tire vers l'arrière pendant que tu te relèves.",
+"Kesa-gatame : garde la manche et suis uke au sol."
+],
+"contres": [
+"Uke écrase tori vers le sol et passe sur son dos.",
+"Okuri-eri-jime : uke passe dans le dos de tori resté à genoux."
+]
+},
+"eriotoshi": {
+"moment": [
+"Uke résiste à Eri-seoi-nage : descends sans lâcher le revers croisé.",
+"Uke pousse vers l'avant : son poids passe au-dessus de toi."
+],
+"avant": [
+"Eri-seoi-nage : uke bloque avec le ventre.",
+"Ko-uchi-gari : uke repart vers l'avant."
+],
+"apres": [
+"Kesa-gatame : garde la manche et suis uke au sol.",
+"Ko-uchi-gari : uke tire vers l'arrière."
+],
+"contres": [
+"Uke écrase tori vers le sol et passe sur son dos.",
+"Uke garde le coude droit serré pour bloquer l'entrée."
+]
+},
+"taiotoshi": {
+"moment": [
+"Uke avance le pied droit : recule ton pied gauche pour l'attirer, puis barre.",
+"Uke recule le pied droit : entre très bas, jambes écartées.",
+"Uke se déplace de côté vers sa droite : pivote sur le pied gauche et passe ta jambe."
+],
+"avant": [
+"O-uchi-gari : uke recule ou se redresse, puis revient.",
+"Sasae-tsurikomi-ashi : uke pousse avec le ventre.",
+"Harai-goshi : uke bloque ta hanche."
+],
+"apres": [
+"O-uchi-gari : uke recule son poids.",
+"Ko-uchi-gari : uke résiste sur la jambe droite.",
+"Uchi-mata : uke passe par-dessus ta jambe.",
+"Seoi-otoshi : uke est collé à ton dos."
+],
+"contres": [
+"O-soto-gari : uke recule le pied gauche en tournant et fauche.",
+"De-ashi-barai : uke passe la jambe et balaie.",
+"Tani-otoshi : uke passe la jambe et s'assied derrière tori."
+]
+},
+"ukiotoshi": {
+"moment": [
+"Uke avance le pied droit en suivant ta traction : tire quand son poids arrive dessus.",
+"Uke pousse fort : recule dans la même direction que lui."
+],
+"avant": [
+"Hiza-guruma : uke passe au-dessus de ton pied.",
+"Recul en pas glissés : fais-le suivre deux ou trois pas."
+],
+"apres": [
+"Tai-otoshi : uke avance la jambe pour se rattraper. Barre-la.",
+"Contrôle au sol : garde la manche et relève-toi près de lui."
+],
+"contres": [
+"Uke lâche la prise ou s'arrête avant le dernier pas.",
+"O-soto-gari : uke dépasse tori et fauche sa jambe avant."
+]
+},
+"sumiotoshi": {
+"moment": [
+"Uke recule : suis-le et pousse au moment où son poids arrive sur le talon droit.",
+"Uke attaque Uchi-mata dans le vide : il est déjà déséquilibré."
+],
+"avant": [
+"Uki-otoshi : uke tire vers l'arrière pour résister.",
+"O-uchi-gari : uke recule sur ses talons."
+],
+"apres": [
+"O-soto-gari : uke reste debout sur le pied droit.",
+"Ko-soto-gari : uke garde le talon droit au sol. Fauche-le."
+],
+"contres": [
+"Uke recule le pied droit et retrouve son équilibre.",
+"Ippon-seoi-nage : uke pivote et utilise la poussée de tori."
+]
+},
+"kataguruma": {
+"moment": [
+"Uke avance le pied droit : descends pendant son pas et prends son poids.",
+"Uke passe au-dessus d'une attaque : ses jambes sont près de toi."
+],
+"avant": [
+"Morote-seoi-nage : uke contourne ton entrée.",
+"O-uchi-gari : uke repart vers l'avant."
+],
+"apres": [
+"Morote-gari : uke recule. Avance et repousse-le.",
+"Contrôle au sol : garde la manche et accompagne la chute."
+],
+"contres": [
+"Uke recule les jambes et pèse sur les épaules de tori.",
+"Okuri-eri-jime : uke passe dans le dos de tori trop penché."
+],
+"variantes": [
+"Sans se relever : fais basculer uke en restant à genoux. C'est plus facile pour le dos."
+]
+},
+"sukuinage": {
+"moment": [
+"Uke attaque avec la hanche : baisse-toi et passe derrière lui.",
+"Uke te tient à la taille : dégage une jambe et place-la derrière lui."
+],
+"avant": [
+"Blocage d'une attaque de hanche : descends avant de passer les bras.",
+"O-soto-gari : uke avance sa hanche pour résister."
+],
+"apres": [
+"Tani-otoshi : tu n'arrives pas à soulever. Assieds-toi derrière lui.",
+"Contrôle de côté au sol : suis uke et immobilise."
+],
+"contres": [
+"Uchi-mata : uke se penche et passe sa jambe entre celles de tori.",
+"Uke se penche en avant et recule ses hanches."
+]
+},
+"teguruma": {
+"moment": [
+"Uke attaque avec une jambe levée, par exemple Uchi-mata ou Harai-goshi : passe la main entre ses jambes.",
+"Uke entre avec la hanche : baisse-toi avant de soulever."
+],
+"avant": [
+"Blocage bas : plie les genoux et colle-toi à uke.",
+"Esquive d'Uchi-mata : retire ta jambe, puis soulève."
+],
+"apres": [
+"Ura-nage : tu ne peux pas le retourner. Bascule vers l'arrière.",
+"Contrôle de côté au sol : accompagne la chute et immobilise."
+],
+"contres": [
+"Uke repose sa jambe et recule ses hanches.",
+"O-uchi-gari : uke accroche la jambe de tori vers l'arrière."
+]
+},
+"morotegari": {
+"moment": [
+"Uke se redresse ou lève les bras : ses jambes sont libres.",
+"Uke avance : baisse-toi et entre à sa rencontre."
+],
+"avant": [
+"Une attaque vers l'avant : uke recule le buste pour résister.",
+"Une feinte haute : uke lève les bras."
+],
+"apres": [
+"Contrôle de côté au sol : passe ses jambes et immobilise.",
+"Kuchiki-taoshi : uke dégage une jambe. Garde l'autre."
+],
+"contres": [
+"Uke recule les jambes et pèse sur le dos de tori.",
+"Tawara-gaeshi : uke ceinture tori par-dessus et bascule vers l'arrière."
+]
+},
+"kuchikitaoshi": {
+"moment": [
+"Uke avance le pied droit : attrape la jambe quand son poids est sur le talon.",
+"Uke recule pour résister : pousse dans la même direction."
+],
+"avant": [
+"Ko-uchi-gari : uke lève le pied. Attrape la jambe.",
+"Ippon-seoi-nage : uke tire vers l'arrière."
+],
+"apres": [
+"Ko-uchi-gari : uke repose le pied. Fauche-le.",
+"O-uchi-gari : uke tient sur l'autre jambe. Attaque-la."
+],
+"contres": [
+"Uke recule la jambe et pèse sur l'épaule de tori.",
+"Uchi-mata : uke pivote avec la jambe tenue."
+]
+},
+"kibisugaeshi": {
+"moment": [
+"Uke met tout son poids sur le talon droit : attrape-le avant qu'il bouge.",
+"Uke recule après une attaque vers l'avant : descends et bloque son talon."
+],
+"avant": [
+"Ko-uchi-gari : uke retire le pied juste assez pour échapper au fauchage.",
+"Seoi-nage : uke tire vers l'arrière."
+],
+"apres": [
+"Kuchiki-taoshi : uke lève le pied. Remonte ta main derrière le genou.",
+"Contrôle de côté au sol : avance et immobilise."
+],
+"contres": [
+"Uke retire le pied et pèse sur le dos de tori.",
+"Uke tourne vers l'avant et sort sa jambe."
+]
+},
+"tomoenage": {
+"moment": [
+"Uke pousse fort vers toi : cède et passe dessous.",
+"Uke avance le pied droit : glisse ton pied gauche entre les siens.",
+"Uke est courbé en position basse : appuie vers le bas et profite de sa remontée."
+],
+"avant": [
+"O-uchi-gari : uke repart vers l'avant.",
+"Poussée franche : uke repousse à son tour."
+],
+"apres": [
+"Position à cheval : suis uke en roulant et immobilise.",
+"Juji-gatame : garde un bras pendant la chute, si tu es autorisé à faire des clés."
+],
+"contres": [
+"Uke contourne le pied et immobilise tori en Kesa-gatame.",
+"Uke avance ses hanches et s'accroupit contre tori."
+],
+"variantes": [
+"Tu peux tenir les deux revers ou les deux manches."
+]
+},
+"yokotomoenage": {
+"moment": [
+"Uke pousse en diagonale : passe dessous en travers.",
+"Uke bloque Tomoe-nage de face : change d'angle."
+],
+"avant": [
+"Tomoe-nage : uke s'arrête devant ton pied.",
+"O-uchi-gari : uke repart vers l'avant."
+],
+"apres": [
+"Juji-gatame : tu es déjà en travers de lui, si tu es autorisé à faire des clés.",
+"Position à cheval : suis uke et immobilise."
+],
+"contres": [
+"Uke écarte le pied de tori et passe sur le côté.",
+"Uke recule et reste debout pendant que tori est au sol."
+]
+},
+"sumigaeshi": {
+"moment": [
+"Uke est courbé, hanches en arrière : passe dessous et crochète.",
+"Uke pousse pour se dégager : tombe dans sa direction."
+],
+"avant": [
+"O-uchi-gari : uke résiste et se penche vers l'avant.",
+"Une attaque de seoi d'uke : saute autour de sa hanche et passe dessous."
+],
+"apres": [
+"Position à cheval : garde les saisies et roule avec lui.",
+"O-uchi-gari : uke se redresse. Reste debout et fauche."
+],
+"contres": [
+"Uke passe la jambe libre et immobilise tori au sol.",
+"Uke se redresse avant que tori soit dessous."
+],
+"variantes": [
+"Hikkomi-gaeshi : même principe, avec une saisie à la ceinture par-dessus le dos."
+]
+},
+"uranage": {
+"moment": [
+"Uke attaque avec la hanche ou avec un grand mouvement de jambe : baisse-toi et ceinture.",
+"Uke passe devant toi : colle ton ventre contre son côté."
+],
+"avant": [
+"Blocage bas : plie les genoux avant de soulever.",
+"Ushiro-goshi : tu soulèves uke sans pouvoir reculer."
+],
+"apres": [
+"Contrôle de côté au sol : tourne-toi vers uke et immobilise."
+],
+"contres": [
+"O-uchi-gari : uke accroche la jambe de tori vers l'arrière.",
+"Uke se penche en avant et recule ses hanches."
+]
+},
+"taniotoshi": {
+"moment": [
+"Uke recule ou tire vers l'arrière : bloque ses talons et pars dans la même direction.",
+"Uke attaque avec la hanche : passe derrière lui."
+],
+"avant": [
+"De-ashi-barai : uke plie les genoux pour résister.",
+"O-soto-gari : uke recule le pied gauche et résiste fort.",
+"Seoi-nage : uke se redresse vers l'arrière."
+],
+"apres": [
+"Contrôle de côté au sol : tourne-toi vers uke dès la chute."
+],
+"contres": [
+"Uchi-mata : uke tourne vers l'avant avant de s'asseoir.",
+"Uke avance ses pieds et passe devant la jambe tendue."
+]
+},
+"yokootoshi": {
+"moment": [
+"Uke se déplace vers son côté droit : prolonge son pas et tends ta jambe.",
+"Uke a son poids sur le pied droit : il ne peut plus le lever."
+],
+"avant": [
+"De-ashi-barai : uke repose lourdement le pied droit.",
+"Okuri-ashi-barai : uke résiste sur le côté."
+],
+"apres": [
+"Contrôle au sol : garde la manche et tourne-toi vers uke."
+],
+"contres": [
+"Uke passe le pied au-dessus de la jambe tendue.",
+"Uke plie les genoux et immobilise tori au sol."
+]
+},
+"ukiwaza": {
+"moment": [
+"Uke avance le pied droit : tends ta jambe devant ce pied.",
+"Uke recule le pied droit : suis-le, soulève-le vers son avant droit, puis tombe sur le côté."
+],
+"avant": [
+"Uki-otoshi : uke avance la jambe pour se rattraper.",
+"Une fausse poussée : uke pousse à son tour."
+],
+"apres": [
+"Contrôle au sol : garde la manche et roule vers uke."
+],
+"contres": [
+"Uke enjambe la jambe tendue.",
+"Uke s'arrête et immobilise tori tombé trop tôt."
+]
+},
+"yokowakare": {
+"moment": [
+"Uke avance en poussant : jette-toi en travers de ses jambes.",
+"Uke attaque avec la hanche : laisse-le passer, puis tombe devant lui."
+],
+"avant": [
+"Koshi-guruma ou Uki-goshi d'uke : contourne sa hanche.",
+"Uki-waza : uke avance les deux pieds."
+],
+"apres": [
+"Contrôle au sol : garde les saisies et tourne-toi vers uke."
+],
+"contres": [
+"Uke recule les hanches et s'arrête.",
+"Uke enjambe le corps de tori."
+]
+},
+"yokoguruma": {
+"moment": [
+"Uke attaque avec la hanche : tourne autour de lui, puis tombe.",
+"Uke se penche en avant pour échapper à Ura-nage : passe ta jambe entre les siennes."
+],
+"avant": [
+"Ura-nage : uke se courbe pour résister.",
+"Blocage d'une attaque de hanche : ceinture avant de tourner."
+],
+"apres": [
+"Contrôle au sol : garde la ceinture et roule vers uke."
+],
+"contres": [
+"Uke écarte les jambes et reste au-dessus de tori.",
+"Uke immobilise tori resté sous lui."
+]
+},
+"yokogake": {
+"moment": [
+"Uke a tout son poids sur le pied droit : pousse ce pied sous lui.",
+"Uke avance le pied droit : redresse-le sur le bord du pied et attaque."
+],
+"avant": [
+"De-ashi-barai : uke pose lourdement son pied.",
+"Sasae-tsurikomi-ashi : uke résiste sur la cheville."
+],
+"apres": [
+"Contrôle de côté au sol : tourne-toi vers uke dès la chute."
+],
+"contres": [
+"Uke lève le pied droit et tori tombe seul.",
+"Uke avance l'autre pied et immobilise tori."
+]
+},
+"sotomakikomi": {
+"moment": [
+"Uke avance le pied droit : enroule son bras quand son poids arrive devant.",
+"Uke bloque une attaque de hanche : passe ton bras par-dessus le sien."
+],
+"avant": [
+"O-soto-gari : uke avance le pied gauche pour résister.",
+"Harai-goshi ou Tai-otoshi : uke reste debout. Enroule-toi."
+],
+"apres": [
+"Kesa-gatame : tu tiens déjà son bras au sol. Roule sur le côté pour ne pas l'écraser."
+],
+"contres": [
+"Ushiro-goshi ou Ura-nage : uke se baisse et soulève avant l'enroulement.",
+"Uke retire son bras et passe dans le dos de tori."
+]
+},
+"hanemakikomi": {
+"moment": [
+"Uke avance le pied droit : attaque Hane-goshi, puis enroule son bras.",
+"Uke résiste à Hane-goshi : profite du contact déjà en place."
+],
+"avant": [
+"Hane-goshi : uke reste debout.",
+"O-goshi : uke bloque ton bras dans le dos."
+],
+"apres": [
+"Kesa-gatame : garde son bras et roule sur le côté."
+],
+"contres": [
+"Ushiro-goshi : uke se baisse et soulève.",
+"Uke retire son bras et passe dans le dos de tori."
+]
+},
+"iriminage": {
+"moment": [
+"Uke frappe ou saisit en avançant : entre à côté de son bras pendant son pas.",
+"Uke se redresse : avance à ce moment-là."
+],
+"avant": [
+"Uchi-uke ou Soto-uke : dévie le bras avant d'entrer.",
+"Un atemi contrôlé : uke s'arrête et relève la tête."
+],
+"apres": [
+"O-soto-gari : uke reste debout sur la jambe proche.",
+"Contrôle au sol : garde un bras et reste près de l'épaule."
+],
+"contres": [
+"Uke se baisse et tourne pour refaire face à tori.",
+"Uke recule vite et reprend la distance."
+]
+},
+"shihonage": {
+"moment": [
+"Uke te saisit le poignet : prends le sien et avance devant lui.",
+"Uke frappe de haut en bas : accompagne le bras, puis passe dessous."
+],
+"avant": [
+"Un atemi contrôlé : uke relâche son bras.",
+"Kote-hineri : uke lève le coude."
+],
+"apres": [
+"Contrôle du poignet au sol : garde sa main près de l'épaule.",
+"Kote-gaeshi : uke bloque ton passage sous le bras."
+],
+"contres": [
+"Uke tourne dans la même direction que tori et reste face à lui.",
+"Uke ramène son coude contre son corps."
+]
+},
+"kaitennage": {
+"moment": [
+"Uke frappe de haut en bas ou saisit ton poignet : guide son bras vers le bas.",
+"Uke se penche pour reprendre son bras : contrôle sa tête."
+],
+"avant": [
+"Ude-osae : uke se relève. Pousse son bras au-dessus du dos.",
+"Une esquive de l'axe : uke passe devant toi."
+],
+"apres": [
+"Contrôle au sol : garde le poignet et avance."
+],
+"contres": [
+"Uke se redresse avant que le bras monte.",
+"Uke fait lui-même une roulade avant et s'éloigne."
+]
+},
+"kokyunage": {
+"moment": [
+"Uke pousse ou frappe avec élan : laisse passer sa force et guide-la.",
+"Uke saisit sans tirer : tourne pour créer le mouvement."
+],
+"avant": [
+"Une esquive du corps : uke continue tout droit.",
+"Une ouverture de la main : guide le bras vers le bas ou vers le haut."
+],
+"apres": [
+"Irimi-nage : uke se redresse devant toi.",
+"Contrôle au sol : garde un bras et reprends la distance."
+],
+"contres": [
+"Uke lâche la saisie et recule.",
+"Uke baisse ses hanches et s'arrête."
+]
+},
+"koshinage": {
+"moment": [
+"Uke te tient le poignet et avance : lève le bras et entre dessous.",
+"Uke se redresse, bras haut : sa taille est ouverte."
+],
+"avant": [
+"Shiho-nage : uke lève le bras et résiste.",
+"Un atemi contrôlé : uke relâche son équilibre."
+],
+"apres": [
+"Contrôle au sol : garde le bras et accompagne la chute."
+],
+"contres": [
+"Uke baisse ses hanches et s'éloigne.",
+"Ura-nage : uke ceinture tori avant d'être chargé."
+]
+},
+"tenshinage": {
+"moment": [
+"Uke te saisit les deux poignets et pousse : avance sur son côté.",
+"Uke tire vers lui : suis sa traction et sépare tes mains."
+],
+"avant": [
+"Un atemi contrôlé : uke relâche un poignet.",
+"Un pas sur le côté : uke tourne ses épaules."
+],
+"apres": [
+"O-soto-gari : uke reste debout sur la jambe proche.",
+"Irimi-nage : uke lâche une main et se redresse."
+],
+"contres": [
+"Uke lâche les deux poignets et recule.",
+"Uke avance ses hanches et reste droit."
+]
+},
+"udekimenage": {
+"moment": [
+"Uke te ceinture par-derrière : libère un bras et tends le sien.",
+"Uke te pousse ou frappe bras tendu : entre sous son coude."
+],
+"avant": [
+"Un atemi contrôlé sur le pied ou les côtes : uke relâche sa saisie.",
+"Waki-gatame : uke avance pour soulager son coude."
+],
+"apres": [
+"Ude-osae : uke ne chute pas. Amène-le à plat ventre."
+],
+"contres": [
+"Uke plie le coude et le ramène au corps.",
+"Uke avance plus vite que tori et sort son bras."
+]
+},
+"kotegaeshi": {
+"moment": [
+"Uke te saisit au revers ou te frappe : prends sa main avant qu'il la retire.",
+"Uke recule son bras : suis la main et tourne-la vers l'extérieur."
+],
+"avant": [
+"Un atemi contrôlé : uke relâche ses doigts.",
+"Kote-hineri : uke résiste dans l'autre direction."
+],
+"apres": [
+"Ude-hishigi-hiza-gatame ou contrôle du bras : uke est au sol, garde le poignet.",
+"Ude-osae : retourne uke à plat ventre."
+],
+"contres": [
+"Uke ferme le poing et ramène son coude au corps.",
+"Uke avance vers tori pour enlever la tension."
+]
+},
+"kotehineri": {
+"moment": [
+"Uke te saisit le poignet ou le revers : garde sa main contre toi.",
+"Uke tend le bras : tourne ton corps pour contrôler le coude."
+],
+"avant": [
+"Un atemi contrôlé : uke relâche.",
+"Un dégagement du poignet : attrape sa main au passage."
+],
+"apres": [
+"Ude-osae : abaisse son coude et amène-le au sol.",
+"Ude-hishigi-waki-gatame : uke tend le bras.",
+"Kote-gaeshi : uke résiste en tournant dans l'autre direction."
+],
+"contres": [
+"Uke plie le coude et se rapproche de tori.",
+"Uke suit la rotation avec tout son corps."
+]
+},
+"kotemawashi": {
+"moment": [
+"Uke te saisit au poignet ou au revers : fixe sa main avec la tienne.",
+"Uke pousse avec un bras un peu plié : son poignet est facile à tourner."
+],
+"avant": [
+"Un pas de côté : sors de la ligne de sa poussée."
+],
+"apres": [
+"Ude-osae : uke baisse l'épaule. Amène-le au sol.",
+"Kote-hineri : uke tend le bras."
+],
+"contres": [
+"Uke lâche sa saisie dès le début.",
+"Uke lève le coude et avance."
+]
+},
+"tekubiosae": {
+"moment": [
+"Uke garde le coude plié près de toi : plie son poignet vers l'avant-bras.",
+"Uke veut retirer sa main : accompagne-la en gardant son coude contre toi."
+],
+"avant": [
+"Un blocage de l'avant-bras : uke plie le bras.",
+"Ude-hishigi-waki-gatame : uke plie le coude pour s'échapper."
+],
+"apres": [
+"Un passage dans le dos : garde le poignet et contrôle son épaule."
+],
+"contres": [
+"Uke tend le bras avant que son coude soit bloqué.",
+"Uke tourne vers tori et libère son coude."
+]
+},
+"udeosae": {
+"moment": [
+"Uke tend le bras vers toi : prends le poignet et le coude.",
+"Uke baisse l'épaule après une clé de poignet : guide-le vers le sol."
+],
+"avant": [
+"Kote-hineri ou Kote-mawashi : le poignet est déjà contrôlé.",
+"Kaiten-nage : uke se redresse."
+],
+"apres": [
+"Contrôle au sol : garde son bras plus haut que son épaule.",
+"Kote-gaeshi : uke roule et se relève."
+],
+"contres": [
+"Uke plie le coude et tourne vers tori.",
+"Uke avance et se redresse avant d'être au sol."
+]
+},
+"udenobashi": {
+"moment": [
+"Uke tend le bras : garde le coude tourné vers le haut.",
+"Uke tient une arme : contrôle la main avant le coude."
+],
+"avant": [
+"Kote-gaeshi : uke est au sol, le bras tendu.",
+"Ude-osae : uke change la position de sa main."
+],
+"apres": [
+"Désarmement : ouvre la main sans toucher la lame."
+],
+"contres": [
+"Uke plie le coude avant l'extension.",
+"Uke roule vers son épaule pour enlever la tension."
+]
+},
+"yukichigae": {
+"moment": [
+"Uke te saisit au revers : passe sous son bras en gardant sa main.",
+"Uke tire vers lui : avance avec sa traction."
+],
+"avant": [
+"Un atemi contrôlé : uke relâche."
+],
+"apres": [
+"Un contrôle de l'épaule : pose ta main dessus et guide-le vers le sol.",
+"Ude-garami : son bras se plie derrière lui."
+],
+"contres": [
+"Uke tourne avec tori et reste face à lui.",
+"Uke lâche le revers et retire son bras."
+]
+},
+"yubikansetsu": {
+"moment": [
+"Uke te ceinture ou te saisit : prends deux doigts ensemble, jamais un seul.",
+"Uke relâche ses doigts : ouvre sa main sans tirer d'un coup."
+],
+"avant": [
+"Un atemi contrôlé : uke desserre sa prise."
+],
+"apres": [
+"Kote-gaeshi ou Kote-hineri : sa main est ouverte. Prends le poignet."
+],
+"contres": [
+"Uke ferme le poing ou lâche tout de suite.",
+"Uke rapproche son bras pour enlever la tension."
+]
+},
+"udegarami": {
+"moment": [
+"Uke au sol tend le bras pour repousser : plie-le et enveloppe-le.",
+"Uke debout lève le bras pour frapper ou bloquer : passe ton bras derrière."
+],
+"avant": [
+"Yoko-shiho-gatame : uke pousse avec un bras pour sortir.",
+"Ude-hishigi-juji-gatame : uke plie le bras."
+],
+"apres": [
+"Ude-hishigi-waki-gatame ou Ude-gatame : uke tend le bras.",
+"Immobilisation : garde le contrôle s'il ne donne pas le bras."
+],
+"contres": [
+"Uke tend le bras ou attrape sa ceinture.",
+"Uke tourne vers tori et colle son coude au corps."
+]
+},
+"udehishigijujigatame": {
+"moment": [
+"Uke est au sol, un bras tendu vers toi : garde le poignet et passe ta jambe.",
+"Après une projection : tu tiens déjà la manche."
+],
+"avant": [
+"O-soto-gari ou Seoi-nage : garde le bras pendant la chute.",
+"Kata-te-jime : uke repousse avec un bras."
+],
+"apres": [
+"Okuri-eri-jime : uke se relève ou se retourne.",
+"Ude-garami : uke plie le bras."
+],
+"contres": [
+"Uke joint ses mains et ramène son coude au sol.",
+"Uke tourne vers tori et passe la jambe posée sur sa tête."
+]
+},
+"udehishigiudegatame": {
+"moment": [
+"Uke tend le bras pour te repousser : bloque sa main sur ton épaule.",
+"Uke tient ton revers bras tendu : garde sa main contre toi."
+],
+"avant": [
+"Yoko-shiho-gatame : uke repousse ton visage ou ton épaule.",
+"O-uchi-gari : uke tend les bras pour se rattraper."
+],
+"apres": [
+"Kesa-gatame : uke dégage le bras. Immobilise-le.",
+"Ude-garami : uke plie le coude."
+],
+"contres": [
+"Uke tourne le pouce vers le haut et plie le bras.",
+"O-uchi-gari : debout, uke avance et fauche."
+]
+},
+"udehishigiwakigatame": {
+"moment": [
+"Uke te saisit ou te pousse bras tendu : passe le bras sous ton aisselle.",
+"Uke pique vers l'avant : esquive et suis son bras."
+],
+"avant": [
+"Ude-garami : uke tend le bras.",
+"Kata-te-jime d'uke : contrôle le bras qui étrangle."
+],
+"apres": [
+"Ude-osae : uke descend. Contrôle-le au sol sans te laisser tomber.",
+"Kote-gaeshi : uke plie le bras."
+],
+"contres": [
+"Uke plie le coude et avance devant tori.",
+"Uke fait une roulade vers l'avant pour enlever la tension."
+]
+},
+"udehishigiharagatame": {
+"moment": [
+"Uke à quatre pattes tend un bras : place ton ventre contre son coude.",
+"Uke frappe du poing : esquive, saisis le poignet et contrôle son buste."
+],
+"avant": [
+"Un retournement qui échoue : uke tend un bras pour tenir."
+],
+"apres": [
+"Okuri-eri-jime : uke protège son bras et ouvre son cou.",
+"Contrôle au sol : uke s'aplatit."
+],
+"contres": [
+"Uke ramène son coude sous lui.",
+"Uke tourne l'épaule vers le sol et avance."
+]
+},
+"udehishigihizagatame": {
+"moment": [
+"Uke est au-dessus de toi ou se penche vers toi : bloque son bras et place ton genou.",
+"Uke est sur le dos, bras tendu : pose son bras sur ta cuisse."
+],
+"avant": [
+"Kesa-gatame : uke tend le bras pour sortir.",
+"Ko-uchi-gari d'uke : garde son bras quand il tombe vers l'avant."
+],
+"apres": [
+"Ude-hishigi-ashi-gatame : ton genou glisse. Passe la jambe.",
+"Ude-garami : uke plie le bras."
+],
+"contres": [
+"Uke plie le coude et se rapproche.",
+"Uke tourne le bras pour changer l'orientation du coude."
+]
+},
+"udehishigiashigatame": {
+"moment": [
+"Uke tend le bras pendant que tes jambes sont libres : passe ta jambe par-dessus.",
+"Uke sort d'une autre clé de bras : garde son poignet."
+],
+"avant": [
+"Kesa-gatame : uke pousse avec le bras.",
+"Ude-hishigi-hiza-gatame : ton genou n'est plus sur le coude."
+],
+"apres": [
+"Ude-garami : uke plie le bras. Enroule-le avec ta jambe.",
+"Immobilisation : uke retire son bras."
+],
+"contres": [
+"Uke plie le bras et tourne vers tori.",
+"Uke repousse la jambe avec sa main libre."
+]
+},
+"kataashihishigi": {
+"moment": [
+"Situation d'étude seulement, avec un professeur : uke est sur le dos et ne bouge pas."
+],
+"apres": [
+"Relâche tout de suite, puis reprends la distance."
+],
+"contres": [
+"Uke tape dès qu'il sent une tension. Il ne tourne jamais brusquement."
+]
+},
+"hizahishigi": {
+"moment": [
+"Situation d'étude seulement, avec un professeur : uke est immobile et prévenu."
+],
+"apres": [
+"Relâche tout de suite, puis reprends la distance."
+],
+"contres": [
+"Uke tape dès qu'il sent une tension. Il ne tourne jamais brusquement."
+]
+},
+"katajujijime": {
+"moment": [
+"Uke est sur le dos, bras écartés : prends d'abord le premier revers très profond.",
+"Uke est entre tes jambes : tire-le vers toi pour qu'il ne se redresse pas."
+],
+"avant": [
+"Tate-shiho-gatame : uke repousse et ouvre son cou."
+],
+"apres": [
+"Ude-hishigi-juji-gatame : uke tend un bras pour se défendre.",
+"Immobilisation : uke protège son cou."
+],
+"contres": [
+"Uke bloque le coude de tori et rentre le menton.",
+"Sode-tsuri-komi-goshi : debout, uke lève une manche et pivote."
+]
+},
+"namijujijime": {
+"moment": [
+"Uke est sur le dos ou entre tes jambes : tes deux mains passent facilement dans son col.",
+"Uke repousse ta poitrine : ses coudes s'écartent."
+],
+"avant": [
+"Tate-shiho-gatame : uke lève les bras."
+],
+"apres": [
+"Kata-juji-jime : une main ne passe pas bien. Tourne-la.",
+"Ude-hishigi-juji-gatame : uke tend un bras."
+],
+"contres": [
+"Uke écarte les coudes de tori et se redresse.",
+"Uke rentre le menton et bloque une main."
+]
+},
+"gyakujujijime": {
+"moment": [
+"Uke est sur le dos ou entre tes jambes : glisse tes doigts dans son col.",
+"Uke baisse la tête vers toi : le col s'ouvre."
+],
+"avant": [
+"Tate-shiho-gatame : uke lève les bras."
+],
+"apres": [
+"Kata-juji-jime : une main ne passe pas bien. Tourne-la.",
+"Ude-hishigi-juji-gatame : uke tend un bras."
+],
+"contres": [
+"Uke passe ses mains entre les bras de tori et les écarte.",
+"Uke rentre le menton et se rapproche."
+]
+},
+"hadakajime": {
+"moment": [
+"Uke te tourne le dos, debout ou au sol : passe derrière lui.",
+"Uke attaque Seoi-nage et reste bloqué : tu es déjà derrière."
+],
+"avant": [
+"Contrôle du dos : place tes jambes avant ton bras.",
+"Une esquive de coup de poing : passe derrière uke."
+],
+"apres": [
+"Okuri-eri-jime : uke protège sa gorge. Prends le col.",
+"Kata-ha-jime : uke lève un bras."
+],
+"contres": [
+"Uke rentre le menton et tire le bras vers le bas avec ses deux mains.",
+"Uke tourne son corps et passe la tête sous l'aisselle de tori."
+]
+},
+"okurierijime": {
+"moment": [
+"Uke est à quatre pattes ou assis devant toi : prends son col par-derrière.",
+"Uke reste à genoux après une attaque : passe dans son dos."
+],
+"avant": [
+"Hadaka-jime : uke protège sa gorge.",
+"Ude-hishigi-juji-gatame : uke se retourne."
+],
+"apres": [
+"Kata-ha-jime : uke lève le bras. Passe derrière sa nuque.",
+"Kami-shiho-gatame : uke se retourne sur le dos."
+],
+"contres": [
+"Uke bloque la main qui tient le col et tourne vers elle.",
+"Uke rentre le menton et ramène ses épaules."
+]
+},
+"katahajime": {
+"moment": [
+"Uke lève un bras pour se défendre : passe le tien dessous.",
+"Uke est assis devant toi : contrôle son dos avec tes jambes."
+],
+"avant": [
+"Okuri-eri-jime : uke lève le bras pour défendre son col."
+],
+"apres": [
+"Okuri-eri-jime : uke ramène le bras. Reprends le deuxième revers.",
+"Ude-hishigi-juji-gatame : uke tend le bras contrôlé."
+],
+"contres": [
+"Uke ramène son coude au corps et bloque la main au col.",
+"Uke tourne vers tori avant que la main passe derrière sa nuque."
+]
+},
+"katatejime": {
+"moment": [
+"Uke est sur le dos et tu es de côté : une main tient le col, l'autre le contrôle.",
+"Uke baisse la garde pendant une immobilisation : prends son revers."
+],
+"avant": [
+"Yoko-shiho-gatame : uke tourne la tête."
+],
+"apres": [
+"Ude-hishigi-juji-gatame : uke repousse avec un bras tendu.",
+"Immobilisation : uke protège son cou."
+],
+"contres": [
+"Ude-hishigi-waki-gatame : uke contrôle le bras qui étrangle.",
+"Uke repousse le coude de tori et tourne vers lui."
+]
+},
+"sankakujime": {
+"moment": [
+"Uke est entre tes jambes avec un seul bras engagé : passe ta jambe sur sa nuque.",
+"Uke est à quatre pattes : passe ta jambe entre son bras et son cou."
+],
+"avant": [
+"Ude-hishigi-juji-gatame : uke retire un bras.",
+"Kata-juji-jime : uke repousse avec un bras."
+],
+"apres": [
+"Ude-hishigi-juji-gatame ou Ude-garami : son bras est déjà isolé.",
+"Immobilisation en triangle : retourne uke sur le dos."
+],
+"contres": [
+"Uke se redresse, rentre le menton et garde ses deux bras du même côté.",
+"Uke rapproche ses genoux pour enlever la pression."
+]
+},
+"ashigatamejime": {
+"moment": [
+"Uke est sur le dos, sa tête contrôlée par ton bras : passe ta jambe.",
+"Uke tourne la tête vers toi pour sortir : la place est ouverte."
+],
+"avant": [
+"Kesa-gatame ou Yoko-shiho-gatame : uke essaie de se retourner.",
+"Kami-shiho-gatame d'uke : place ta jambe pour te défendre."
+],
+"apres": [
+"Ude-hishigi-ude-gatame : uke repousse ta jambe avec le bras.",
+"Immobilisation : uke dégage sa tête."
+],
+"contres": [
+"Uke attrape la jambe avant qu'elle passe derrière la nuque.",
+"Uke rentre le menton et tourne vers tori."
+]
+},
+"oitsuki": {
+"moment": [
+"Uke recule : avance d'un pas et frappe en même temps.",
+"Uke baisse sa garde après une feinte."
+],
+"avant": [
+"Une feinte du bras avant : uke lève les mains."
+],
+"apres": [
+"Gyaku-tsuki : frappe avec l'autre poing sans avancer.",
+"Mae-geri : uke recule encore."
+],
+"contres": [
+"Jodan-age-uke ou Soto-uke : uke dévie, puis riposte.",
+"Uke sort de l'axe et passe à côté du bras."
+]
+},
+"gyakutsuki": {
+"moment": [
+"Uke vient d'attaquer : bloque, puis frappe pendant qu'il est ouvert.",
+"Uke est à portée sans que tu aies besoin d'avancer."
+],
+"avant": [
+"Un blocage : la rotation des hanches prépare déjà le coup.",
+"Oi-tsuki : uke a levé sa garde."
+],
+"apres": [
+"Mawashi-geri : uke ferme sa garde au centre.",
+"Une saisie et une projection : uke est tout près."
+],
+"contres": [
+"Gedan-barai ou Uchi-uke : uke dévie, puis riposte.",
+"Uke recule d'un pas et reprend la distance."
+]
+},
+"maitetsuki": {
+"moment": [
+"Uke avance vers toi : arrête-le avec le poing avant.",
+"Uke hésite : ce coup court ouvre la garde."
+],
+"apres": [
+"Gyaku-tsuki : le deuxième poing suit directement.",
+"Une saisie du bras : uke lève la main."
+],
+"contres": [
+"Uke écarte le poing avec la main ouverte.",
+"Uke recule la tête et riposte quand le bras revient."
+]
+},
+"tsukake": {
+"moment": [
+"Uke est droit devant toi, à distance d'un bras.",
+"Uke avance : ton coup l'arrête."
+],
+"avant": [
+"Une feinte haute : uke lève les bras."
+],
+"apres": [
+"Une saisie du bras ou du revers : uke réagit vers l'avant.",
+"Un deuxième coup de l'autre main."
+],
+"contres": [
+"Soto-uke ou Gedan-barai : uke dévie le bras.",
+"Uke esquive sur le côté et contrôle le coude."
+]
+},
+"agetsuki": {
+"moment": [
+"Uke est très près et penché vers toi.",
+"Uke tire ton revers : utilise sa traction pour avancer."
+],
+"avant": [
+"Un coup au ventre : uke baisse la tête ou les bras."
+],
+"apres": [
+"Une saisie ou une projection de hanche : uke se redresse."
+],
+"contres": [
+"Uke recule le menton et abaisse la main sur ton poignet.",
+"Uke garde les coudes serrés devant lui."
+]
+},
+"nanametsuki": {
+"moment": [
+"Uke protège le centre : passe par le côté.",
+"Uke tourne la tête ou se décale."
+],
+"avant": [
+"Un coup direct : uke resserre sa garde."
+],
+"apres": [
+"Un coup de l'autre main : ton corps a déjà tourné."
+],
+"contres": [
+"Uke bloque à l'intérieur du bras avec Uchi-uke.",
+"Uke entre tout près et saisit le bras."
+]
+},
+"mawashitsuki": {
+"moment": [
+"Uke garde les mains devant lui : contourne-les.",
+"Uke est à courte distance."
+],
+"avant": [
+"Un coup direct : uke avance ses mains."
+],
+"apres": [
+"Un genou ou une projection : uke est tout près."
+],
+"contres": [
+"Uke bloque à l'intérieur du bras et avance.",
+"Uke se baisse et passe à côté."
+]
+},
+"yokotsuki": {
+"moment": [
+"Uke arrive sur ton côté : frappe sans tourner tout le corps.",
+"Uke te saisit la manche ou l'épaule."
+],
+"apres": [
+"Un pivot vers uke avec Gyaku-tsuki.",
+"Une saisie du bras : garde uke à distance."
+],
+"contres": [
+"Uke dévie le bras avec la main ouverte.",
+"Uke passe derrière toi."
+]
+},
+"shuto": {
+"moment": [
+"Uke t'attrape ou attaque en oblique : frappe pendant que son bras est occupé.",
+"Uke ouvre le côté du cou ou des côtes. À l'entraînement, arrête-toi avant le contact."
+],
+"avant": [
+"Un blocage circulaire : la même main peut repartir en coup."
+],
+"apres": [
+"Irimi-nage : uke recule la tête.",
+"Une saisie du bras : ta main est déjà près de lui."
+],
+"contres": [
+"Uke bloque avec l'avant-bras et entre.",
+"Uke recule hors de portée."
+]
+},
+"haitouchi": {
+"moment": [
+"Uke est de côté : ta main contourne sa garde.",
+"Uke esquive vers l'extérieur d'un premier coup."
+],
+"avant": [
+"Un coup direct : uke resserre sa garde."
+],
+"apres": [
+"Une saisie du col ou de la nuque, sans tirer sur le cou."
+],
+"contres": [
+"Uke bloque à l'intérieur du bras.",
+"Uke se baisse sous la main."
+]
+},
+"teishotsuki": {
+"moment": [
+"Uke est tout près : la paume passe entre ses bras.",
+"Uke te saisit au revers : ses mains sont occupées."
+],
+"avant": [
+"Un blocage de la main ouverte : la paume est déjà devant."
+],
+"apres": [
+"O-soto-gari : uke recule la tête et le poids part en arrière.",
+"Une saisie du revers."
+],
+"contres": [
+"Uke dévie la main vers le côté.",
+"Uke rentre le menton et recule."
+]
+},
+"shito": {
+"moment": [
+"Mouvement à montrer lentement, sans contact, avec un professeur.",
+"Uke est à distance de bras : la main reste relâchée jusqu'au bout."
+],
+"apres": [
+"Une saisie du bras ou du revers : uke réagit vers l'arrière."
+],
+"contres": [
+"Uke dévie la main avec l'avant-bras.",
+"Uke recule la tête."
+]
+},
+"urauchi": {
+"moment": [
+"Uke est de face ou un peu de côté : le poing part vite, sans grand mouvement.",
+"Uke baisse la main après avoir bloqué."
+],
+"avant": [
+"Un coup au ventre : uke baisse sa garde."
+],
+"apres": [
+"Gyaku-tsuki : l'autre poing suit.",
+"Une saisie du bras : ouvre la main au retour."
+],
+"contres": [
+"Uke bloque avec la main ouverte.",
+"Uke recule la tête et avance ensuite."
+]
+},
+"urauchihaishu": {
+"moment": [
+"Uke te saisit au revers : la main libre part directement.",
+"Uke surveille un autre geste : ce coup sert surtout à le gêner."
+],
+"apres": [
+"Kote-hineri ou Kote-gaeshi : prends la main qui te saisit.",
+"Une projection : uke recule ou ferme les yeux."
+],
+"contres": [
+"Uke lève l'avant-bras devant son visage.",
+"Uke recule la tête en gardant sa saisie."
+]
+},
+"yokouchi": {
+"moment": [
+"Uke est sur ton côté ou se décale.",
+"Uke ouvre la tempe ou les côtes. À l'entraînement, arrête-toi avant le contact."
+],
+"avant": [
+"Un coup direct : uke ferme sa garde devant."
+],
+"apres": [
+"Un pivot et un coup de l'autre main."
+],
+"contres": [
+"Uke bloque le bras et entre.",
+"Uke se baisse ou recule."
+]
+},
+"uchioroshi": {
+"moment": [
+"Uke est penché en avant.",
+"Uke tient ton revers bas : frappe son avant-bras pour ouvrir la saisie."
+],
+"avant": [
+"Un genou ou une traction : uke se penche."
+],
+"apres": [
+"Un contrôle du bras vers le sol."
+],
+"contres": [
+"Jodan-age-uke ou Juji-uke : uke arrête le bras en haut.",
+"Uke sort sur le côté."
+]
+},
+"tettsuioroshi": {
+"moment": [
+"Uke est penché en avant ou à genoux.",
+"Uke te tient le bras : frappe sa prise avec le bas du poing."
+],
+"avant": [
+"Un dégagement : ton bras remonte avant de redescendre."
+],
+"apres": [
+"Un contrôle du bras vers le sol."
+],
+"contres": [
+"Jodan-age-uke ou Juji-uke : uke arrête le bras en haut.",
+"Uke sort sur le côté."
+]
+},
+"empiuchi": {
+"moment": [
+"Uke est collé à toi, devant, derrière ou sur le côté.",
+"Uke te ceinture : le coude part sans avoir besoin de place."
+],
+"avant": [
+"Un pied posé fort ou un pas de côté : uke relâche sa prise."
+],
+"apres": [
+"Une projection de hanche : uke est tout près.",
+"Une saisie du bras qui tient encore."
+],
+"contres": [
+"Uke colle sa poitrine pour réduire l'espace.",
+"Uke bloque le coude avec la paume."
+]
+},
+"atama": {
+"moment": [
+"À expliquer seulement : ce coup est dangereux aussi pour celui qui le donne.",
+"Uke est collé à toi et tient tes deux bras."
+],
+"apres": [
+"Un dégagement des bras, puis une prise de distance."
+],
+"contres": [
+"Uke tourne la tête et repousse les épaules.",
+"Uke relâche et recule."
+]
+},
+"hizageri": {
+"moment": [
+"Uke est tout près ou te tient par le haut du corps.",
+"Uke se penche vers toi."
+],
+"avant": [
+"Une traction du revers : uke avance vers ton genou."
+],
+"apres": [
+"O-soto-gari : repose le pied à côté de sa jambe.",
+"O-goshi : uke recule la hanche, puis revient."
+],
+"contres": [
+"Uke descend ses avant-bras croisés pour arrêter le genou.",
+"Ko-uchi-gari : uke fauche la jambe d'appui."
+]
+},
+"maegeri": {
+"moment": [
+"Uke avance vers toi : arrête-le à distance de jambe.",
+"Uke lève sa garde."
+],
+"avant": [
+"Un coup de poing haut : uke lève les mains."
+],
+"apres": [
+"Gyaku-tsuki : repose le pied devant et frappe.",
+"Mawashi-geri : uke se décale."
+],
+"contres": [
+"Gedan-barai : uke dévie la jambe et avance.",
+"Uke se tourne, prend la cheville et repousse la jambe."
+]
+},
+"keage": {
+"moment": [
+"Uke est de face, à courte distance.",
+"Uke se penche vers toi."
+],
+"avant": [
+"Un coup de poing haut : uke lève sa garde."
+],
+"apres": [
+"Un coup de genou : uke se rapproche.",
+"Un coup de poing en reposant le pied."
+],
+"contres": [
+"Uke croise les avant-bras vers le bas.",
+"Uke recule le bassin."
+]
+},
+"keagekekomi": {
+"moment": [
+"Uke est à distance de jambe et avance.",
+"Uke recule après un premier coup : la jambe s'allonge."
+],
+"avant": [
+"Un premier coup de pied court : uke baisse les mains."
+],
+"apres": [
+"Un coup de poing en reposant le pied devant."
+],
+"contres": [
+"Gedan-barai : uke dévie la jambe.",
+"Uke sort de l'axe et passe à côté."
+]
+},
+"yokogeri": {
+"moment": [
+"Uke arrive de côté.",
+"Uke avance de face : tourne la hanche pour le tenir à distance."
+],
+"avant": [
+"Mawashi-geri : uke recule."
+],
+"apres": [
+"Un coup de poing en reposant le pied.",
+"Ushiro-geri : continue la rotation si uke esquive."
+],
+"contres": [
+"Uke dévie la jambe et passe derrière.",
+"Uke avance avant que la jambe soit tendue."
+]
+},
+"ushirogeri": {
+"moment": [
+"Uke arrive derrière toi.",
+"Uke avance après une première attaque : pivote et frappe."
+],
+"avant": [
+"Mawashi-geri : uke recule. Continue la rotation."
+],
+"apres": [
+"Un coup de poing en te retournant face à uke."
+],
+"contres": [
+"Uke sort sur le côté pendant la rotation.",
+"Uke avance tout près avant le départ de la jambe."
+]
+},
+"fumikomigeri": {
+"moment": [
+"Uke est tout près ou te ceinture par-derrière.",
+"Uke avance une jambe : vise vers le sol, sans contact sur le genou à l'entraînement."
+],
+"avant": [
+"Une saisie du bras : uke ne peut plus reculer."
+],
+"apres": [
+"Une clé de bras ou une projection : uke regarde vers le bas."
+],
+"contres": [
+"Uke retire sa jambe.",
+"Uke avance contre toi pour supprimer l'espace."
+]
+},
+"kakatogeri": {
+"moment": [
+"Uke est derrière toi ou au sol. À l'entraînement, arrête-toi avant le contact.",
+"Uke te ceinture : ton talon est près de son pied."
+],
+"avant": [
+"Un pas sur le côté : tu retrouves de la place."
+],
+"apres": [
+"Un dégagement des bras, puis une clé."
+],
+"contres": [
+"Uke recule le pied ou le bassin.",
+"Uke se décale sur le côté."
+]
+},
+"mawashigeri": {
+"moment": [
+"Uke protège le centre : passe par le côté.",
+"Uke recule : la jambe garde la distance."
+],
+"avant": [
+"Un coup de poing direct : uke monte sa garde devant."
+],
+"apres": [
+"Ushiro-geri : la rotation continue.",
+"Un coup de poing en reposant le pied devant."
+],
+"contres": [
+"Uke bloque avec les deux avant-bras et avance.",
+"Uke saisit la jambe et fauche la jambe d'appui."
+]
+},
+"gedangeri": {
+"moment": [
+"Uke met son poids sur la jambe avant.",
+"Uke avance d'un grand pas."
+],
+"avant": [
+"Un coup de poing haut : uke regarde en haut."
+],
+"apres": [
+"Un coup de poing : uke baisse les mains.",
+"De-ashi-barai : son pied se lève."
+],
+"contres": [
+"Uke lève la jambe ou la recule.",
+"Uke avance pour supprimer la distance."
+]
+},
+"mikazukigeri": {
+"moment": [
+"Uke tend les bras devant lui : la plante du pied les écarte.",
+"Uke tient une garde basse."
+],
+"avant": [
+"Un coup de poing : uke avance les mains."
+],
+"apres": [
+"Yoko-geri : la jambe est déjà levée.",
+"Un coup de poing en reposant le pied."
+],
+"contres": [
+"Uke recule hors du cercle.",
+"Uke bloque la jambe et avance."
+]
+},
+"uramawashigeri": {
+"moment": [
+"Uke vient d'esquiver un coup de pied circulaire.",
+"Uke est décalé vers l'extérieur de ta jambe."
+],
+"avant": [
+"Yoko-geri : uke recule la tête. Ramène le talon."
+],
+"apres": [
+"Mawashi-geri : repars dans l'autre direction avec la même jambe."
+],
+"contres": [
+"Uke se rapproche pour casser la distance.",
+"Uke se baisse sous la jambe."
+]
+},
+"ushiromawashigeri": {
+"moment": [
+"Uke avance tout droit : la rotation te met hors de son axe.",
+"Uke recule après un coup circulaire."
+],
+"avant": [
+"Mawashi-geri : profite de l'élan pour continuer."
+],
+"apres": [
+"Un coup de poing quand tu reviens de face."
+],
+"contres": [
+"Uke avance pendant que tu tournes le dos.",
+"Uke se baisse et fauche la jambe d'appui."
+]
+},
+"omawashibarai": {
+"moment": [
+"Uke met son poids sur la jambe avant.",
+"Uke avance d'un grand pas."
+],
+"avant": [
+"Un coup haut : uke lève sa garde et ne regarde plus ses jambes."
+],
+"apres": [
+"Un contrôle au sol : reste près de lui."
+],
+"contres": [
+"Uke lève la jambe et laisse passer le balayage.",
+"Uke recule le pied, puis avance."
+]
+},
+"uramawashibarai": {
+"moment": [
+"Uke lève la jambe pour éviter un premier balayage, puis la repose.",
+"Uke a la jambe avant tendue."
+],
+"avant": [
+"O-mawashi-barai : la rotation continue dans l'autre direction."
+],
+"apres": [
+"Un contrôle au sol : reste près de lui."
+],
+"contres": [
+"Uke lève la jambe et avance.",
+"Uke recule hors du cercle."
+]
+},
+"jodanageuke": {
+"moment": [
+"Uke frappe vers le visage ou de haut en bas : avance un peu et monte le bras."
+],
+"apres": [
+"Gyaku-tsuki : la hanche est prête pour riposter.",
+"O-soto-gari : saisis la manche après le blocage.",
+"Ippon-seoi-nage : son bras est levé. Passe dessous."
+],
+"contres": [
+"Uke fait une feinte en haut et frappe plus bas. Garde l'autre main prête."
+]
+},
+"sotouke": {
+"moment": [
+"Uke frappe droit vers la poitrine : dévie le bras vers l'intérieur."
+],
+"apres": [
+"Gyaku-tsuki : frappe avec l'autre poing.",
+"Une saisie de la manche, puis une projection de hanche."
+],
+"contres": [
+"Uke frappe avec l'autre main. Reste de côté pour l'éviter."
+]
+},
+"uchiuke": {
+"moment": [
+"Uke frappe droit vers la poitrine ou en cercle : dévie le bras vers l'extérieur."
+],
+"apres": [
+"Gyaku-tsuki : la poitrine d'uke est ouverte.",
+"Shiho-nage : saisis le poignet et passe sous le bras.",
+"O-uchi-gari : tu es déjà de face."
+],
+"contres": [
+"Uke frappe avec l'autre main. Ramène vite ton bras devant toi."
+]
+},
+"gedanbarai": {
+"moment": [
+"Uke donne un coup de pied ou de poing vers le ventre : dévie vers le côté."
+],
+"apres": [
+"Gyaku-tsuki : avance pendant qu'il repose le pied.",
+"Une saisie de la jambe ou un passage derrière uke."
+],
+"contres": [
+"Uke fait une feinte basse et frappe en haut. Garde l'autre main prête."
+]
+},
+"jujiuke": {
+"moment": [
+"Uke attaque de haut en bas ou donne un coup de pied de face.",
+"Contre une arme d'entraînement : arrête l'avant-bras, jamais la lame."
+],
+"apres": [
+"Ude-garami ou Shiho-nage : saisis le bras arrêté en haut.",
+"Une saisie de la jambe : garde la cheville entre tes bras."
+],
+"contres": [
+"Uke retire vite son bras et recommence. Saisis tout de suite après le blocage."
+]
+},
+"moroteuke": {
+"moment": [
+"Uke frappe fort ou en cercle : l'autre main renforce ton bras.",
+"Tu n'as pas le temps de sortir de l'axe."
+],
+"apres": [
+"Gyaku-tsuki : la main de renfort repart en coup.",
+"Une saisie des deux mains, puis Tai-otoshi."
+],
+"contres": [
+"Uke attaque de l'autre côté. Ne garde pas les deux bras au même endroit trop longtemps."
+]
+},
+"haito": {
+"moment": [
+"Uke est de côté : ta main contourne sa garde.",
+"Uke esquive vers l'extérieur d'un premier coup."
+],
+"avant": [
+"Un coup direct : uke resserre sa garde."
+],
+"apres": [
+"Une saisie du col ou de la nuque, sans tirer sur le cou."
+],
+"contres": [
+"Uke bloque à l'intérieur du bras.",
+"Uke se baisse sous la main."
+]
+},
+"mikasukigeri": {
+"moment": [
+"Uke tend les bras devant lui : la plante du pied les écarte.",
+"Uke tient une garde basse."
+],
+"avant": [
+"Un coup de poing : uke avance les mains."
+],
+"apres": [
+"Yoko-geri : la jambe est déjà levée.",
+"Un coup de poing en reposant le pied."
+],
+"contres": [
+"Uke recule hors du cercle.",
+"Uke bloque la jambe et avance."
+]
+}
+},
+"defenses": {
+"goshin-ryotedori": {
+"attaque": "Uke avance le pied gauche, te saisit les deux poignets et donne un coup de genou droit vers le bas-ventre.",
+"etapes": [
+"Tends les doigts et recule le pied gauche en diagonale. Plie le bras droit pour sortir ton poignet, comme un levier.",
+"Frappe la tempe droite d'uke avec le tranchant de la main droite, en contrôlant.",
+"Prends son poignet droit avec la main droite en Kote-hineri, puis ajoute la main gauche.",
+"Recule le pied droit, tourne vers la droite et coince son bras sous ton bras gauche. Uke tape."
+],
+"conseil": "Garde la main d'uke contre ta poitrine et ton coude au-dessus du sien."
+},
+"goshin-hidarieridori": {
+"attaque": "Uke avance le pied droit, saisit ton revers gauche de la main droite et te pousse.",
+"etapes": [
+"Recule le pied gauche en diagonale et tire ton propre revers pour déséquilibrer uke.",
+"Fouette vers ses yeux avec le dos de la main droite ouverte, sans toucher.",
+"Prends son poignet droit en Kote-hineri avec la main droite et contrôle son coude avec la main gauche.",
+"Recule en diagonale à droite et amène uke à plat ventre.",
+"Pose le genou gauche près de son omoplate droite et monte son bras vers sa tête, en Te-gatame. Uke tape."
+],
+"conseil": "Ne décroche pas la main d'uke de ton revers : elle doit rester fixée."
+},
+"goshin-migieridori": {
+"attaque": "Uke saisit ton revers droit de la main droite, recule le pied gauche et te tire vers le bas.",
+"etapes": [
+"Suis la traction : avance le pied droit et donne un coup de poing remontant vers son menton, en contrôlant.",
+"Prends son poignet droit avec la main gauche en Kote-gaeshi, puis couvre-le avec la main droite.",
+"Garde sa main contre ta poitrine, recule le pied gauche et pivote vers la gauche.",
+"Uke est projeté par la rotation de son poignet."
+],
+"conseil": "Ne pose pas le genou droit sur le coude d'uke pendant la projection."
+},
+"goshin-kataudedori": {
+"attaque": "Uke arrive derrière toi sur ta droite. Il prend ton poignet et ton coude droits, puis te pousse vers l'avant.",
+"etapes": [
+"Accepte le déplacement : avance le pied gauche, le droit, puis le gauche, sans perdre l'équilibre.",
+"Tourne-toi vers uke et donne un coup de pied vers l'intérieur de son genou gauche avec le bord du pied droit, sans appuyer.",
+"Avance le pied gauche et reprends son poignet droit par-dessous avec la main droite.",
+"Recule le pied droit, tourne vers la droite et contrôle son coude en Waki-gatame. Uke tape."
+],
+"conseil": "Ne croise pas les pieds dans le dernier déplacement."
+},
+"goshin-ushiroeridori": {
+"attaque": "Tu avances. Uke te suit, saisit ton col par-derrière avec la main droite et te tire vers l'arrière.",
+"etapes": [
+"Recule le pied gauche et pivote vers la gauche. Protège ton visage avec le bras gauche.",
+"Frappe vers son plexus du poing droit, en contrôlant.",
+"Coince son poignet droit entre ton épaule gauche et ton cou.",
+"Pose les deux mains sur son coude, la droite sur la gauche, et contrôle en Ude-gatame. Uke tape."
+],
+"conseil": "Baisse un peu ton centre de gravité pendant le pivot pour rester stable."
+},
+"goshin-ushirojime": {
+"attaque": "Tu avances. Uke te suit et passe le bras droit devant ton cou pour t'étrangler.",
+"etapes": [
+"Rentre le menton, avance le pied droit et tire son avant-bras vers le bas avec tes deux mains.",
+"Baisse-toi, tourne vers la gauche et recule le pied gauche pour passer la tête sous son aisselle.",
+"Garde ton épaule droite contre son bras. Prends son poignet avec la main gauche et son coude avec la droite.",
+"Recule encore le pied gauche, amène uke à plat ventre et contrôle son coude en Te-gatame. Uke tape."
+],
+"conseil": "Le menton rentré vient en premier : il protège ta gorge avant tout le reste."
+},
+"goshin-kakaedori": {
+"attaque": "Tu avances. Uke te suit et te ceinture par-derrière, par-dessus les bras.",
+"etapes": [
+"Écrase son pied droit avec ton talon droit, en contrôlant.",
+"Baisse-toi et écarte les coudes pour desserrer sa prise.",
+"Prends son poignet droit avec la main gauche et place ton avant-bras droit sous son coude.",
+"Avance le pied gauche, puis recule le droit en tournant vers la droite. Uke est projeté en Ude-kime-nage."
+],
+"conseil": "Soulève à peine le coude : c'est ta rotation qui projette."
+},
+"goshin-nanameuchi": {
+"attaque": "Uke avance et frappe en diagonale vers ta tempe gauche avec le bas du poing droit.",
+"etapes": [
+"Recule le pied droit et accompagne son bras vers le bas avec la main gauche.",
+"Donne un coup de poing remontant vers le menton avec la main droite, en contrôlant.",
+"Place la main droite en haut de son buste et prends sa manche près du coude avec la gauche.",
+"Projette avec O-soto-otoshi à droite."
+],
+"conseil": "Sors d'abord de la ligne du coup. Dans la forme officielle, la main droite se place devant le cou : à l'entraînement, n'appuie pas sur la gorge."
+},
+"goshin-agotsuki": {
+"attaque": "Uke avance le pied droit et frappe vers ton menton de bas en haut avec le poing droit.",
+"etapes": [
+"Recule un peu le pied gauche et accompagne son bras vers le haut avec la main droite.",
+"Saisis son poignet, pouce vers le bas, et tourne-le.",
+"Prends son coude droit avec la main gauche et pousse-le vers son visage.",
+"Fais un grand pas du pied gauche au-delà de son pied gauche et projette-le vers l'avant."
+],
+"conseil": "Uke fait une roulade avant : laisse-lui la place et accompagne-le."
+},
+"goshin-ganmentsuki": {
+"attaque": "Uke avance le pied gauche et frappe vers ton visage avec le poing gauche.",
+"etapes": [
+"Sors en diagonale vers ta droite et passe à côté de son bras.",
+"Frappe vers ses côtes gauches avec le poing droit, en contrôlant.",
+"Passe derrière lui en pas glissés et place ton avant-bras droit pour Hadaka-jime.",
+"Recule pour le déséquilibrer. Uke tape avec le pied : relâche et écarte-toi."
+],
+"conseil": "Relâche dès le signal. Uke chute seul vers l'arrière, ne le tire pas."
+},
+"goshin-maegeri": {
+"attaque": "Uke avance et donne un coup de pied droit vers le bas-ventre.",
+"etapes": [
+"Recule le pied droit et tourne-toi vers la droite pour laisser passer la jambe.",
+"Prends sa cheville par-dessous avec la main gauche.",
+"Prends l'avant de son pied avec la main droite.",
+"Avance en soulevant un peu et en poussant : uke tombe vers l'arrière."
+],
+"conseil": "Tiens bien la cheville avant de pousser, et ne tords pas le pied brusquement."
+},
+"goshin-yokogeri": {
+"attaque": "Uke avance le pied gauche et donne un coup de pied de côté vers tes côtes droites.",
+"etapes": [
+"Avance en diagonale vers ta gauche et dévie sa jambe avec l'avant-bras droit.",
+"Avance encore le pied gauche pour passer derrière uke.",
+"Pose les deux mains sur ses épaules.",
+"Descends sur le genou gauche en tirant vers l'arrière : uke tombe sur le dos."
+],
+"conseil": "N'esquive pas trop tôt : attends que le coup de pied parte."
+},
+"goshin-tsukkake": {
+"attaque": "Uke recule le pied droit et sort le couteau avec la main droite.",
+"etapes": [
+"Avance tout de suite le pied droit vers son côté gauche et bloque son coude gauche avec la main droite.",
+"Porte la main gauche vers ses yeux pour le gêner, sans toucher.",
+"Prends son poignet gauche, tourne-le et monte son coude gauche.",
+"Recule le pied gauche, amène uke à plat ventre et contrôle son coude en Te-gatame. Uke tape."
+],
+"conseil": "Agis avant que le couteau soit prêt. Ne pose pas le genou sur le dos d'uke."
+},
+"goshin-chokutsuki": {
+"attaque": "Uke avance le pied droit et pique vers ton ventre avec le couteau.",
+"etapes": [
+"Avance le pied gauche en tournant vers la droite et contrôle son coude droit avec la main gauche.",
+"Donne un coup de poing remontant vers le menton avec la main droite, en contrôlant.",
+"Prends son poignet droit avec les deux mains.",
+"Déplace-toi en diagonale et contrôle son coude en Waki-gatame. Uke tape."
+],
+"conseil": "Esquive et contrôle du coude se font en même temps."
+},
+"goshin-nanametsuki": {
+"attaque": "Uke avance le pied droit et pique en diagonale vers le côté gauche de ton cou.",
+"etapes": [
+"Recule le pied droit, tourne-toi et prends son poignet droit avec la main gauche.",
+"Couvre sa main avec la droite et projette-le en Kote-gaeshi.",
+"Pose le genou droit contre son côté droit et contrôle son bras.",
+"Après son signal, retire le couteau sans saisir la lame."
+],
+"conseil": "Pour rendre le couteau, tiens-le à deux mains, tranchant vers toi."
+},
+"goshin-furiage": {
+"attaque": "Uke recule le pied droit et lève le bâton au-dessus de sa tête.",
+"etapes": [
+"Avance vite le pied gauche sur son côté droit et arrête son bras droit avec l'avant-bras gauche.",
+"Pousse vers le menton avec la paume droite, en contrôlant.",
+"Prends son revers gauche avec la main droite.",
+"Projette avec O-soto-gari à droite."
+],
+"conseil": "Entre pendant qu'uke lève le bâton, avant que le coup descende."
+},
+"goshin-furioroshi": {
+"attaque": "Uke avance le pied droit et frappe avec le bâton, tenu à deux mains, vers le côté gauche de ta tête.",
+"etapes": [
+"Recule le pied droit pour laisser passer le bâton.",
+"Avance le pied gauche et porte le dos du poing gauche vers son visage, sans toucher.",
+"Enchaîne avec le tranchant de la main gauche vers le front et saisis le bâton avec la main droite.",
+"Avance encore : uke tombe vers l'arrière et tu gardes le bâton."
+],
+"conseil": "Garde la main gauche devant son visage pendant que tu avances."
+},
+"goshin-morotetsuki": {
+"attaque": "Uke avance le pied gauche et pique vers ton plexus avec le bout du bâton, tenu à deux mains.",
+"etapes": [
+"Avance le pied droit, tourne-toi vers la gauche et dévie le bâton avec la main droite.",
+"Prends le bâton avec la main gauche, devant la main gauche d'uke.",
+"Passe le bras droit sous son bras gauche et prends le bâton entre ses deux mains.",
+"Avance devant ses pieds : le bâton fait levier sur son coude et le projette vers l'avant."
+],
+"conseil": "Dévie d'abord, saisis ensuite. Avance doucement : uke doit pouvoir chuter."
+},
+"goshin-shomentsuke": {
+"attaque": "Uke pointe le pistolet vers ton ventre et commence à te fouiller avec la main gauche.",
+"etapes": [
+"Lève lentement les mains.",
+"Quand son attention baisse, tourne les hanches vers la droite pour sortir du canon.",
+"Prends le canon avec la main gauche et son poignet droit avec la main droite.",
+"Tire son poignet vers toi et pousse le canon vers son aisselle droite : l'arme sort de sa main."
+],
+"conseil": "Arme factice seulement. Uke ne met pas le doigt dans le pontet."
+},
+"goshin-koshigamae": {
+"attaque": "Uke tient le pistolet contre sa hanche droite et commence à te fouiller avec la main gauche.",
+"etapes": [
+"Lève lentement les mains.",
+"Tourne les hanches vers la gauche pour sortir du canon et prends-le avec la main droite.",
+"Prends l'arme par-dessous avec la main gauche.",
+"Tourne les hanches vers la droite et tire l'arme de sa main. Termine par une menace, sans toucher."
+],
+"conseil": "Arme factice seulement. C'est la rotation du bassin qui désarme, pas la force des bras."
+},
+"goshin-haimentsuke": {
+"attaque": "Uke est derrière toi et pose le pistolet au milieu de ton dos.",
+"etapes": [
+"Lève lentement les mains.",
+"Baisse-toi et pivote vers la droite pour sortir du canon.",
+"Passe le bras droit sous son bras droit et tire son avant-bras contre toi. Prends le canon avec la main gauche.",
+"Recule le pied gauche et projette en Kote-gaeshi en gardant l'arme."
+],
+"conseil": "Arme factice seulement. Garde le canon dirigé vers le haut."
+},
+"duo-A1": {
+"attaque": "Uke prend ton poignet droit avec ses deux mains en avançant.",
+"etapes": [
+"Saisis à ton tour l'un de ses poignets et sors sur le côté.",
+"Passe presque derrière lui et contrôle son coude vers le bas.",
+"Recule en tournant pour l'amener au sol.",
+"Ramène son bras le long du corps et contrôle en Ude-gatame. Uke tape."
+],
+"conseil": "C'est ton déplacement qui l'amène au sol, pas la force sur le coude."
+},
+"duo-A2": {
+"attaque": "Uke saisit ton revers droit avec la main droite et tire en reculant.",
+"etapes": [
+"Ne résiste pas : avance et décroche sa main avec tes deux mains.",
+"Passe sous son bras et contrôle son poignet en Kote-hineri.",
+"Avance en cercle pour revenir devant lui et pose la main droite sur son épaule droite.",
+"Appuie vers le bas : uke tombe vers l'arrière. Garde le contrôle du bras."
+],
+"conseil": "Utilise sa traction pour avancer sous son bras."
+},
+"duo-A3": {
+"attaque": "Uke te pousse en serrant ton cou avec les deux mains.",
+"etapes": [
+"Rentre le menton et saisis ses deux manches.",
+"Lève une manche, pivote et projette avec Sode-tsuri-komi-goshi.",
+"Garde les manches et tourne uke à plat ventre.",
+"Ramène une main dans son dos et contrôle. Termine par un coup simulé."
+],
+"conseil": "Contrôle avec le genou au sol, à côté d'uke, sans peser sur son dos."
+},
+"duo-A4": {
+"attaque": "Uke est sur ton côté droit et serre ton cou avec les deux mains.",
+"etapes": [
+"Rentre le menton. Porte le dos de la main vers le bas-ventre, puis la paume vers le menton, sans toucher.",
+"Uke recule : projette avec O-uchi-gari à droite.",
+"Garde le contrôle de ses jambes pendant la chute.",
+"Fais-le tourner à plat ventre et contrôle son dos."
+],
+"conseil": "Protège ta respiration en premier : menton rentré avant de riposter."
+},
+"duo-A5": {
+"attaque": "Uke saisit ta manche gauche sur le côté et prépare un coup de l'autre main.",
+"etapes": [
+"Dégage la saisie avec Uchi-uke, main ouverte.",
+"Bloque son coup de poing gauche.",
+"Ramène son bras gauche sous le droit en cercle et entre en Seoi-nage.",
+"Projette, puis contrôle son bras sur ton genou. Termine par un coup simulé."
+],
+"conseil": "Garde ses deux bras contre toi pendant l'entrée. Accompagne la chute : ses mains ne sont pas libres."
+},
+"duo-B1": {
+"attaque": "Uke te ceinture de face, sous les bras.",
+"etapes": [
+"Porte les deux paumes vers son visage, sans toucher, pour le faire reculer.",
+"Repousse son front ou ses épaules et prends de la distance.",
+"Place ton pied gauche à côté de lui et projette avec O-soto-gari.",
+"Suis-le au sol et contrôle."
+],
+"conseil": "Baisse tes hanches dès la saisie pour ne pas être soulevé."
+},
+"duo-B2": {
+"attaque": "Uke te ceinture sur le côté droit, par-dessus les bras.",
+"etapes": [
+"Porte un coup de genou droit vers l'intérieur de sa cuisse, sans appuyer.",
+"Uke recule un peu la jambe : place ta hanche et projette avec O-goshi.",
+"Garde la manche et passe un pied par-dessus lui.",
+"Amène-le à plat ventre et contrôle son bras."
+],
+"conseil": "Le coup de genou sert à créer l'espace pour entrer la hanche."
+},
+"duo-B3": {
+"attaque": "Uke entoure ton cou avec le bras, sur le côté.",
+"etapes": [
+"Rentre le menton, tourne la tête vers lui et porte la main vers le bas-ventre, sans toucher.",
+"Prends sa main du côté du pouce et redresse-toi.",
+"Recule sur le côté pour sortir la tête en gardant sa main.",
+"Continue la rotation en Kote-gaeshi, puis contrôle son bras tendu."
+],
+"conseil": "Redresse le dos avant de tourner : cela libère ton cou."
+},
+"duo-B4": {
+"attaque": "Uke donne un coup de pied au ventre, puis prend ta tête sous son bras gauche.",
+"etapes": [
+"Rentre le menton et porte la main gauche vers le bas-ventre, sans toucher.",
+"Prends sa main gauche avec la droite et sors vers ta droite.",
+"Amène sa main dans son dos en Kote-hineri et prends son revers droit avec la main gauche.",
+"Recule pour l'amener au sol, puis enlève son bras d'appui avec ta jambe."
+],
+"conseil": "Dégage ton cou avant tout. Ne serre pas le col pendant la descente."
+},
+"duo-B5": {
+"attaque": "Uke passe le bras autour de ton cou par-derrière.",
+"etapes": [
+"Rentre le menton et tire son bras vers le bas.",
+"Porte le coude droit, puis le gauche, vers l'arrière en tournant.",
+"Face à lui, prends ses deux genoux et projette avec Morote-gari.",
+"Suis-le au sol et contrôle son bras et ses jambes."
+],
+"conseil": "Fais d'abord de la place pour respirer, puis tourne."
+},
+"duo-C1": {
+"attaque": "Uke avance et donne un coup de poing direct vers ton visage.",
+"etapes": [
+"Sors sur le côté et dévie son bras avec Uchi-uke.",
+"Riposte avec Gyaku-tsuki au ventre, en contrôlant.",
+"Garde son bras, passe dessous et projette avec Shiho-nage.",
+"Contrôle son bras au sol et termine par un coup simulé."
+],
+"conseil": "Sors de l'axe en même temps que tu bloques."
+},
+"duo-C2": {
+"attaque": "Uke donne un coup de poing direct vers ton ventre, du côté de sa jambe arrière.",
+"etapes": [
+"Sors de l'axe avec Gedan-barai.",
+"Passe ton bras sous le sien et pose la main en haut de son dos.",
+"Place ta hanche et projette avec une forme d'O-goshi.",
+"Garde son bras, tourne-le à plat ventre et contrôle son coude, bras plié ou tendu."
+],
+"conseil": "Pose la main sur le haut du dos ou l'épaule, sans tirer sur la nuque."
+},
+"duo-C3": {
+"attaque": "Uke frappe en oblique vers ta tête avec le tranchant de la main.",
+"etapes": [
+"Avance en cercle et prends son bras avec tes deux mains.",
+"Pivote et projette avec Tai-otoshi.",
+"Garde le bras droit et passe ta jambe droite par-dessus.",
+"Tourne uke à plat ventre et contrôle son coude avec ta cuisse."
+],
+"conseil": "Entre à l'intérieur du cercle : la main n'a pas encore de vitesse."
+},
+"duo-C4": {
+"attaque": "Uke donne un coup de pied direct de la jambe droite vers ton ventre.",
+"etapes": [
+"Avance en diagonale vers la gauche et prends sa jambe sous la cuisse avec le bras droit.",
+"Prends son épaule avec la main gauche.",
+"Soulève un peu et fauche sa jambe gauche, comme pour Ko-soto-gari.",
+"Garde la jambe et accompagne la chute, puis contrôle au sol."
+],
+"conseil": "Uke est sur un seul pied : pose-le au sol doucement à l'entraînement."
+},
+"duo-C5": {
+"attaque": "Uke donne un coup de pied circulaire vers tes côtes.",
+"etapes": [
+"Bloque avec les deux avant-bras en te déplaçant vers la droite.",
+"Riposte avec Mae-geri, puis enchaîne Ushiro-geri et Yoko-geri si uke esquive.",
+"Repose le pied près de lui et projette avec Harai-goshi.",
+"Garde son bras, tourne-le et contrôle son coude au sol."
+],
+"conseil": "Déplace-toi avec le coup pour l'amortir. Un seul coup de pied suffit pour commencer."
+},
+"duo-D1": {
+"attaque": "Uke pique de haut en bas avec le couteau.",
+"etapes": [
+"Sors de l'axe en tournant et accompagne son bras avec la main gauche.",
+"Prends son poignet droit avec la main droite et tourne-le en Kote-mawashi.",
+"Ajoute un contrôle du coude et amène-le à plat ventre.",
+"Garde le poignet, ouvre sa main et éloigne le couteau. Termine par un coup simulé."
+],
+"conseil": "Couteau en bois ou en mousse. Contrôle toujours la main armée avant de riposter."
+},
+"duo-D2": {
+"attaque": "Uke pique vers ton ventre avec le couteau.",
+"etapes": [
+"Sors de l'axe et place la main gauche sur son coude droit.",
+"Plie son bras avec la main droite au creux du coude.",
+"Contrôle son poignet en Tekubi-osae et passe derrière lui.",
+"Prends le couteau et éloigne-toi."
+],
+"conseil": "Couteau en bois ou en mousse. Garde la pointe loin de vos deux corps pendant que tu plies le bras."
+},
+"duo-D3": {
+"attaque": "Uke attaque en revers vers ton cou avec le couteau.",
+"etapes": [
+"Avance et arrête son bras avec tes deux avant-bras.",
+"Enveloppe le bras plié en Ude-garami.",
+"Uke part vers l'arrière : fauche sa jambe droite avec Ko-soto-gari.",
+"Contrôle-le au sol, ouvre sa main et retire le couteau."
+],
+"conseil": "Couteau en bois ou en mousse. Bloque l'avant-bras, jamais la main ou la lame."
+},
+"duo-D4": {
+"attaque": "Uke frappe de haut en bas vers ta tête avec le bâton.",
+"etapes": [
+"Avance, protège-toi avec le bras droit et prends son poignet.",
+"Tourne-toi et place son coude au-dessus de ton épaule gauche, sans appuyer.",
+"Porte la main vers le bas-ventre, puis la paume vers le menton, sans toucher.",
+"Passe derrière lui et contrôle en Kata-ha-jime. Tu peux l'amener assis au sol en reculant."
+],
+"conseil": "Bâton en mousse pour débuter. Le coude sur l'épaule est une clé forte : va très lentement."
+},
+"duo-D5": {
+"attaque": "Uke frappe en cercle vers ta tempe avec le bâton.",
+"etapes": [
+"Accompagne son bras avec tes deux mains, sans l'arrêter, et laisse le bâton passer devant toi.",
+"Garde son poignet droit, tes deux pouces sur le dos de sa main.",
+"Pivote et projette avec Kote-gaeshi.",
+"Garde le poignet et récupère le bâton."
+],
+"conseil": "Bâton en mousse pour débuter. Suis le cercle au lieu de bloquer."
 }
 }
 }
