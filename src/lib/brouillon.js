@@ -36,6 +36,8 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (!copie.planches && publiees.planches) copie.planches = structuredClone(publiees.planches);
   // Le code moral n'était pas modifiable avant l'ajout des explications.
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
+  // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
+  for (const c of ["principes", "explications"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
   for (const p of publiees.planches || []) (p.grandes || []).forEach((g) => enLigne.add(g.image));
@@ -43,7 +45,9 @@ export function actualiserBrouillon(brouillon, publiees) {
   const nouvelle = (r) => (enLigne.has(r) ? r : parCle.get(cleDessin(r) ?? "") || r);
 
   const traductions = new Map([...fiches(publiees)].map((f) => [f.id, f.fr]));
+  const sansExplication = new Set([...fiches(publiees)].filter((f) => f.sansExplication).map((f) => f.id));
   for (const f of fiches(copie)) {
+    if (sansExplication.has(f.id)) f.sansExplication = true;
     if (!f.fr) f.fr = traductions.get(f.id) || f.fr;
     if (f.images) f.images = f.images.map(nouvelle);
     if (f.vignette) f.vignette = nouvelle(f.vignette);

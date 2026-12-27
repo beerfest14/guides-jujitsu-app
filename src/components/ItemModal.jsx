@@ -3,14 +3,16 @@ import Modal from "./Modal";
 import ImageZoom from "./ImageZoom";
 import LecteurVideo from "./LecteurVideo";
 import GeminiModal from "./GeminiModal";
+import Explication from "./Explication";
 import { useDonnees } from "../context/DataContext";
+import { trouverExplication } from "../lib/explications";
 import { estDessin } from "../lib/gemini";
 import { NAVY } from "../lib/constants";
 
 // Fiche technique en lecture : nom japonais, traduction, images séquentielles
 // légendées et zoomables (lazy loading), vidéo optionnelle.
 export default function ItemModal({ item, onClose }) {
-  const { resoudreSrc, admin } = useDonnees();
+  const { data, resoudreSrc, admin } = useDonnees();
   const [gemini, setGemini] = useState(false);
   const [indexZoom, setIndexZoom] = useState(null);
   const images = (item.images || [])
@@ -29,6 +31,9 @@ export default function ItemModal({ item, onClose }) {
           </div>
           <button onClick={onClose} className="text-gray-400 hover:text-gray-700 text-2xl leading-none px-2" aria-label="Fermer">×</button>
         </div>
+        {trouverExplication(data, item) && images.length > 0 && (
+          <button onClick={() => document.getElementById("comment-faire")?.scrollIntoView({ behavior: "smooth" })} className="mt-3 mr-2 min-h-11 px-4 rounded-full text-sm font-bold text-white" style={{ background: NAVY }}>Comment faire ↓</button>
+        )}
         {admin && item.images?.some(estDessin) && (
           <button onClick={() => setGemini(true)} className="mt-3 min-h-11 px-4 rounded-full border border-gray-400 text-sm font-bold text-gray-800">Refaire ces dessins avec Gemini</button>
         )}
@@ -49,6 +54,7 @@ export default function ItemModal({ item, onClose }) {
         ) : (
           <p className="mt-4 text-sm text-gray-500 italic">Pas encore de photo pour cette technique.</p>
         )}
+        <Explication item={item} id="comment-faire" />
         {item.video && <LecteurVideo url={item.video} titre={item.nom} apercu={images.length < 3} />}
       </div>
       {indexZoom !== null && (
