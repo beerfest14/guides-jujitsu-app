@@ -45,6 +45,11 @@ export function actualiserBrouillon(brouillon, publiees) {
     copie.principes[c] = { ...p, ...Object.fromEntries(garde) };
   }
   if (publiees.principesAvant) copie.principesAvant = publiees.principesAvant;
+  // Défenses : une défense restée identique à l'ancien texte publié suit la correction.
+  for (const [c, ancienne] of Object.entries(publiees.defensesAvant || {})) {
+    if (JSON.stringify(copie.defenses[c]) === JSON.stringify(ancienne)) copie.defenses[c] = publiees.defenses[c];
+  }
+  if (publiees.defensesAvant) copie.defensesAvant = publiees.defensesAvant;
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
   for (const p of publiees.planches || []) (p.grandes || []).forEach((g) => enLigne.add(g.image));
@@ -54,7 +59,11 @@ export function actualiserBrouillon(brouillon, publiees) {
   const traductions = new Map([...fiches(publiees)].map((f) => [f.id, f.fr]));
   const sansExplication = new Set([...fiches(publiees)].filter((f) => f.sansExplication).map((f) => f.id));
   const defenses = new Map([...fiches(publiees)].map((f) => [f.id, f.defense]));
+  // Fiche dont les images n'ont pas été modifiées ici : elle suit les images publiées.
+  const changees = new Map([...fiches(publiees)].filter((f) => f.imagesAvant).map((f) => [f.id, f]));
   for (const f of fiches(copie)) {
+    const p = changees.get(f.id);
+    if (p?.imagesAvant.includes((f.images || []).join("|"))) Object.assign(f, { images: p.images, legendes: p.legendes, imagesAvant: p.imagesAvant });
     if (!f.defense && defenses.get(f.id)) f.defense = defenses.get(f.id);
     if (sansExplication.has(f.id)) f.sansExplication = true;
     if (!f.fr) f.fr = traductions.get(f.id) || f.fr;
