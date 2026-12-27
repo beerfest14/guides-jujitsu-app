@@ -1435,13 +1435,20 @@
 "nom": "Défense sur Katate-dori",
 "fr": "Saisie du poignet à deux mains",
 "images": [
+"images/club-duo-A1-1.webp",
+"images/club-duo-A1-3.webp",
 "images/ffjda-p-duoa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "legendes": {
-"images/ffjda-p-duoa-0.webp": "L'attaque"
+"images/club-duo-A1-1.webp": "L'attaque",
+"images/club-duo-A1-3.webp": "Ude-gatame au sol",
+"images/ffjda-p-duoa-0.webp": "Affiche FFJudo : l'attaque"
 },
-"defense": "duo-A1"
+"defense": "duo-A1",
+"imagesAvant": [
+"ffjda-p-duoa-0"
+]
 },
 {
 "id": "n80_0wwba",
@@ -11585,10 +11592,14 @@
 "fr": "Saisie du poignet à deux mains",
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "images": [
+"images/club-duo-A1-1.webp",
+"images/club-duo-A1-3.webp",
 "images/ffjda-p-duoa-0.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoa-0.webp": "Attaque"
+"images/club-duo-A1-1.webp": "L'attaque",
+"images/club-duo-A1-3.webp": "Ude-gatame au sol",
+"images/ffjda-p-duoa-0.webp": "Affiche FFJudo : l'attaque"
 },
 "sansExplication": true,
 "defense": "duo-A1"
