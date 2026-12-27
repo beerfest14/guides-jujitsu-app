@@ -37,7 +37,7 @@ export function actualiserBrouillon(brouillon, publiees) {
   // Le code moral n'était pas modifiable avant l'ajout des explications.
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
   // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
-  for (const c of ["principes", "explications"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
+  for (const c of ["principes", "explications", "facettes", "defenses"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
   // Projections : ajoute la position des pieds et suit les textes corrigés, sauf ceux modifiés ici.
   for (const [c, p] of Object.entries(publiees.principes || {})) {
     const avant = publiees.principesAvant?.[c] || {};
@@ -53,7 +53,9 @@ export function actualiserBrouillon(brouillon, publiees) {
 
   const traductions = new Map([...fiches(publiees)].map((f) => [f.id, f.fr]));
   const sansExplication = new Set([...fiches(publiees)].filter((f) => f.sansExplication).map((f) => f.id));
+  const defenses = new Map([...fiches(publiees)].map((f) => [f.id, f.defense]));
   for (const f of fiches(copie)) {
+    if (!f.defense && defenses.get(f.id)) f.defense = defenses.get(f.id);
     if (sansExplication.has(f.id)) f.sansExplication = true;
     if (!f.fr) f.fr = traductions.get(f.id) || f.fr;
     if (f.images) f.images = f.images.map(nouvelle);
@@ -62,9 +64,10 @@ export function actualiserBrouillon(brouillon, publiees) {
   }
   for (const p of copie.planches || []) for (const g of p.grandes || []) g.image = nouvelle(g.image);
   // Une planche restée identique à une ancienne version publiée suit la nouvelle version.
+  const avant = new Map((brouillon.planches || []).map((p) => [p.id, empreintePlanche(p)]));
   copie.planches = copie.planches?.map((p) => {
     const enLigneP = publiees.planches?.find((x) => x.id === p.id);
-    return enLigneP?.empreintes?.includes(empreintePlanche(p)) ? structuredClone(enLigneP) : p;
+    return [empreintePlanche(p), avant.get(p.id)].some((e) => enLigneP?.empreintes?.includes(e)) ? structuredClone(enLigneP) : p;
   });
   if (copie.adminPasswordHash?.startsWith(ANCIENNE_EMPREINTE)) copie.adminPasswordHash = publiees.adminPasswordHash;
   return copie;
