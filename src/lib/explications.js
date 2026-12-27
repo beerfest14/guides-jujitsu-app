@@ -12,6 +12,13 @@ export const PRINCIPES = [
   { cle: "kake", nom: "Kake", fr: "la projection" },
 ];
 
+export const PIEDS = [
+  { cle: "position", nom: "Position de tori" },
+  { cle: "deplacement", nom: "Déplacement" },
+  { cle: "appui", nom: "Appui" },
+  { cle: "attaque", nom: "Attaque" },
+];
+
 const CONTROLE = "À travailler avec un professeur, lentement. Dès qu'uke tape ou dit stop, relâche tout de suite.";
 export const SECURITE = {
   cle: CONTROLE,
@@ -25,7 +32,7 @@ const SUTEMI = [
   "tomoenage", "yokotomoenage", "sumigaeshi", "uranage", "taniotoshi", "yokootoshi", "ukiwaza",
   "yokowakare", "yokoguruma", "yokogake", "sotomakikomi", "hanemakikomi",
 ];
-const GENOU_AU_SOL = ["seoiotoshi", "ukiotoshi"];
+const GENOU_AU_SOL = ["seoiotoshi", "eriotoshi", "ukiotoshi"];
 // Coups qui visent toujours les jambes : la règle sur la tête ne les concerne pas.
 const COUPS_BAS = ["fumikomigeri", "gedangeri", "omawashibarai", "uramawashibarai"];
 
