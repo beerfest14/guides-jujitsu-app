@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import ExplicationModal from "./ExplicationModal";
 import { useDonnees } from "../context/DataContext";
-import { INTERDIT_U14, PRINCIPES, SECURITE, explicationPossible, trouverExplication } from "../lib/explications";
+import { PRINCIPES, SECURITE, explicationPossible, interditU14, trouverExplication } from "../lib/explications";
 import { NAVY, RED } from "../lib/constants";
 
 function Etape({ numero, titre, children }) {
@@ -29,7 +29,7 @@ export default function Explication({ item, id }) {
   const { type, cle, valeur } = explication;
   const principes = type === "principes";
   const textes = !existe ? [] : principes ? PRINCIPES.map((p) => valeur[p.cle] && { titre: `${p.nom}, ${p.fr}`, texte: valeur[p.cle] }).filter(Boolean) : valeur.etapes.map((texte) => ({ texte }));
-  const interditU14 = existe && INTERDIT_U14[valeur.genre];
+  const interdit = existe && interditU14(explication);
   const securite = existe && SECURITE[valeur.genre];
 
   return (
@@ -45,7 +45,7 @@ export default function Explication({ item, id }) {
             {textes.map((t, i) => <Etape key={i} numero={i + 1} titre={t.titre}>{t.texte}</Etape>)}
           </ol>
           {valeur.conseil && <p className="mt-4 rounded-xl bg-stone-100 p-3 text-gray-800"><strong style={{ color: NAVY }}>À retenir. </strong>{valeur.conseil}</p>}
-          {interditU14 && <p className="mt-3 rounded-xl p-3 font-bold text-white" style={{ background: RED }}>{interditU14}</p>}
+          {interdit && <p className="mt-3 rounded-xl p-3 font-bold text-white" style={{ background: RED }}>{interdit}</p>}
           {securite && <p className="mt-3 rounded-xl border border-red-300 bg-red-50 p-3 text-red-900"><strong>Sécurité. </strong>{securite}</p>}
         </>
       )}

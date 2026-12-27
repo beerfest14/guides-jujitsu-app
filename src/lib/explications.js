@@ -19,11 +19,24 @@ export const SECURITE = {
   coup: "Contrôle tes coups : à l'entraînement, arrête-toi avant le contact, sauf consigne de ton professeur.",
 };
 
-// Règlement France Judo : les clés et les étranglements sont interdits en U14.
-export const INTERDIT_U14 = {
-  cle: "Les clés sont interdites en compétition U14 (règlement France Judo).",
-  etranglement: "Les étranglements sont interdits en compétition U14 (règlement France Judo).",
-};
+// Règlement France Judo : ce qui est interdit en compétition U14.
+const REGLE = "(règlement France Judo)";
+const SUTEMI = [
+  "tomoenage", "yokotomoenage", "sumigaeshi", "uranage", "taniotoshi", "yokootoshi", "ukiwaza",
+  "yokowakare", "yokoguruma", "yokogake", "sotomakikomi", "hanemakikomi",
+];
+const GENOU_AU_SOL = ["seoiotoshi", "ukiotoshi"];
+// Coups qui visent toujours les jambes : la règle sur la tête ne les concerne pas.
+const COUPS_BAS = ["fumikomigeri", "gedangeri", "omawashibarai", "uramawashibarai"];
+
+export function interditU14({ cle, valeur }) {
+  if (valeur.genre === "cle") return `Les clés sont interdites en compétition U14 ${REGLE}.`;
+  if (valeur.genre === "etranglement") return `Les étranglements sont interdits en compétition U14 ${REGLE}.`;
+  if (valeur.genre === "coup") return COUPS_BAS.includes(cle) ? null : `Les coups à la tête et au visage sont interdits en compétition U14 ${REGLE}.`;
+  if (SUTEMI.includes(cle)) return `Les sutemi sont interdits en compétition U14 ${REGLE}.`;
+  if (GENOU_AU_SOL.includes(cle)) return `Les attaques avec un ou deux genoux au sol sont interdites en compétition U14 ${REGLE}.`;
+  return null;
+}
 
 const GENRES = { cles: "cle", etranglements: "etranglement", atemi: "coup", blocages: "blocage" };
 
