@@ -28,6 +28,9 @@ export function empreintePlanche({ empreintes: _, ...planche }) {
   return h.toString(36);
 }
 
+// Nom sans dossier ni extension : les anciens noms gardés dans data.json ne doivent pas être téléchargés.
+const nomImage = (r) => (r || "").replace(/^images\//, "").replace(/\.webp$/, "");
+
 // Remplace dans le brouillon les dessins retirés du site par leur nouvelle version.
 // Les autres modifications de l'enseignant ne changent pas.
 export function actualiserBrouillon(brouillon, publiees) {
@@ -63,7 +66,7 @@ export function actualiserBrouillon(brouillon, publiees) {
   const changees = new Map([...fiches(publiees)].filter((f) => f.imagesAvant).map((f) => [f.id, f]));
   for (const f of fiches(copie)) {
     const p = changees.get(f.id);
-    if (p?.imagesAvant.includes((f.images || []).join("|"))) Object.assign(f, { images: p.images, legendes: p.legendes, imagesAvant: p.imagesAvant });
+    if (p?.imagesAvant.includes((f.images || []).map(nomImage).join("|"))) Object.assign(f, { images: p.images, legendes: p.legendes, imagesAvant: p.imagesAvant });
     if (!f.defense && defenses.get(f.id)) f.defense = defenses.get(f.id);
     if (sansExplication.has(f.id)) f.sansExplication = true;
     if (!f.fr) f.fr = traductions.get(f.id) || f.fr;
