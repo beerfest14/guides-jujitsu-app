@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Modal from "./Modal";
-import { PRINCIPES } from "../lib/explications";
+import { PIEDS, PRINCIPES } from "../lib/explications";
 import { NAVY } from "../lib/constants";
 
 // Édition (admin) de l'explication d'une technique.
@@ -20,7 +20,7 @@ export default function ExplicationModal({ nom, principes, initial, onSave, onCl
       <div className="p-5 space-y-4">
         <h3 className="text-xl font-black" style={{ color: NAVY }}>Expliquer {nom}</h3>
         <p className="text-sm text-gray-700">Le texte change dans tous les grades où cette technique apparaît.</p>
-        {principes ? PRINCIPES.map((p) => champ(p.cle, `${p.nom}, ${p.fr}`)) : (
+        {principes ? [...PRINCIPES.map((p) => champ(p.cle, `${p.nom}, ${p.fr}`)), ...PIEDS.map((p) => champ(p.cle, `Pieds et jambes : ${p.nom.toLowerCase()}`))] : (
           <label className="block">
             <span className="text-sm font-bold text-gray-700">Étapes (une par ligne)</span>
             <textarea rows={10} value={etapes} onChange={(e) => setEtapes(e.target.value)} className="mt-1 w-full border border-gray-400 rounded-lg px-3 py-2 text-base" />

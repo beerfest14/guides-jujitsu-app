@@ -12,6 +12,13 @@ export const PRINCIPES = [
   { cle: "kake", nom: "Kake", fr: "la projection" },
 ];
 
+export const PIEDS = [
+  { cle: "position", nom: "Position de tori" },
+  { cle: "deplacement", nom: "Déplacement" },
+  { cle: "appui", nom: "Appui" },
+  { cle: "attaque", nom: "Attaque" },
+];
+
 const CONTROLE = "À travailler avec un professeur, lentement. Dès qu'uke tape ou dit stop, relâche tout de suite.";
 export const SECURITE = {
   cle: CONTROLE,

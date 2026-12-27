@@ -38,6 +38,13 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
   // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
   for (const c of ["principes", "explications"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
+  // Projections : ajoute la position des pieds et suit les textes corrigés, sauf ceux modifiés ici.
+  for (const [c, p] of Object.entries(publiees.principes || {})) {
+    const avant = publiees.principesAvant?.[c] || {};
+    const garde = Object.entries(copie.principes[c]).filter(([champ, texte]) => texte !== avant[champ]);
+    copie.principes[c] = { ...p, ...Object.fromEntries(garde) };
+  }
+  if (publiees.principesAvant) copie.principesAvant = publiees.principesAvant;
   const enLigne = new Set();
   for (const f of fiches(publiees)) (f.images || []).forEach((r) => enLigne.add(r));
   for (const p of publiees.planches || []) (p.grandes || []).forEach((g) => enLigne.add(g.image));

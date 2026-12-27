@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import ExplicationModal from "./ExplicationModal";
 import { useDonnees } from "../context/DataContext";
-import { PRINCIPES, SECURITE, explicationPossible, interditU14, trouverExplication } from "../lib/explications";
+import { PIEDS, PRINCIPES, SECURITE, explicationPossible, interditU14, trouverExplication } from "../lib/explications";
 import { NAVY, RED } from "../lib/constants";
 
 function Etape({ numero, titre, children }) {
@@ -29,6 +29,7 @@ export default function Explication({ item, id }) {
   const { type, cle, valeur } = explication;
   const principes = type === "principes";
   const textes = !existe ? [] : principes ? PRINCIPES.map((p) => valeur[p.cle] && { titre: `${p.nom}, ${p.fr}`, texte: valeur[p.cle] }).filter(Boolean) : valeur.etapes.map((texte) => ({ texte }));
+  const pieds = existe && principes ? PIEDS.filter((p) => valeur[p.cle]) : [];
   const interdit = existe && interditU14(explication);
   const securite = existe && SECURITE[valeur.genre];
 
@@ -40,10 +41,23 @@ export default function Explication({ item, id }) {
       </div>
       {existe && (
         <>
-          {principes && /\b(droite?|gauche)s?\b/.test(textes.map((t) => t.texte).join(" ")) && <p className="mt-1 text-sm text-gray-600">« Tu », c'est tori. Explication pour une garde à droite : inverse les côtés pour une garde à gauche.</p>}
+          {principes && /\b(droite?|gauche)s?\b/.test([...textes.map((t) => t.texte), ...pieds.map((p) => valeur[p.cle])].join(" ")) && <p className="mt-1 text-sm text-gray-600">« Tu », c'est tori. Explication pour une garde à droite : inverse les côtés pour une garde à gauche.</p>}
           <ol className="mt-3 space-y-4">
             {textes.map((t, i) => <Etape key={i} numero={i + 1} titre={t.titre}>{t.texte}</Etape>)}
           </ol>
+          {pieds.length > 0 && (
+            <div className="mt-4 rounded-xl border-2 p-3" style={{ borderColor: NAVY }}>
+              <h5 className="text-lg font-black" style={{ color: NAVY }}>Les pieds et les jambes de tori</h5>
+              <dl className="mt-1 divide-y divide-gray-200">
+                {pieds.map((p) => (
+                  <div key={p.cle} className="py-2">
+                    <dt className="font-bold" style={{ color: p.cle === "attaque" ? RED : NAVY }}>{p.nom}</dt>
+                    <dd className="text-gray-800">{valeur[p.cle]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
           {valeur.conseil && <p className="mt-4 rounded-xl bg-stone-100 p-3 text-gray-800"><strong style={{ color: NAVY }}>À retenir. </strong>{valeur.conseil}</p>}
           {interdit && <p className="mt-3 rounded-xl p-3 font-bold text-white" style={{ background: RED }}>{interdit}</p>}
           {securite && <p className="mt-3 rounded-xl border border-red-300 bg-red-50 p-3 text-red-900"><strong>Sécurité. </strong>{securite}</p>}
