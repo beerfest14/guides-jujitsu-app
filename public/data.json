@@ -1435,6 +1435,7 @@
 "nom": "Défense sur Katate-dori",
 "fr": "Saisie du poignet à deux mains",
 "images": [
+"images/club-duo-A1-0.webp",
 "images/club-duo-A1-1.webp",
 "images/club-duo-A1-2.webp",
 "images/club-duo-A1-3.webp",
@@ -1442,6 +1443,7 @@
 ],
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "legendes": {
+"images/club-duo-A1-0.webp": "Position de départ",
 "images/club-duo-A1-1.webp": "L'attaque",
 "images/club-duo-A1-2.webp": "Contrôle du coude",
 "images/club-duo-A1-3.webp": "Ude-gatame au sol",
@@ -11594,12 +11596,14 @@
 "fr": "Saisie du poignet à deux mains",
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "images": [
+"images/club-duo-A1-0.webp",
 "images/club-duo-A1-1.webp",
 "images/club-duo-A1-2.webp",
 "images/club-duo-A1-3.webp",
 "images/ffjda-p-duoa-0.webp"
 ],
 "legendes": {
+"images/club-duo-A1-0.webp": "Position de départ",
 "images/club-duo-A1-1.webp": "L'attaque",
 "images/club-duo-A1-2.webp": "Contrôle du coude",
 "images/club-duo-A1-3.webp": "Ude-gatame au sol",
