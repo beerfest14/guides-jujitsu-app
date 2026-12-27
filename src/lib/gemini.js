@@ -25,7 +25,16 @@ export async function preparerImage(ref, src, nom) {
   return new File([blob], `${nomFichier(nom)}.jpg`, { type: "image/jpeg" });
 }
 
-export function construirePrompt(item, vues, total = vues.length) {
+// Gemini confond la gauche et la droite dans un texte : le dessin donne la
+// position, le texte ne sert qu'à contrôler les jambes.
+const controleJambes = (p) => (p?.attaque ? `
+CONTRÔLE DES JAMBES (« tu », c'est tori, en blanc ; droite et gauche sont celles du personnage)
+- Appui : ${p.appui}
+- Attaque : ${p.attaque}
+- Ce texte sert à vérifier l'image où tori projette. Il ne remplace jamais la position du dessin.
+` : "");
+
+export function construirePrompt(item, vues, total = vues.length, principes) {
   const liste = vues.map((v, i) => `- Image ${i + 1} : ${v.legende}`).join("\n");
   return `Tu es illustrateur de manuels de judo et de jujitsu. Redessine les images du guide technique de mon club.
 
@@ -39,11 +48,15 @@ FAÇON DE TRAVAILLER
 - Ne regroupe jamais plusieurs vues dans une même image.
 
 POSITION (le plus important)
+- Travaille comme si tu décalquais le dessin joint. N'invente pas la technique de mémoire, même si tu la connais.
+- Garde chaque pied au même endroit, dans la même direction, au sol ou en l'air comme sur le dessin.
+- Quand deux jambes se croisent, garde la même jambe devant et la même jambe derrière.
+- Garde la même inclinaison des corps : uke tombe dans la direction montrée par le dessin.
 - Reproduis exactement la position de la référence : pieds, hanches, bras, têtes, saisies, sens de la projection et angle de vue.
 - N'inverse jamais la gauche et la droite, ni les deux personnages.
 - Chaque main saisit la même chose que sur la référence (manche, revers, dos, bras). Aucune main ne tient sa propre ceinture ni ne reste dans le vide.
 - Si une partie est illisible, pose-moi une question au lieu d'inventer.
-
+${controleJambes(principes)}
 PERSONNAGES
 - Garde la couleur de judogi de chaque personnage de la référence. S'ils sont deux : tori, qui fait la technique, est en blanc ; uke, qui la subit, est en bleu (#3E82EE).
 - Judogis complets : col croisé, manches longues, pantalon long, tout de la même couleur. Les manches sont entières, jamais déchirées, et vont jusqu'au poignet. Jamais de hakama.

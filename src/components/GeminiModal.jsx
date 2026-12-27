@@ -3,11 +3,12 @@ import Modal from "./Modal";
 import { useDonnees } from "../context/DataContext";
 import { telechargerBlob } from "../lib/zip";
 import { MAX_IMAGES, construirePrompt, estDessin, preparerImage } from "../lib/gemini";
+import { trouverExplication } from "../lib/explications";
 import { NAVY } from "../lib/constants";
 
 // Admin : envoie les vues d'une technique à Gemini, avec le prompt déjà rempli.
 export default function GeminiModal({ item, onClose }) {
-  const { resoudreSrc } = useDonnees();
+  const { data, resoudreSrc } = useDonnees();
   const [fichiers, setFichiers] = useState(null);
   const [erreur, setErreur] = useState(false);
   const [lot, setLot] = useState(0);
@@ -18,7 +19,7 @@ export default function GeminiModal({ item, onClose }) {
   })).filter((v) => v.src), [item, resoudreSrc]);
   const vues = useMemo(() => dessins.slice(lot * MAX_IMAGES, (lot + 1) * MAX_IMAGES), [dessins, lot]);
   const nbLots = Math.ceil(dessins.length / MAX_IMAGES);
-  const prompt = construirePrompt(item, vues, dessins.length);
+  const prompt = construirePrompt(item, vues, dessins.length, trouverExplication(data, item)?.valeur);
 
   // Les fichiers sont prêts avant l'appui : le partage exige un geste immédiat.
   useEffect(() => {
