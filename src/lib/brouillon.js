@@ -41,6 +41,9 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
   // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
   for (const c of ["principes", "explications", "facettes", "defenses"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
+  // Explications corrigées sur le site : le brouillon les suit s'il avait encore l'ancien texte.
+  for (const [c, avant] of Object.entries(publiees.explicationsAvant || {}))
+    if (JSON.stringify(copie.explications?.[c]) === JSON.stringify(avant)) copie.explications[c] = structuredClone(publiees.explications[c]);
   // Projections : ajoute la position des pieds et suit les textes corrigés, sauf ceux modifiés ici.
   for (const [c, p] of Object.entries(publiees.principes || {})) {
     const avant = publiees.principesAvant?.[c] || {};

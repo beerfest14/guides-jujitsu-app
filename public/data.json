@@ -12516,7 +12516,7 @@
 "kotehineri": {
 "genre": "cle",
 "etapes": [
-"Saisis la main d'uke par le côté du petit doigt et lève-la devant toi, doigts vers le haut.",
+"Saisis la main d'uke, ses doigts dirigés vers le bas. Pose ton pouce dans sa paume et entoure le dos de sa main avec tes doigts.",
 "Son coude est plié et levé. Tiens bien la paume et le dos de la main.",
 "Tords la main vers l'intérieur, dans l'axe de l'avant-bras, comme pour essorer un linge.",
 "Avance : uke monte sur la pointe des pieds. Guide-le ensuite vers le sol."
@@ -16025,6 +16025,18 @@
 "Garde son bras, tourne-le et contrôle son coude au sol."
 ],
 "conseil": "Déplace-toi avec le coup pour l'amortir. Un seul coup de pied suffit pour commencer."
+}
+},
+"explicationsAvant": {
+"kotehineri": {
+"genre": "cle",
+"etapes": [
+"Saisis la main d'uke par le côté du petit doigt et lève-la devant toi, doigts vers le haut.",
+"Son coude est plié et levé. Tiens bien la paume et le dos de la main.",
+"Tords la main vers l'intérieur, dans l'axe de l'avant-bras, comme pour essorer un linge.",
+"Avance : uke monte sur la pointe des pieds. Guide-le ensuite vers le sol."
+],
+"conseil": "Garde son coude plié et levé, sinon il se dégage. La douleur arrive d'un coup : augmente la torsion très progressivement."
 }
 }
 }
