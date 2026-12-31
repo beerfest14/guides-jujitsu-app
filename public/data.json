@@ -1435,36 +1435,42 @@
 "nom": "Défense sur Katate-dori",
 "fr": "Saisie du poignet à deux mains",
 "images": [
+"images/club-duo-A1-0.webp",
+"images/club-duo-A1-1.webp",
+"images/club-duo-A1-2.webp",
+"images/club-duo-A1-3.webp",
 "images/ffjda-p-duoa-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "legendes": {
-"images/ffjda-p-duoa-0.webp": "L'attaque"
+"images/club-duo-A1-0.webp": "Position de départ",
+"images/club-duo-A1-1.webp": "L'attaque",
+"images/club-duo-A1-2.webp": "Contrôle du coude",
+"images/club-duo-A1-3.webp": "Ude-gatame au sol",
+"images/ffjda-p-duoa-0.webp": "Affiche FFJudo : l'attaque"
 },
-"defense": "duo-A1"
+"defense": "duo-A1",
+"imagesAvant": [
+"ffjda-p-duoa-0"
+]
 },
 {
 "id": "n80_0wwba",
 "nom": "Défense sur Eri-dori",
 "fr": "Saisie croisée du revers",
 "images": [
-"images/ffjda-p-duoa-1.webp",
-"images/ffjda-p-g-hidari-eri-dori-0.webp",
-"images/ffjda-p-g-hidari-eri-dori-1.webp",
-"images/ffjda-p-g-hidari-eri-dori-2.webp",
-"images/ffjda-p-g-hidari-eri-dori-3.webp",
-"images/ffjda-p-g-hidari-eri-dori-4.webp"
+"images/club-duo-A2-4.webp",
+"images/ffjda-p-duoa-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=hW-xyT4UiY8",
 "legendes": {
-"images/ffjda-p-duoa-1.webp": "L'attaque",
-"images/ffjda-p-g-hidari-eri-dori-0.webp": "Exemple de défense (Hidari-eri-dori) 1",
-"images/ffjda-p-g-hidari-eri-dori-1.webp": "Exemple de défense (Hidari-eri-dori) 2",
-"images/ffjda-p-g-hidari-eri-dori-2.webp": "Exemple de défense (Hidari-eri-dori) 3",
-"images/ffjda-p-g-hidari-eri-dori-3.webp": "Exemple de défense (Hidari-eri-dori) 4",
-"images/ffjda-p-g-hidari-eri-dori-4.webp": "Exemple de défense (Hidari-eri-dori) 5"
+"images/club-duo-A2-4.webp": "Contrôle au sol",
+"images/ffjda-p-duoa-1.webp": "Affiche FFJudo : l'attaque"
 },
-"defense": "duo-A2"
+"defense": "duo-A2",
+"imagesAvant": [
+"ffjda-p-duoa-1|ffjda-p-g-hidari-eri-dori-0|ffjda-p-g-hidari-eri-dori-1|ffjda-p-g-hidari-eri-dori-2|ffjda-p-g-hidari-eri-dori-3|ffjda-p-g-hidari-eri-dori-4"
+]
 },
 {
 "id": "n81_0cdhh",
@@ -4138,46 +4144,32 @@
 "nom": "Défense sur Hadaka-jime",
 "fr": "Étranglement par l'arrière",
 "images": [
-"images/ffjda-p-duob-4.webp",
-"images/ffjda-p-g-ushiro-jime-0.webp",
-"images/ffjda-p-g-ushiro-jime-1.webp",
-"images/ffjda-p-g-ushiro-jime-2.webp",
-"images/ffjda-p-g-ushiro-jime-3.webp",
-"images/ffjda-p-g-ushiro-jime-4.webp"
+"images/ffjda-p-duob-4.webp"
 ],
 "video": "https://www.youtube.com/watch?v=qJMsx5J8K5Y",
 "legendes": {
-"images/ffjda-p-duob-4.webp": "L'attaque",
-"images/ffjda-p-g-ushiro-jime-0.webp": "Exemple de défense (Ushiro-jime) 1",
-"images/ffjda-p-g-ushiro-jime-1.webp": "Exemple de défense (Ushiro-jime) 2",
-"images/ffjda-p-g-ushiro-jime-2.webp": "Exemple de défense (Ushiro-jime) 3",
-"images/ffjda-p-g-ushiro-jime-3.webp": "Exemple de défense (Ushiro-jime) 4",
-"images/ffjda-p-g-ushiro-jime-4.webp": "Exemple de défense (Ushiro-jime) 5"
+"images/ffjda-p-duob-4.webp": "L'attaque"
 },
-"defense": "duo-B5"
+"defense": "duo-B5",
+"imagesAvant": [
+"ffjda-p-duob-4|ffjda-p-g-ushiro-jime-0|ffjda-p-g-ushiro-jime-1|ffjda-p-g-ushiro-jime-2|ffjda-p-g-ushiro-jime-3|ffjda-p-g-ushiro-jime-4"
+]
 },
 {
 "id": "n243_1lpmy",
 "nom": "Défense sur Jodan-oi-tsuki",
 "fr": "Coup de poing direct haut",
 "images": [
-"images/ffjda-p-duoc-0.webp",
-"images/ffjda-p-g-ganmen-tsuki-0.webp",
-"images/ffjda-p-g-ganmen-tsuki-1.webp",
-"images/ffjda-p-g-ganmen-tsuki-2.webp",
-"images/ffjda-p-g-ganmen-tsuki-3.webp",
-"images/ffjda-p-g-ganmen-tsuki-4.webp"
+"images/ffjda-p-duoc-0.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
 "legendes": {
-"images/ffjda-p-duoc-0.webp": "L'attaque",
-"images/ffjda-p-g-ganmen-tsuki-0.webp": "Exemple de défense (Ganmen-tsuki) 1",
-"images/ffjda-p-g-ganmen-tsuki-1.webp": "Exemple de défense (Ganmen-tsuki) 2",
-"images/ffjda-p-g-ganmen-tsuki-2.webp": "Exemple de défense (Ganmen-tsuki) 3",
-"images/ffjda-p-g-ganmen-tsuki-3.webp": "Exemple de défense (Ganmen-tsuki) 4",
-"images/ffjda-p-g-ganmen-tsuki-4.webp": "Exemple de défense (Ganmen-tsuki) 5"
+"images/ffjda-p-duoc-0.webp": "L'attaque"
 },
-"defense": "duo-C1"
+"defense": "duo-C1",
+"imagesAvant": [
+"ffjda-p-duoc-0|ffjda-p-g-ganmen-tsuki-0|ffjda-p-g-ganmen-tsuki-1|ffjda-p-g-ganmen-tsuki-2|ffjda-p-g-ganmen-tsuki-3|ffjda-p-g-ganmen-tsuki-4"
+]
 },
 {
 "id": "n244_dlx4n",
@@ -5537,46 +5529,32 @@
 "nom": "Défense sur Jodan-naname-shuto",
 "fr": "Attaque oblique avec le tranchant de la main",
 "images": [
-"images/ffjda-p-duoc-2.webp",
-"images/ffjda-p-g-naname-uchi-0.webp",
-"images/ffjda-p-g-naname-uchi-1.webp",
-"images/ffjda-p-g-naname-uchi-2.webp",
-"images/ffjda-p-g-naname-uchi-3.webp",
-"images/ffjda-p-g-naname-uchi-4.webp"
+"images/ffjda-p-duoc-2.webp"
 ],
 "video": "https://www.youtube.com/watch?v=rrIaF9mXpiQ",
 "legendes": {
-"images/ffjda-p-duoc-2.webp": "L'attaque",
-"images/ffjda-p-g-naname-uchi-0.webp": "Exemple de défense (Naname-uchi) 1",
-"images/ffjda-p-g-naname-uchi-1.webp": "Exemple de défense (Naname-uchi) 2",
-"images/ffjda-p-g-naname-uchi-2.webp": "Exemple de défense (Naname-uchi) 3",
-"images/ffjda-p-g-naname-uchi-3.webp": "Exemple de défense (Naname-uchi) 4",
-"images/ffjda-p-g-naname-uchi-4.webp": "Exemple de défense (Naname-uchi) 5"
+"images/ffjda-p-duoc-2.webp": "L'attaque"
 },
-"defense": "duo-C3"
+"defense": "duo-C3",
+"imagesAvant": [
+"ffjda-p-duoc-2|ffjda-p-g-naname-uchi-0|ffjda-p-g-naname-uchi-1|ffjda-p-g-naname-uchi-2|ffjda-p-g-naname-uchi-3|ffjda-p-g-naname-uchi-4"
+]
 },
 {
 "id": "n321_1b74t",
 "nom": "Défense sur Chudan-mae-geri-kekomi",
 "fr": "Coup de pied direct de face",
 "images": [
-"images/ffjda-p-duoc-3.webp",
-"images/ffjda-p-g-mae-geri-0.webp",
-"images/ffjda-p-g-mae-geri-1.webp",
-"images/ffjda-p-g-mae-geri-2.webp",
-"images/ffjda-p-g-mae-geri-3.webp",
-"images/ffjda-p-g-mae-geri-4.webp"
+"images/ffjda-p-duoc-3.webp"
 ],
 "video": "https://www.youtube.com/watch?v=Z1hf3CPlwRk",
 "legendes": {
-"images/ffjda-p-duoc-3.webp": "L'attaque",
-"images/ffjda-p-g-mae-geri-0.webp": "Exemple de défense (Mae-geri) 1",
-"images/ffjda-p-g-mae-geri-1.webp": "Exemple de défense (Mae-geri) 2",
-"images/ffjda-p-g-mae-geri-2.webp": "Exemple de défense (Mae-geri) 3",
-"images/ffjda-p-g-mae-geri-3.webp": "Exemple de défense (Mae-geri) 4",
-"images/ffjda-p-g-mae-geri-4.webp": "Exemple de défense (Mae-geri) 5"
+"images/ffjda-p-duoc-3.webp": "L'attaque"
 },
-"defense": "duo-C4"
+"defense": "duo-C4",
+"imagesAvant": [
+"ffjda-p-duoc-3|ffjda-p-g-mae-geri-0|ffjda-p-g-mae-geri-1|ffjda-p-g-mae-geri-2|ffjda-p-g-mae-geri-3|ffjda-p-g-mae-geri-4"
+]
 },
 {
 "id": "n322_gzpmg",
@@ -11620,10 +11598,18 @@
 "fr": "Saisie du poignet à deux mains",
 "video": "https://www.youtube.com/watch?v=gfpBDnOfwEo",
 "images": [
+"images/club-duo-A1-0.webp",
+"images/club-duo-A1-1.webp",
+"images/club-duo-A1-2.webp",
+"images/club-duo-A1-3.webp",
 "images/ffjda-p-duoa-0.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoa-0.webp": "Attaque"
+"images/club-duo-A1-0.webp": "Position de départ",
+"images/club-duo-A1-1.webp": "L'attaque",
+"images/club-duo-A1-2.webp": "Contrôle du coude",
+"images/club-duo-A1-3.webp": "Ude-gatame au sol",
+"images/ffjda-p-duoa-0.webp": "Affiche FFJudo : l'attaque"
 },
 "sansExplication": true,
 "defense": "duo-A1"
@@ -11634,20 +11620,12 @@
 "fr": "Saisie croisée du revers",
 "video": "https://www.youtube.com/watch?v=hW-xyT4UiY8",
 "images": [
-"images/ffjda-p-duoa-1.webp",
-"images/ffjda-p-g-hidari-eri-dori-0.webp",
-"images/ffjda-p-g-hidari-eri-dori-1.webp",
-"images/ffjda-p-g-hidari-eri-dori-2.webp",
-"images/ffjda-p-g-hidari-eri-dori-3.webp",
-"images/ffjda-p-g-hidari-eri-dori-4.webp"
+"images/club-duo-A2-4.webp",
+"images/ffjda-p-duoa-1.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoa-1.webp": "Attaque",
-"images/ffjda-p-g-hidari-eri-dori-0.webp": "Exemple de défense (Hidari-eri-dori) 1",
-"images/ffjda-p-g-hidari-eri-dori-1.webp": "Exemple de défense (Hidari-eri-dori) 2",
-"images/ffjda-p-g-hidari-eri-dori-2.webp": "Exemple de défense (Hidari-eri-dori) 3",
-"images/ffjda-p-g-hidari-eri-dori-3.webp": "Exemple de défense (Hidari-eri-dori) 4",
-"images/ffjda-p-g-hidari-eri-dori-4.webp": "Exemple de défense (Hidari-eri-dori) 5"
+"images/club-duo-A2-4.webp": "Contrôle au sol",
+"images/ffjda-p-duoa-1.webp": "Affiche FFJudo : l'attaque"
 },
 "sansExplication": true,
 "defense": "duo-A2"
@@ -11762,20 +11740,10 @@
 "fr": "Étranglement par l'arrière",
 "video": "https://www.youtube.com/watch?v=qJMsx5J8K5Y",
 "images": [
-"images/ffjda-p-duob-4.webp",
-"images/ffjda-p-g-ushiro-jime-0.webp",
-"images/ffjda-p-g-ushiro-jime-1.webp",
-"images/ffjda-p-g-ushiro-jime-2.webp",
-"images/ffjda-p-g-ushiro-jime-3.webp",
-"images/ffjda-p-g-ushiro-jime-4.webp"
+"images/ffjda-p-duob-4.webp"
 ],
 "legendes": {
-"images/ffjda-p-duob-4.webp": "Attaque",
-"images/ffjda-p-g-ushiro-jime-0.webp": "Exemple de défense (Ushiro-jime) 1",
-"images/ffjda-p-g-ushiro-jime-1.webp": "Exemple de défense (Ushiro-jime) 2",
-"images/ffjda-p-g-ushiro-jime-2.webp": "Exemple de défense (Ushiro-jime) 3",
-"images/ffjda-p-g-ushiro-jime-3.webp": "Exemple de défense (Ushiro-jime) 4",
-"images/ffjda-p-g-ushiro-jime-4.webp": "Exemple de défense (Ushiro-jime) 5"
+"images/ffjda-p-duob-4.webp": "L'attaque"
 },
 "sansExplication": true,
 "defense": "duo-B5"
@@ -11792,20 +11760,10 @@
 "fr": "Coup de poing direct haut",
 "video": "https://www.youtube.com/watch?v=Nr9QJSv11us",
 "images": [
-"images/ffjda-p-duoc-0.webp",
-"images/ffjda-p-g-ganmen-tsuki-0.webp",
-"images/ffjda-p-g-ganmen-tsuki-1.webp",
-"images/ffjda-p-g-ganmen-tsuki-2.webp",
-"images/ffjda-p-g-ganmen-tsuki-3.webp",
-"images/ffjda-p-g-ganmen-tsuki-4.webp"
+"images/ffjda-p-duoc-0.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoc-0.webp": "Attaque",
-"images/ffjda-p-g-ganmen-tsuki-0.webp": "Exemple de défense (Ganmen-tsuki) 1",
-"images/ffjda-p-g-ganmen-tsuki-1.webp": "Exemple de défense (Ganmen-tsuki) 2",
-"images/ffjda-p-g-ganmen-tsuki-2.webp": "Exemple de défense (Ganmen-tsuki) 3",
-"images/ffjda-p-g-ganmen-tsuki-3.webp": "Exemple de défense (Ganmen-tsuki) 4",
-"images/ffjda-p-g-ganmen-tsuki-4.webp": "Exemple de défense (Ganmen-tsuki) 5"
+"images/ffjda-p-duoc-0.webp": "L'attaque"
 },
 "sansExplication": true,
 "defense": "duo-C1"
@@ -11830,20 +11788,10 @@
 "fr": "Attaque oblique avec le tranchant de la main",
 "video": "https://www.youtube.com/watch?v=rrIaF9mXpiQ",
 "images": [
-"images/ffjda-p-duoc-2.webp",
-"images/ffjda-p-g-naname-uchi-0.webp",
-"images/ffjda-p-g-naname-uchi-1.webp",
-"images/ffjda-p-g-naname-uchi-2.webp",
-"images/ffjda-p-g-naname-uchi-3.webp",
-"images/ffjda-p-g-naname-uchi-4.webp"
+"images/ffjda-p-duoc-2.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoc-2.webp": "Attaque",
-"images/ffjda-p-g-naname-uchi-0.webp": "Exemple de défense (Naname-uchi) 1",
-"images/ffjda-p-g-naname-uchi-1.webp": "Exemple de défense (Naname-uchi) 2",
-"images/ffjda-p-g-naname-uchi-2.webp": "Exemple de défense (Naname-uchi) 3",
-"images/ffjda-p-g-naname-uchi-3.webp": "Exemple de défense (Naname-uchi) 4",
-"images/ffjda-p-g-naname-uchi-4.webp": "Exemple de défense (Naname-uchi) 5"
+"images/ffjda-p-duoc-2.webp": "L'attaque"
 },
 "sansExplication": true,
 "defense": "duo-C3"
@@ -11854,20 +11802,10 @@
 "fr": "Coup de pied direct de face",
 "video": "https://www.youtube.com/watch?v=Z1hf3CPlwRk",
 "images": [
-"images/ffjda-p-duoc-3.webp",
-"images/ffjda-p-g-mae-geri-0.webp",
-"images/ffjda-p-g-mae-geri-1.webp",
-"images/ffjda-p-g-mae-geri-2.webp",
-"images/ffjda-p-g-mae-geri-3.webp",
-"images/ffjda-p-g-mae-geri-4.webp"
+"images/ffjda-p-duoc-3.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoc-3.webp": "Attaque",
-"images/ffjda-p-g-mae-geri-0.webp": "Exemple de défense (Mae-geri) 1",
-"images/ffjda-p-g-mae-geri-1.webp": "Exemple de défense (Mae-geri) 2",
-"images/ffjda-p-g-mae-geri-2.webp": "Exemple de défense (Mae-geri) 3",
-"images/ffjda-p-g-mae-geri-3.webp": "Exemple de défense (Mae-geri) 4",
-"images/ffjda-p-g-mae-geri-4.webp": "Exemple de défense (Mae-geri) 5"
+"images/ffjda-p-duoc-3.webp": "L'attaque"
 },
 "sansExplication": true,
 "defense": "duo-C4"
@@ -11966,7 +11904,8 @@
 }
 ],
 "empreintes": [
-"1czkfss"
+"1czkfss",
+"2t2wgq"
 ]
 }
 ],
@@ -12577,7 +12516,7 @@
 "kotehineri": {
 "genre": "cle",
 "etapes": [
-"Saisis la main d'uke par le côté du petit doigt et lève-la devant toi, doigts vers le haut.",
+"Saisis la main d'uke, ses doigts dirigés vers le bas. Pose ton pouce dans sa paume et entoure le dos de sa main avec tes doigts.",
 "Son coude est plié et levé. Tiens bien la paume et le dos de la main.",
 "Tords la main vers l'intérieur, dans l'axe de l'avant-bras, comme pour essorer un linge.",
 "Avance : uke monte sur la pointe des pieds. Guide-le ensuite vers le sol."
@@ -15782,32 +15721,32 @@
 "conseil": "Arme factice seulement. Garde le canon dirigé vers le haut."
 },
 "duo-A1": {
-"attaque": "Uke prend ton poignet droit avec ses deux mains en avançant.",
+"attaque": "Tu veux prendre le revers d'uke. Il réagit le premier : il avance la jambe droite et prend ton poignet droit avec ses deux mains.",
 "etapes": [
-"Saisis à ton tour l'un de ses poignets et sors sur le côté.",
-"Passe presque derrière lui et contrôle son coude vers le bas.",
-"Recule en tournant pour l'amener au sol.",
-"Ramène son bras le long du corps et contrôle en Ude-gatame. Uke tape."
+"Saisis à ton tour son poignet et déplace-toi pour passer presque derrière lui.",
+"Ouvre son coude et appuie dessus vers le bas, sans à-coup.",
+"Fais un petit pas tournant et amène-le au sol en tirant son bras.",
+"Ramène son bras dans l'alignement du corps et contrôle en Ude-gatame. Uke tape."
 ],
 "conseil": "C'est ton déplacement qui l'amène au sol, pas la force sur le coude."
 },
 "duo-A2": {
-"attaque": "Uke saisit ton revers droit avec la main droite et tire en reculant.",
+"attaque": "Uke saisit ton revers droit avec la main droite et tire en reculant la jambe droite.",
 "etapes": [
 "Ne résiste pas : avance et décroche sa main avec tes deux mains.",
-"Passe sous son bras et contrôle son poignet en Kote-hineri.",
-"Avance en cercle pour revenir devant lui et pose la main droite sur son épaule droite.",
-"Appuie vers le bas : uke tombe vers l'arrière. Garde le contrôle du bras."
+"Passe sous son bras et contrôle son poignet en Kote-hineri avec la main gauche.",
+"Avance la jambe droite en cercle pour revenir devant lui. Pose la main droite sur son épaule droite.",
+"Appuie vers le bas : uke tombe vers l'arrière. Garde son bras contre ton avant-bras, recule la jambe droite et garde son poignet en saisie pour accentuer la clé."
 ],
 "conseil": "Utilise sa traction pour avancer sous son bras."
 },
 "duo-A3": {
 "attaque": "Uke te pousse en serrant ton cou avec les deux mains.",
 "etapes": [
-"Rentre le menton et saisis ses deux manches.",
-"Lève une manche, pivote et projette avec Sode-tsuri-komi-goshi.",
-"Garde les manches et tourne uke à plat ventre.",
-"Ramène une main dans son dos et contrôle. Termine par un coup simulé."
+"Rentre le menton et saisis ses deux manches, pouces vers toi.",
+"Pivote et projette avec Sode-tsuri-komi-goshi.",
+"Garde les manches. Ramène son coude près de sa tête en te déplaçant pour le tourner à plat ventre.",
+"Amène sa main droite dans son dos et contrôle-la. Termine par un coup simulé."
 ],
 "conseil": "Contrôle avec le genou au sol, à côté d'uke, sans peser sur son dos."
 },
@@ -15816,18 +15755,18 @@
 "etapes": [
 "Rentre le menton. Porte le dos de la main vers le bas-ventre, puis la paume vers le menton, sans toucher.",
 "Uke recule : projette avec O-uchi-gari à droite.",
-"Garde le contrôle de ses jambes pendant la chute.",
-"Fais-le tourner à plat ventre et contrôle son dos."
+"Au sol, garde sa jambe gauche avec ta jambe droite, genou droit posé.",
+"Tourne vers la droite pour l'amener à plat ventre. Contrôle ses jambes avec les tiennes et tiens le haut de son col, sans tirer sur le cou."
 ],
 "conseil": "Protège ta respiration en premier : menton rentré avant de riposter."
 },
 "duo-A5": {
-"attaque": "Uke saisit ta manche gauche sur le côté et prépare un coup de l'autre main.",
+"attaque": "Uke saisit ta manche ou ton épaule gauche, sur le côté.",
 "etapes": [
 "Dégage la saisie avec Uchi-uke, main ouverte.",
-"Bloque son coup de poing gauche.",
-"Ramène son bras gauche sous le droit en cercle et entre en Seoi-nage.",
-"Projette, puis contrôle son bras sur ton genou. Termine par un coup simulé."
+"Uke frappe en oblique avec le poing gauche : bloque-le.",
+"Ramène son bras gauche sous le droit en cercle et entre en Ippon-seoi-nage, ses deux bras contre toi.",
+"Projette, puis contrôle son bras droit sur ton genou. Termine par un coup simulé."
 ],
 "conseil": "Garde ses deux bras contre toi pendant l'entrée. Accompagne la chute : ses mains ne sont pas libres."
 },
@@ -15862,12 +15801,12 @@
 "conseil": "Redresse le dos avant de tourner : cela libère ton cou."
 },
 "duo-B4": {
-"attaque": "Uke donne un coup de pied au ventre, puis prend ta tête sous son bras gauche.",
+"attaque": "Uke donne un coup de pied droit au ventre pour te faire pencher, puis prend ta tête sous son bras gauche.",
 "etapes": [
 "Rentre le menton et porte la main gauche vers le bas-ventre, sans toucher.",
-"Prends sa main gauche avec la droite et sors vers ta droite.",
+"Prends sa main gauche avec la droite et sors vers la droite.",
 "Amène sa main dans son dos en Kote-hineri et prends son revers droit avec la main gauche.",
-"Recule pour l'amener au sol, puis enlève son bras d'appui avec ta jambe."
+"Recule pour l'amener au sol. S'il s'appuie sur la main droite, enlève cet appui avec ta jambe droite, doucement."
 ],
 "conseil": "Dégage ton cou avant tout. Ne serre pas le col pendant la descente."
 },
@@ -15877,7 +15816,8 @@
 "Rentre le menton et tire son bras vers le bas.",
 "Porte le coude droit, puis le gauche, vers l'arrière en tournant.",
 "Face à lui, prends ses deux genoux et projette avec Morote-gari.",
-"Suis-le au sol et contrôle son bras et ses jambes."
+"Pose le genou gauche par-dessus son bras droit, sans appuyer.",
+"Passe le bras gauche sous sa tête pour prendre son bras gauche, et ramène ses jambes vers toi avec le bras droit."
 ],
 "conseil": "Fais d'abord de la place pour respirer, puis tourne."
 },
@@ -15895,9 +15835,10 @@
 "attaque": "Uke donne un coup de poing direct vers ton ventre, du côté de sa jambe arrière.",
 "etapes": [
 "Sors de l'axe avec Gedan-barai.",
-"Passe ton bras sous le sien et pose la main en haut de son dos.",
-"Place ta hanche et projette avec une forme d'O-goshi.",
-"Garde son bras, tourne-le à plat ventre et contrôle son coude, bras plié ou tendu."
+"Passe ton bras sous le sien, pose la main en haut de son dos et amène-le vers toi.",
+"Projette avec une forme d'O-goshi, uke un peu sur le côté.",
+"Garde son bras droit et place-le derrière ta jambe droite. Recule cette jambe pour l'amener à plat ventre.",
+"Pose le genou droit au sol et contrôle : bras plié en Garami, ou bras tendu en Gatame. Uke tape."
 ],
 "conseil": "Pose la main sur le haut du dos ou l'épaule, sans tirer sur la nuque."
 },
@@ -15917,17 +15858,19 @@
 "Avance en diagonale vers la gauche et prends sa jambe sous la cuisse avec le bras droit.",
 "Prends son épaule avec la main gauche.",
 "Soulève un peu et fauche sa jambe gauche, comme pour Ko-soto-gari.",
-"Garde la jambe et accompagne la chute, puis contrôle au sol."
+"Au sol, garde le bras sous sa jambe et prends son bras droit avec la main droite. Ta main gauche tient sa cheville.",
+"Tire le bras et repousse la jambe, très doucement, en contrôlant avec le genou gauche. Uke tape."
 ],
 "conseil": "Uke est sur un seul pied : pose-le au sol doucement à l'entraînement."
 },
 "duo-C5": {
 "attaque": "Uke donne un coup de pied circulaire vers tes côtes.",
 "etapes": [
-"Bloque avec les deux avant-bras en te déplaçant vers la droite.",
-"Riposte avec Mae-geri, puis enchaîne Ushiro-geri et Yoko-geri si uke esquive.",
-"Repose le pied près de lui et projette avec Harai-goshi.",
-"Garde son bras, tourne-le et contrôle son coude au sol."
+"Bloque avec les deux mains en te déplaçant vers la droite.",
+"Riposte avec Mae-geri gauche, qu'uke dévie avec Gedan-barai. Enchaîne Ushiro-geri droit, qu'il esquive, puis Yoko-geri.",
+"Projette avec Harai-goshi et garde son bras droit.",
+"Essaie de le retourner avec ta cuisse, comme en C3. S'il bloque ton genou, avance la jambe gauche et assieds-toi.",
+"Retourne-le avec ta jambe et garde son bras droit entre les tiennes. Contrôle doucement. Uke tape."
 ],
 "conseil": "Déplace-toi avec le coup pour l'amortir. Un seul coup de pied suffit pour commencer."
 },
@@ -15980,6 +15923,120 @@
 "Garde le poignet et récupère le bâton."
 ],
 "conseil": "Bâton en mousse pour débuter. Suis le cercle au lieu de bloquer."
+}
+},
+"defensesAvant": {
+"duo-A1": {
+"attaque": "Uke prend ton poignet droit avec ses deux mains en avançant.",
+"etapes": [
+"Saisis à ton tour l'un de ses poignets et sors sur le côté.",
+"Passe presque derrière lui et contrôle son coude vers le bas.",
+"Recule en tournant pour l'amener au sol.",
+"Ramène son bras le long du corps et contrôle en Ude-gatame. Uke tape."
+],
+"conseil": "C'est ton déplacement qui l'amène au sol, pas la force sur le coude."
+},
+"duo-A2": {
+"attaque": "Uke saisit ton revers droit avec la main droite et tire en reculant.",
+"etapes": [
+"Ne résiste pas : avance et décroche sa main avec tes deux mains.",
+"Passe sous son bras et contrôle son poignet en Kote-hineri.",
+"Avance en cercle pour revenir devant lui et pose la main droite sur son épaule droite.",
+"Appuie vers le bas : uke tombe vers l'arrière. Garde le contrôle du bras."
+],
+"conseil": "Utilise sa traction pour avancer sous son bras."
+},
+"duo-A3": {
+"attaque": "Uke te pousse en serrant ton cou avec les deux mains.",
+"etapes": [
+"Rentre le menton et saisis ses deux manches.",
+"Lève une manche, pivote et projette avec Sode-tsuri-komi-goshi.",
+"Garde les manches et tourne uke à plat ventre.",
+"Ramène une main dans son dos et contrôle. Termine par un coup simulé."
+],
+"conseil": "Contrôle avec le genou au sol, à côté d'uke, sans peser sur son dos."
+},
+"duo-A4": {
+"attaque": "Uke est sur ton côté droit et serre ton cou avec les deux mains.",
+"etapes": [
+"Rentre le menton. Porte le dos de la main vers le bas-ventre, puis la paume vers le menton, sans toucher.",
+"Uke recule : projette avec O-uchi-gari à droite.",
+"Garde le contrôle de ses jambes pendant la chute.",
+"Fais-le tourner à plat ventre et contrôle son dos."
+],
+"conseil": "Protège ta respiration en premier : menton rentré avant de riposter."
+},
+"duo-A5": {
+"attaque": "Uke saisit ta manche gauche sur le côté et prépare un coup de l'autre main.",
+"etapes": [
+"Dégage la saisie avec Uchi-uke, main ouverte.",
+"Bloque son coup de poing gauche.",
+"Ramène son bras gauche sous le droit en cercle et entre en Seoi-nage.",
+"Projette, puis contrôle son bras sur ton genou. Termine par un coup simulé."
+],
+"conseil": "Garde ses deux bras contre toi pendant l'entrée. Accompagne la chute : ses mains ne sont pas libres."
+},
+"duo-B4": {
+"attaque": "Uke donne un coup de pied au ventre, puis prend ta tête sous son bras gauche.",
+"etapes": [
+"Rentre le menton et porte la main gauche vers le bas-ventre, sans toucher.",
+"Prends sa main gauche avec la droite et sors vers ta droite.",
+"Amène sa main dans son dos en Kote-hineri et prends son revers droit avec la main gauche.",
+"Recule pour l'amener au sol, puis enlève son bras d'appui avec ta jambe."
+],
+"conseil": "Dégage ton cou avant tout. Ne serre pas le col pendant la descente."
+},
+"duo-B5": {
+"attaque": "Uke passe le bras autour de ton cou par-derrière.",
+"etapes": [
+"Rentre le menton et tire son bras vers le bas.",
+"Porte le coude droit, puis le gauche, vers l'arrière en tournant.",
+"Face à lui, prends ses deux genoux et projette avec Morote-gari.",
+"Suis-le au sol et contrôle son bras et ses jambes."
+],
+"conseil": "Fais d'abord de la place pour respirer, puis tourne."
+},
+"duo-C2": {
+"attaque": "Uke donne un coup de poing direct vers ton ventre, du côté de sa jambe arrière.",
+"etapes": [
+"Sors de l'axe avec Gedan-barai.",
+"Passe ton bras sous le sien et pose la main en haut de son dos.",
+"Place ta hanche et projette avec une forme d'O-goshi.",
+"Garde son bras, tourne-le à plat ventre et contrôle son coude, bras plié ou tendu."
+],
+"conseil": "Pose la main sur le haut du dos ou l'épaule, sans tirer sur la nuque."
+},
+"duo-C4": {
+"attaque": "Uke donne un coup de pied direct de la jambe droite vers ton ventre.",
+"etapes": [
+"Avance en diagonale vers la gauche et prends sa jambe sous la cuisse avec le bras droit.",
+"Prends son épaule avec la main gauche.",
+"Soulève un peu et fauche sa jambe gauche, comme pour Ko-soto-gari.",
+"Garde la jambe et accompagne la chute, puis contrôle au sol."
+],
+"conseil": "Uke est sur un seul pied : pose-le au sol doucement à l'entraînement."
+},
+"duo-C5": {
+"attaque": "Uke donne un coup de pied circulaire vers tes côtes.",
+"etapes": [
+"Bloque avec les deux avant-bras en te déplaçant vers la droite.",
+"Riposte avec Mae-geri, puis enchaîne Ushiro-geri et Yoko-geri si uke esquive.",
+"Repose le pied près de lui et projette avec Harai-goshi.",
+"Garde son bras, tourne-le et contrôle son coude au sol."
+],
+"conseil": "Déplace-toi avec le coup pour l'amortir. Un seul coup de pied suffit pour commencer."
+}
+},
+"explicationsAvant": {
+"kotehineri": {
+"genre": "cle",
+"etapes": [
+"Saisis la main d'uke par le côté du petit doigt et lève-la devant toi, doigts vers le haut.",
+"Son coude est plié et levé. Tiens bien la paume et le dos de la main.",
+"Tords la main vers l'intérieur, dans l'axe de l'avant-bras, comme pour essorer un linge.",
+"Avance : uke monte sur la pointe des pieds. Guide-le ensuite vers le sol."
+],
+"conseil": "Garde son coude plié et levé, sinon il se dégage. La douleur arrive d'un coup : augmente la torsion très progressivement."
 }
 }
 }
