@@ -39,6 +39,11 @@ export function actualiserBrouillon(brouillon, publiees) {
   if (!copie.planches && publiees.planches) copie.planches = structuredClone(publiees.planches);
   // Le code moral n'était pas modifiable avant l'ajout des explications.
   if (copie.codeMoral && !copie.codeMoral.some((v) => v.explication)) copie.codeMoral = structuredClone(publiees.codeMoral);
+  // Dessins du code moral remplacés sur le site : le brouillon les suit s'il avait encore l'ancien.
+  for (const v of copie.codeMoral || []) {
+    const p = publiees.codeMoral?.find((x) => x.imageAvant && x.imageAvant === nomImage(v.image));
+    if (p) Object.assign(v, { image: p.image, imageAvant: p.imageAvant });
+  }
   // Explications publiées depuis le début du brouillon ; celles modifiées ici sont gardées.
   for (const c of ["principes", "explications", "facettes", "defenses"]) if (publiees[c]) copie[c] = { ...structuredClone(publiees[c]), ...copie[c] };
   // Explications corrigées sur le site : le brouillon les suit s'il avait encore l'ancien texte.
