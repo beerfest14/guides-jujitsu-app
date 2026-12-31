@@ -1459,11 +1459,13 @@
 "nom": "Défense sur Eri-dori",
 "fr": "Saisie croisée du revers",
 "images": [
+"images/club-duo-A2-4.webp",
 "images/ffjda-p-duoa-1.webp"
 ],
 "video": "https://www.youtube.com/watch?v=hW-xyT4UiY8",
 "legendes": {
-"images/ffjda-p-duoa-1.webp": "L'attaque"
+"images/club-duo-A2-4.webp": "Contrôle au sol",
+"images/ffjda-p-duoa-1.webp": "Affiche FFJudo : l'attaque"
 },
 "defense": "duo-A2",
 "imagesAvant": [
@@ -11618,10 +11620,12 @@
 "fr": "Saisie croisée du revers",
 "video": "https://www.youtube.com/watch?v=hW-xyT4UiY8",
 "images": [
+"images/club-duo-A2-4.webp",
 "images/ffjda-p-duoa-1.webp"
 ],
 "legendes": {
-"images/ffjda-p-duoa-1.webp": "L'attaque"
+"images/club-duo-A2-4.webp": "Contrôle au sol",
+"images/ffjda-p-duoa-1.webp": "Affiche FFJudo : l'attaque"
 },
 "sansExplication": true,
 "defense": "duo-A2"
@@ -15732,7 +15736,7 @@
 "Ne résiste pas : avance et décroche sa main avec tes deux mains.",
 "Passe sous son bras et contrôle son poignet en Kote-hineri avec la main gauche.",
 "Avance la jambe droite en cercle pour revenir devant lui. Pose la main droite sur son épaule droite.",
-"Appuie vers le bas : uke tombe vers l'arrière. Garde son bras contre ton avant-bras et recule la jambe droite."
+"Appuie vers le bas : uke tombe vers l'arrière. Garde son bras contre ton avant-bras, recule la jambe droite et garde son poignet en saisie pour accentuer la clé."
 ],
 "conseil": "Utilise sa traction pour avancer sous son bras."
 },
